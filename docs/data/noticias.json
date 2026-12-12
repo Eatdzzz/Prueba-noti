@@ -1,5 +1,113 @@
 [
  {
+  "id": "01ef1e41ee52",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/articles/c6wy0lpxyl9jo?at_medium=RSS&at_campaign=rss",
+  "titulo": "Recomendaciones frente a los riesgos cibernéticos provocados por la inteligencia artificial",
+  "resumen": "El desarrollo de la inteligencia artificial está empezando a vulnerar los sistemas que han operado con estabilidad durante décadas. Ante este panorama, se han difundido cuatro pautas prácticas diseñadas por expertos para ayudar a la población a prepararse. El objetivo de estas medidas es ofrecer herramientas de protección frente al incremento de fallas e intrusiones informáticas.",
+  "categoria": "Ciencia y Tecnología",
+  "fecha": "2026-12-12T05:00:48.217607+00:00"
+ },
+ {
+  "id": "2ac603ae1ee4",
+  "fuente": "El País - Internacional",
+  "enlace": "https://elpais.com/internacional/historias-de-corresponsal/2026-12-12/la-guerra-cultural-del-azulejo-estalla-en-el-magreb.html",
+  "titulo": "Tensión patrimonial entre Marruecos y Argelia por el registro de mosaicos tradicionales",
+  "resumen": "El gobierno de Marruecos calificó de piratería la acción de Argelia de registrar ante la Unesco los mosaicos de azulejos esmaltados llamados zelliges. Estas piezas decorativas son representativas de edificaciones históricas destacadas, entre ellas la Alhambra. El hecho ha detonado una confrontación de índole cultural entre ambas naciones norteafricanas.",
+  "categoria": "Cultura",
+  "fecha": "2026-12-12T05:00:48.217607+00:00"
+ },
+ {
+  "id": "3215918127a6",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMWdES1NqVk5kcUxVVm5sT3NFWGlXb1d4OGdWa3hiMHdzOC0wNnRJYVRtX0hxdFo3X0hiMFBZZDd5RkRvS2g3bThRR3BkaWxsc0hrVUJCd1JGanQ2QlZxY19XZXBmbzMtTXZkRURUVnBYZWV2ekM0Y3F6NnVPLV9rUFNn?oc=5",
+  "titulo": "Celebración del sorteo para la Copa Mundial Femenina 2027",
+  "resumen": "La agencia Reuters difundió detalles relativos al sorteo de la Copa Mundial Femenina de 2027. El reporte dio a conocer los aspectos vinculados a este procedimiento para la competición internacional.",
+  "categoria": "Deportes",
+  "fecha": "2026-12-12T05:00:48.217607+00:00"
+ },
+ {
+  "id": "3c6ac251d723",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/video/20261212-lecornu-sobrevive-a-dos-mociones-de-censura-gracias-a-la-ultraderecha-francesa",
+  "titulo": "El primer ministro francés resiste dos mociones de censura y recurre a facultades constitucionales",
+  "resumen": "El primer ministro galo, Sébastien Lecornu, evitó dos mociones de censura de la izquierda al no alcanzar los 288 apoyos requeridos y carecer del voto de la ultraderecha de Marine Le Pen. Con este resultado, logró validar la fase inicial del presupuesto de seguridad social para 2027. Posteriormente, aplicó el artículo 49.3 constitucional para tramitar la segunda parte sin pasar por votación, acción que arriesga a su gabinete a recibir nuevas iniciativas de censura.",
+  "categoria": "Política",
+  "fecha": "2026-12-12T05:00:48.217607+00:00"
+ },
+ {
+  "id": "3e29a12ea176",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/articles/cmjeqgeyx5l7o?at_medium=RSS&at_campaign=rss",
+  "titulo": "Netanyahu planea su retorno al poder tras pasar a la oposición en Israel",
+  "resumen": "Pese a haber perdido el cargo de primer ministro en Israel y encontrarse en la oposición, Benjamin Netanyahu ya prepara su regreso a la jefatura de gobierno. Tras décadas de trayectoria pública, el líder mantiene una actitud combativa guiada por la negativa a rendirse.",
+  "categoria": "Política",
+  "fecha": "2026-12-12T05:00:48.217607+00:00"
+ },
+ {
+  "id": "4c4f4142eb6b",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/video/20261212-empiezan-los-preparativos-para-el-regreso-de-puigdemont-a-espa%C3%B1a",
+  "titulo": "Carles Puigdemont alista su retorno a España tras levantarse la orden de captura",
+  "resumen": "Nueve años después de instalarse en Bélgica, Carles Puigdemont prevé volver a España el 12 de diciembre con el propósito de pasar las festividades con su familia. El regreso ocurre luego de que el Tribunal Supremo revocara su orden de detención apoyado en el aval europeo a la amnistía. Desde la presidencia del Parlamento ya se coordina un recibimiento solemne para el expresidente catalán.",
+  "categoria": "Política",
+  "fecha": "2026-12-12T05:00:48.217607+00:00"
+ },
+ {
+  "id": "4c6563211485",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/articles/cqn0dnyk44x8o?at_medium=RSS&at_campaign=rss",
+  "titulo": "Una mujer condenada por homicidio se fuga de una cárcel belga suplantando a su hija",
+  "resumen": "Jessica Lancini logró evadirse de una prisión en las cercanías de Bruselas al hacerse pasar por su hija y su paradero actual es desconocido. La mujer, de profesión psiquiatra, cumplía una sentencia de 30 años de privación de libertad por el asesinato de su esposo perpetrado en 2019.",
+  "categoria": "Sociedad",
+  "fecha": "2026-12-12T05:00:48.217607+00:00"
+ },
+ {
+  "id": "58e19ca55496",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/video/20261212-un-hombre-mata-a-dos-personas-y-hiere-a-otra-en-un-ataque-a-una-mezquita-de-milwaukee",
+  "titulo": "Tiroteo frente a una mezquita de Milwaukee deja víctimas mortales",
+  "resumen": "Un individuo de 19 años vestido con ropa militar provocó la muerte de dos personas y dejó a otra lesionada a las afueras de un templo islámico en Milwaukee. El atacante fue alcanzado por disparos policiales y murió tiempo después dentro de un hospital. Los agentes de seguridad confirmaron que el hecho correspondió a una acción dirigida específicamente contra la comunidad musulmana.",
+  "categoria": "Sociedad",
+  "fecha": "2026-12-12T05:00:48.217607+00:00"
+ },
+ {
+  "id": "5c07a2c493bf",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/dos-muertos-y-un-herido-en-tiroteo-en-un-centro-islámico-en-ee-uu/a-80206290?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "Ataque armado en un centro islámico de Milwaukee deja dos víctimas mortales y un herido",
+  "resumen": "Un tiroteo registrado en un centro islámico de Milwaukee, en Estados Unidos, provocó la muerte de dos personas y dejó a otra herida. De acuerdo con los reportes de la Policía, el responsable del ataque fue abatido en el lugar.",
+  "categoria": "Sociedad",
+  "fecha": "2026-12-12T05:00:48.217607+00:00"
+ },
+ {
+  "id": "5c99ae668108",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOGdqVHVnbGI4RTVYeXAyUWI3eGNvdmhmdy1fOUV5cDdydWR1cVQ0ZDlYQVYyRUdQbWJGVGJkcEljelE3YUdBU0paZktoNl9YQURDaVBRUG9YdWo5SWVKUlBWbnl4NEV3eEs1S2UxMUJaWHhaaUFtaHgzdUZNT2M5MmpoRmFQWlhhTjdxMUNSaHBBdFdDZG9hY3FNWUJwcUFwY1E2bU13?oc=5",
+  "titulo": "Encuentro de voleibol entre duplas internacionales programado en Itapema, Brasil",
+  "resumen": "En el marco del circuito Volleyball World, se contempla el enfrentamiento entre la dupla Partain y La Bouliere contra Chouikh y Genevieve-Gardoque. El evento deportivo está situado en la localidad de Itapema, Brasil, para el año 2027.",
+  "categoria": "Deportes",
+  "fecha": "2026-12-12T05:00:48.217607+00:00"
+ },
+ {
+  "id": "819c15ed9861",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/video/20261212-eisenkot-nuevo-premier-israel%C3%AD-propone-reducir-la-violencia-de-colonos-en-cisjordania",
+  "titulo": "Primer ministro israelí plantea medidas de seguridad en Cisjordania y rechaza el Estado palestino",
+  "resumen": "Gadi Eisenkot defendió que Israel conserve el control de la seguridad en Cisjordania, permitiendo que la Autoridad Palestina administre a su población sin otorgarle soberanía. El mandatario expresó su rechazo a la creación de un Estado palestino. Además, prometió intensificar la aplicación de la ley frente a la violencia ejercida por colonos.",
+  "categoria": "Política",
+  "fecha": "2026-12-12T05:00:48.217607+00:00"
+ },
+ {
+  "id": "9e7314dd4f5d",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQmlRM0d3d0o2bjIzNHpyNjlGazRGY1NxSVVIVDFSTE5OTFFyZ3luY1FtU25VeWpzNy0zanFYNFlBcWZ6X3o1WlR0NjVCQWkwT2hQM0FYUGNOUnpBX3hWQjEyOTB5VHgxTU0yRzlXaXNtYlRaS290NjVBRjdSR0lFd1BuTGMwWGFa?oc=5",
+  "titulo": "La Caravana Navideña de Coca-Cola arribará a Atlanta durante el fin de semana",
+  "resumen": "El recorrido de la Caravana Navideña de Coca-Cola visitará la ciudad de Atlanta este fin de semana. La actividad temática tendrá lugar como parte de los eventos de la temporada en dicha localidad.",
+  "categoria": "Cultura",
+  "fecha": "2026-12-12T05:00:48.217607+00:00"
+ },
+ {
   "id": "0770fc30d044",
   "fuente": "El País - Internacional",
   "enlace": "https://elpais.com/internacional/2026-12-10/gadi-eisenkot-un-general-pragmatico-para-reconducir-israel.html",
@@ -1240,113 +1348,5 @@
   "resumen": "Un militar fue auxiliado mediante una embarcación no tripulada luego de que su aeronave cayera en las inmediaciones del estrecho de Ormuz. El operativo se produjo tras sospechas del derribo del avión involucrado. La identidad del tripulante rescatado se mantuvo bajo reserva.",
   "categoria": "Conflictos",
   "fecha": "2026-12-05T05:46:30.333376+00:00"
- },
- {
-  "id": "6bd0945cc918",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/video/20261205-sergio-%C3%A1ngel-incursi%C3%B3n-a%C3%A9rea-en-cuba-podr%C3%ADa-presionar-un-cambio-frente-a-lo-que-viven-los-cubanos",
-  "titulo": "Cuba califica de violación de soberanía el sobrevuelo de un avión que lanzó volantes sobre La Habana",
-  "resumen": "El gobierno de Cuba denunció el sobrevuelo de una avioneta sobre áreas urbanas de La Habana para arrojar mensajes pidiendo libertades civiles y elecciones libres. El presidente Miguel Díaz-Canel definió el incidente como una transgresión a la soberanía de la nación. Asimismo, el mandatario asoció este hecho al aumento de las tensiones con Estados Unidos en un escenario de crisis económica.",
-  "categoria": "Política",
-  "fecha": "2026-12-05T05:46:30.333376+00:00"
- },
- {
-  "id": "739d8069da0f",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/c862pd331w6qo?at_medium=RSS&at_campaign=rss",
-  "titulo": "Crimen de la millonaria Abby Choi sacude a Hong Kong tras disputa por vivienda de lujo",
-  "resumen": "Una acaudalada mujer fue asesinada en Hong Kong a manos de los parientes de su anterior cónyuge. Pese a haberse divorciado, la víctima seguía cubriendo los gastos de la familia política. La convivencia económica se deterioró cuando ella manifestó su intención de vender la propiedad de alto valor donde habitaban sus exsuegros.",
-  "categoria": "Sociedad",
-  "fecha": "2026-12-05T05:46:30.333376+00:00"
- },
- {
-  "id": "81cb2e69a80c",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/video/20261205-lula-defiende-la-pol%C3%ADtica-comercial-com%C3%BAn-y-milei-desaf%C3%ADa-las-reglas-del-mercosur-en-tensa-cumbre",
-  "titulo": "Discrepancias entre Milei y Lula marcan el traspaso de la presidencia del Mercosur",
-  "resumen": "Al recibir la presidencia temporal del bloque de manos de Uruguay, Javier Milei cuestionó la estructura actual y abogó por que los países miembros puedan negociar acuerdos comerciales de manera independiente con terceros. En contraposición, el mandatario brasileño Luiz Inácio Lula da Silva sostuvo que la aplicación de una política comercial conjunta constituye el fundamento principal de la integración.",
-  "categoria": "Política",
-  "fecha": "2026-12-05T05:46:30.333376+00:00"
- },
- {
-  "id": "832525d71c7b",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdzZINlFmZHZXNGdPdG41ZFJLUHB5YWNJaXBxZmZvMk1rN05wUHRoaXdwSDZkbWRranBhamxBRUtnSDdsYnVuUFU5MXZ5RzlHRmIwdjNCRHBxYW5nSnVLUk9PN014NEpSNjlMQlRZclBuMnl4bEFBQkN6d0RHQWpfSjN2bzVMRTNWbVhOM1ZNMmZFVWpJOG5EVnBuVEtYak0?oc=5",
-  "titulo": "Scheffler lidera el Hero World Challenge mientras Woods permanece en el fondo",
-  "resumen": "Scottie Scheffler consiguió posicionarse en la cima del Hero World Challenge al obtener una diferencia a favor de un golpe. En contraste, Tiger Woods continúa en el último puesto de la competencia tras completar una ronda con 75 impactos.",
-  "categoria": "Deportes",
-  "fecha": "2026-12-05T05:46:30.333376+00:00"
- },
- {
-  "id": "a9b1bf67bcdf",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/cq143r36l35eo?at_medium=RSS&at_campaign=rss",
-  "titulo": "Lanzamiento aéreo de volantes opositores genera rechazo del gobierno en La Habana",
-  "resumen": "Una avioneta arrojó panfletos en la capital cubana para exigir libertad de expresión y la celebración de elecciones libres. Ante este hecho, las autoridades del país catalogaron el suceso como un acto de provocación contrarrevolucionaria. Por ahora, se mantiene sin identificar a los organizadores responsables del trayecto aéreo.",
-  "categoria": "Política",
-  "fecha": "2026-12-05T05:46:30.333376+00:00"
- },
- {
-  "id": "abe71ea8112f",
-  "fuente": "El País - Internacional",
-  "enlace": "https://elpais.com/internacional/2026-12-04/ley-del-silencio-y-del-miedo-en-trappes-nunca-pensamos-que-podriamos-ser-el-foco-de-un-ataque-racista.html",
-  "titulo": "Homenaje en Francia a las víctimas de un atentado racista en Trappes",
-  "resumen": "Francia organizó un acto conmemorativo para recordar a los afectados por un atentado terrorista dirigido contra personas negras y árabes. El ataque dejó un balance de un fallecido y cuatro personas lesionadas. Mientras tanto, el temor y la reserva se han instalado en la localidad tras el violento suceso.",
-  "categoria": "Sociedad",
-  "fecha": "2026-12-05T05:46:30.333376+00:00"
- },
- {
-  "id": "0abaeb10c026",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWVRKT2hTRGZ6SGhvVUNMNnF6a1lXcGpVSU1BZVVsTFJObzFrRnFjQnlBUFdDNG1iYVd0bHdJZjZmZnQ4cGZQNmliVFpWUjcwX3E1NkFOOXUwVTF1czNYR01YX2doQUwtbGJVTlFRSms0R2ZIX1pfQklBaFdnWmRRWk1TT1d3OGM0M25R?oc=5",
-  "titulo": "Transmisión en vivo de la segunda jornada de la Skechers World Champions Cup",
-  "resumen": "El torneo Skechers World Champions Cup a beneficio de Shriners Children's celebra su segundo día de actividades. Los espectadores pueden seguir las acciones del certamen en directo a través de ESPN Deportes.",
-  "categoria": "Deportes",
-  "fecha": "2026-12-04T20:18:01.816921+00:00"
- },
- {
-  "id": "198785f484f2",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/cv5y14j12rlpo?at_medium=RSS&at_campaign=rss",
-  "titulo": "El director de Nvidia rinde declaraciones ante el Congreso estadounidense",
-  "resumen": "Jensen Huang, director de Nvidia, fue interrogado por legisladores durante varias horas en sesiones públicas y privadas. A lo largo de estas comparecencias ante el Congreso de EE.UU., se dieron a conocer cuatro importantes revelaciones.",
-  "categoria": "Ciencia y Tecnología",
-  "fecha": "2026-12-04T20:18:01.816921+00:00"
- },
- {
-  "id": "227a3e4d9be6",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU2QwYlFwaU9ZY3dscFlFekpxVjhHS25OX3dIcmVIN1lYdkFOQzQ5ZkdvTUt3VnJ6c3RQalAzNExsMHJxb1QxMS1nRzdmbnBsem9RZjBic0VSTEY5aDlzSzRFUXZOWjhhb3dDekxENHYxUl9YNEx3YzlRbl9RSEVjV2xkNURjSE4wd2steVlfS3U?oc=5",
-  "titulo": "Sancionan a futbolista argentino tras agredir a un rival en la Copa de Alemania",
-  "resumen": "Una estrella argentina de la Copa del Mundo recibió una suspensión de seis encuentros. El castigo se determinó luego de que el jugador atacara a un adversario durante un partido de la Copa de Alemania.",
-  "categoria": "Deportes",
-  "fecha": "2026-12-04T20:18:01.816921+00:00"
- },
- {
-  "id": "4940191143e7",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/christine-lagarde-es-elegida-presidenta-del-foro-económico-mundial/a-80146711?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "Christine Lagarde encabezará la presidencia del Foro Económico Mundial",
-  "resumen": "La representante Christine Lagarde fue elegida para presidir el Foro Económico Mundial, cargo que asumiría hacia finales de marzo. No obstante, la efectividad de su nombramiento requiere una evaluación del comité de ética del Banco Central Europeo.",
-  "categoria": "Economía",
-  "fecha": "2026-12-04T20:18:01.816921+00:00"
- },
- {
-  "id": "5da15a20c6aa",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/video/20261204-%C3%BAltimo-intento-de-netanyahu-acepta-investigar-el-7-de-octubre-a-cambio-de-unidad-con-eisenkot",
-  "titulo": "Benjamin Netanyahu realiza concesiones a la oposición para intentar formar un gobierno de unidad",
-  "resumen": "El primer ministro Benjamin Netanyahu hizo un llamamiento urgente para constituir un gobierno de unidad nacional integrado únicamente por partidos judíos. Esta medida se produce tras el fracaso de las conversaciones entre el Likud y Yashar debido a exigencias consideradas inaceptables por la oposición. Para lograr el acuerdo, el jefe de Gobierno ofreció a Gadi Eisenkot ceder en aspectos que previamente mantenía bloqueados.",
-  "categoria": "Política",
-  "fecha": "2026-12-04T20:18:01.816921+00:00"
- },
- {
-  "id": "68b1e2d07c37",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261203-el-ej%C3%A9rcito-de-ee-uu-fija-para-el-s%C3%A1bado-la-ejecuci%C3%B3n-de-hasan-quien-pide-suspenderla-a-la-corte-suprema",
-  "titulo": "El Tribunal Supremo de Estados Unidos desestima frenar la ejecución de Nidal Hasan",
-  "resumen": "La máxima instancia judicial de Estados Unidos rechazó la solicitud para suspender la ejecución del condenado Nidal Hasan. Con esta decisión, el tribunal permite que la orden de ejecución se mantenga sin cambios.",
-  "categoria": "Sociedad",
-  "fecha": "2026-12-04T20:18:01.816921+00:00"
  }
 ]
