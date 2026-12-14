@@ -1,5 +1,113 @@
 [
  {
+  "id": "0515d4af65b8",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/la-cpi-entre-el-reconocimiento-de-europa-y-el-castigo-de-trump/a-80224086?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "La Eurocámara premia a la Corte Penal Internacional en un contexto de presiones externas",
+  "resumen": "El Parlamento Europeo distinguió a la Corte Penal Internacional con el Premio Sájarov. Este reconocimiento tiene lugar mientras el organismo enfrenta sanciones impuestas por Estados Unidos que ponen en peligro su normal desempeño.",
+  "categoria": "Política",
+  "fecha": "2026-12-14T20:27:29.788259+00:00"
+ },
+ {
+  "id": "23e4720efeee",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/articles/cm752gw3n0wno?at_medium=RSS&at_campaign=rss",
+  "titulo": "Un experimento personal para comprobar si es posible revertir la edad biológica",
+  "resumen": "La reportera de la BBC Chloe Hayward modificó sus hábitos cotidianos, cambió su alimentación y recibió diversos tratamientos a lo largo de diez semanas. Su propósito consistió en verificar si era viable reducir su edad biológica durante ese periodo.",
+  "categoria": "Ciencia y Tecnología",
+  "fecha": "2026-12-14T20:27:29.788259+00:00"
+ },
+ {
+  "id": "26fb2d5e976d",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/medio-oriente/20261214-el-nuevo-gobierno-de-israel-aprueba-una-comisi%C3%B3n-de-investigaci%C3%B3n-sobre-el-ataque-de-ham%C3%A1s-del-7-o",
+  "titulo": "Israel investigará los errores de seguridad previos al ataque de Hamás de 2023",
+  "resumen": "El Gobierno liderado por Gadi Eisenkot aprobó por unanimidad una comisión estatal para esclarecer las fallas de seguridad en torno al ataque del 7 de octubre de 2023, suceso que causó más de 1.200 muertes y dio inicio a la guerra en Gaza. Un equipo nombrado por la Corte Suprema se encargará de examinar las acciones de dirigentes políticos, fuerzas militares e inteligencia desde el año 2014. La iniciativa prosperó a pesar de la oposición manifestada con anterioridad por el ex primer ministro Benjamin Netanyahu.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-14T20:27:29.788259+00:00"
+ },
+ {
+  "id": "2a1a9e7d24ca",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/articles/c9vg2jgrj4l6o?at_medium=RSS&at_campaign=rss",
+  "titulo": "La población de origen argentino radicada en Brasil registra una duplicación",
+  "resumen": "Durante el mandato de Javier Milei, el número de ciudadanos argentinos instalados en Brasil se incrementó al doble. De acuerdo con analistas, esta tendencia se relaciona con el empeoramiento del ámbito laboral en Argentina y una mayor circulación de personas entre los dos países.",
+  "categoria": "Sociedad",
+  "fecha": "2026-12-14T20:27:29.788259+00:00"
+ },
+ {
+  "id": "31bba5ff5d53",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/gobierno-francés-sobrevive-a-cuatro-mociones-de-censura-en-un-solo-día/a-80223256?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "El Ejecutivo francés supera cuatro mociones de censura en un mismo día",
+  "resumen": "El primer ministro galo, Sébastien Lecornu, logró salir airoso de cuatro mociones de censura celebradas en una sola jornada. El respaldo de las fuerzas de ultraderecha resultó clave para que el gobierno sorteara estas trabas iniciales en la tramitación del presupuesto de 2027.",
+  "categoria": "Política",
+  "fecha": "2026-12-14T20:27:29.788259+00:00"
+ },
+ {
+  "id": "4fd7c831cb81",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261214-muere-el-cacique-brasile%C3%B1o-raoni-metuktire-referente-mundial-de-la-defensa-de-los-pueblos-ind%C3%ADgenas",
+  "titulo": "Fallece Raoni Metuktire, emblemático líder indígena de Brasil",
+  "resumen": "Se confirmó la muerte del histórico cacique brasileño Raoni Metuktire. El dirigente representaba una figura de referencia a nivel internacional en la defensa de los derechos de las comunidades originarias.",
+  "categoria": "Sociedad",
+  "fecha": "2026-12-14T20:27:29.788259+00:00"
+ },
+ {
+  "id": "4fd7c831cb81",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261214-muere-el-cacique-brasile%C3%B1o-raoni-metuktire-referente-mundial-de-la-defensa-de-los-pueblos-ind%C3%ADgenas",
+  "titulo": "Muere a los 94 años el cacique brasileño Raoni Metuktire, defensor de la Amazonía",
+  "resumen": "El reconocido líder indígena Raoni Metuktire falleció este lunes en el estado de Mato Grosso a los 94 años, mientras recibía cuidados paliativos por un cáncer en el sistema digestivo. La pérdida de esta importante voz global en la protección de los pueblos originarios y de la Amazonía fue reportada por el portal G1 y ratificada por su nieto Patxon Metuktire.",
+  "categoria": "Medio Ambiente",
+  "fecha": "2026-12-14T20:27:29.788259+00:00"
+ },
+ {
+  "id": "5235abdaabbe",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zNUJkaFBzYkt6M3pCY1NLZC12NWVBZDJaVEFmR1E0dWdCNEpGZ2RPaWdmTzV1RmRoTlJseDFNbjVrS3JNaEFmWFN5RS1iOU95SXFKVjNodzF1S2wtMmRuT3k3RGdwcUlVWEE?oc=5",
+  "titulo": "Anuncian la emisión en directo del estreno mundial de ‘Avengers: Doomsday’",
+  "resumen": "La presentación oficial a nivel global de la película ‘Avengers: Doomsday’ podrá seguirse esta noche mediante una transmisión en vivo. La cobertura detallará qué celebridades asisten a la cita y las opciones disponibles para ver el evento.",
+  "categoria": "Cultura",
+  "fecha": "2026-12-14T20:27:29.788259+00:00"
+ },
+ {
+  "id": "5478e1ccb333",
+  "fuente": "El País - Internacional",
+  "enlace": "https://elpais.com/internacional/2026-12-14/un-terremoto-golpea-china-y-deja-decenas-de-muertos.html",
+  "titulo": "Fuerte sismo en el noroeste de China deja decenas de víctimas",
+  "resumen": "Un movimiento telúrico de magnitud 5,8 sacudió el noroeste del territorio chino. La emergencia ha provocado la muerte de al menos 62 personas y causó lesiones a más de 120 afectados.",
+  "categoria": "Sociedad",
+  "fecha": "2026-12-14T20:27:29.788259+00:00"
+ },
+ {
+  "id": "8004bfd9344e",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/articles/c61742jl2l8yo?at_medium=RSS&at_campaign=rss",
+  "titulo": "Miami se afianza como eje político y diplomático bajo el mandato de Trump",
+  "resumen": "El sur de Florida ha adquirido un rol protagónico en la diplomacia y el poder político de Estados Unidos. Esta transformación en la región se consolidó a partir del regreso de Donald Trump a la Casa Blanca.",
+  "categoria": "Política",
+  "fecha": "2026-12-14T20:27:29.788259+00:00"
+ },
+ {
+  "id": "86f95c51cc8e",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN1FHbXNHNHYwamRyR0dTbUNzeTNpZTc5LW1RVDNJM2tGR1hOcGZ4alNvWXBLVWlzTXh0NUo1RTJDeV9MbS1SMU9mbjh6T01CYmtOMXdaTUluQmJCRDZfTWtsTkdkUjlMT0hVSkdpQ3ZPNmVic1p4V05LNDlMR3llWUJhMVkydVA5a0RKajlvN09faDg4WFQxUjR3?oc=5",
+  "titulo": "Italia se corona campeona del Mundial Sub-17 de fútbol",
+  "resumen": "El conjunto italiano logró la victoria en la Copa del Mundo Sub-17 de fútbol. Diversos análisis examinan el desempeño de sus figuras más destacadas y proyectan el futuro deportivo del plantel.",
+  "categoria": "Deportes",
+  "fecha": "2026-12-14T20:27:29.788259+00:00"
+ },
+ {
+  "id": "a385d7c9bb34",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOME9UWTF5cEw1UkgyaHJFN283VzFJR1Jmam0xaVBaalk0c25vOW9lSkxtRHV5REF4Umk2aENkVEZ5NmxWNmtkdUhHOC1VdHMtbFhtN3B2Z19vNkpKY3JaX05TemdqU0JjSlAwQ3RQSXFZV2FFSVJORGtqS1E4eGlVMXZ4YVlpQUYwZk1vcQ?oc=5",
+  "titulo": "Transmisión en directo del torneo Commissioners Cup de la liga de lanzamiento de hacha",
+  "resumen": "La liga mundial de lanzamiento de hacha lleva a cabo el certamen denominado The Commissioners Cup. Dicho evento deportivo cuenta con cobertura y transmisión en vivo a través de la plataforma ESPN Deportes.",
+  "categoria": "Deportes",
+  "fecha": "2026-12-14T20:27:29.788259+00:00"
+ },
+ {
   "id": "0a8b75cb1ddc",
   "fuente": "DW Español",
   "enlace": "https://www.dw.com/es/ee-uu-niega-que-petroleros-chocaran-contra-minas-en-ormuz/a-80214184?maca=spa-rss-sp-all-1122-rdf",
@@ -1240,113 +1348,5 @@
   "resumen": "La dirigente francesa afirmó que el proceso de cambio en Europa ya comenzó en territorio italiano y manifestó su expectativa de que pronto alcance a Francia. La líder política encabeza actualmente los sondeos con miras a los comicios presidenciales programados para abril.",
   "categoria": "Política",
   "fecha": "2026-12-06T22:46:03.529567+00:00"
- },
- {
-  "id": "2c885072e61e",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/cj5y1xkyny3vo?at_medium=RSS&at_campaign=rss",
-  "titulo": "Tulum afronta una caída en el número de visitantes y debate cómo superar su crisis",
-  "resumen": "El reconocido destino del Caribe mexicano experimenta un fuerte descenso en la afluencia turística originado por múltiples factores. Ante esta situación adversa, los habitantes locales reflexionan sobre los fallos ocurridos y las soluciones necesarias para revitalizar la zona.",
-  "categoria": "Economía",
-  "fecha": "2026-12-06T22:46:03.529567+00:00"
- },
- {
-  "id": "354ada6c1a5a",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/video/20261206-qu%C3%A9-tan-estable-ser%C3%ADa-un-gobierno-liderado-por-gadi-eisenkot",
-  "titulo": "Gadi Eisenkot anuncia un acuerdo para formar gobierno y genera expectativas sobre el futuro de Israel",
-  "resumen": "Gadi Eisenkot comunicó la consecución de un pacto para constituir un nuevo gabinete antes de la fecha límite establecida. Esta coyuntura plantea interrogantes en torno a la estabilidad política del país y las consecuencias que conllevaría la posible salida de Benjamin Netanyahu.",
-  "categoria": "Política",
-  "fecha": "2026-12-06T22:46:03.529567+00:00"
- },
- {
-  "id": "4ed6ff9621c7",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/c6n90qg8yj2qo?at_medium=RSS&at_campaign=rss",
-  "titulo": "Gadi Eisenkot afirma contar con el apoyo necesario para liderar un nuevo gobierno en Israel",
-  "resumen": "Gadi Eisenkot declaró tener el respaldo suficiente para constituir una nueva administración israelí que reemplace a Benjamin Netanyahu. El ejecutivo propuesto deberá ser presentado a votación en la Knéset para su ratificación.",
-  "categoria": "Política",
-  "fecha": "2026-12-06T22:46:03.529567+00:00"
- },
- {
-  "id": "517479039b8f",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/eisenkot-anuncia-que-formará-un-gobierno-de-emergencia-en-minoría/a-80154177?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "Eisenkot notifica la creación de un gobierno de emergencia para sustituir a Netanyahu",
-  "resumen": "El exjefe militar informó al presidente que logró conformar un gobierno de emergencia en minoría para apartar del cargo al primer ministro Benjamin Netanyahu. Se anticipa que la propuesta enfrente una votación de confianza parlamentaria en los próximos días.",
-  "categoria": "Política",
-  "fecha": "2026-12-06T22:46:03.529567+00:00"
- },
- {
-  "id": "5b851da75041",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/feijóo-se-declara-favorable-a-una-coalición-con-la-extrema-derecha/a-80153838?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "Feijóo defiende pactar una coalición con Vox para dar estabilidad a España",
-  "resumen": "El líder del Partido Popular se manifestó a favor de establecer una coalición sólida y bien fundamentada con la formación de extrema derecha Vox. El dirigente sostuvo que este pacto busca otorgar estabilidad al país.",
-  "categoria": "Política",
-  "fecha": "2026-12-06T22:46:03.529567+00:00"
- },
- {
-  "id": "6286e082fd24",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/crx27w4e29jdo?at_medium=RSS&at_campaign=rss",
-  "titulo": "Un padre continúa en la búsqueda de justicia tras la muerte de su hija por metanol",
-  "resumen": "El padre de Greta Otteson sigue intentando esclarecer los hechos tras cumplirse dos años del fallecimiento de su hija y del prometido de esta. Ambos perdieron la vida a causa del envenenamiento por una bebida que contenía metanol.",
-  "categoria": "Sociedad",
-  "fecha": "2026-12-06T22:46:03.529567+00:00"
- },
- {
-  "id": "04066074f724",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/ck879lwv4g08o?at_medium=RSS&at_campaign=rss",
-  "titulo": "El enfoque de inversión a largo plazo que llevó al éxito a Warren Buffett",
-  "resumen": "El magnate Warren Buffett se retiró con una fortuna superior a los 150 mil millones de dólares tras comenzar a invertir a la edad de 11 años. Su modelo de gestión se caracterizó por priorizar las inversiones a largo plazo en lugar del comercio acelerado de acciones. Su particular estrategia marcó su trayectoria en el mundo empresarial.",
-  "categoria": "Economía",
-  "fecha": "2026-12-06T12:54:08.788202+00:00"
- },
- {
-  "id": "194f7ab332f5",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQlQxUG5YRDVXS1hEb2tMVVhKa1c0RTROX1hvWXBib1pleWIzMG5fLWpJWjhwV3FIemhDbEpfTUg2Nnp2cnVZdWNva2JkTEdKa1BCYzZFUlRuQVVoVXh1OFFBYXZBYm5mUVBublpKdkFCMkh1Q0tHSDg5TlRnb3NxcmM1VmRxdlVjZXB2YmJPSDE3ZkRYSmZxSA?oc=5",
-  "titulo": "Kate Douglass firma una actuación histórica en el mundial de natación",
-  "resumen": "La deportista Kate Douglass concluyó su participación en el campeonato mundial de natación en piscina corta acumulando importantes triunfos. Durante la competencia, la atleta logró conquistar un total de ocho medallas de oro. Asimismo, su desempeño le permitió establecer nueve récords mundiales.",
-  "categoria": "Deportes",
-  "fecha": "2026-12-06T12:54:08.788202+00:00"
- },
- {
-  "id": "292b11a92174",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261206-ice-vuelve-a-estar-en-la-mira-el-tiroteo-contra-un-migrante-hondure%C3%B1o-desata-demandas-de-investigaci%C3%B3n",
-  "titulo": "Crece la preocupación por las actuaciones armadas del ICE en operaciones de Texas",
-  "resumen": "Agentes del Servicio de Inmigración y Control de Aduanas han utilizado armas de fuego por tercera vez en cinco meses durante detenciones de migrantes en Texas. El caso más reciente dejó en estado crítico a un hombre hondureño. Ante esto, activistas, defensores de derechos humanos y políticos cuestionan la formación de los oficiales y las normas operativas de la institución.",
-  "categoria": "Sociedad",
-  "fecha": "2026-12-06T12:54:08.788202+00:00"
- },
- {
-  "id": "2d43cec533e7",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261206-38-muertos-desde-agosto-inundaciones-por-el-fen%C3%B3meno-el-ni%C3%B1o-siguen-cobrando-vidas-en-ecuador",
-  "titulo": "Las severas inundaciones por El Niño dejan decenas de víctimas fatales en Ecuador",
-  "resumen": "Las intensas lluvias asociadas al fenómeno El Niño han provocado 38 muertes en Ecuador desde finales de agosto. El balance se elevó tras el deceso de dos personas en la provincia de Manabí el pasado 5 de diciembre. Las zonas de Santa Elena y Esmeraldas figuran también entre las más perjudicadas por los temporales.",
-  "categoria": "Medio Ambiente",
-  "fecha": "2026-12-06T12:54:08.788202+00:00"
- },
- {
-  "id": "2e1399a72843",
-  "fuente": "El País - Internacional",
-  "enlace": "https://elpais.com/internacional/2026-12-06/el-watergate-en-ciernes-de-donald-trump.html",
-  "titulo": "Un escándalo de seguridad nacional salpica a la Casa Blanca y divide a los republicanos",
-  "resumen": "Un caso relacionado con la empresa Nvidia y cuestiones de seguridad nacional ha provocado fracturas internas en el Partido Republicano. La controversia salpica a la Casa Blanca por presuntas intervenciones dirigidas a favorecer la restitución de Huang.",
-  "categoria": "Política",
-  "fecha": "2026-12-06T12:54:08.788202+00:00"
- },
- {
-  "id": "2e2f9c1592a1",
-  "fuente": "El País - Internacional",
-  "enlace": "https://elpais.com/internacional/2026-12-06/la-extrema-derecha-se-alimenta-de-las-tesis-marxistas-de-gramsci-en-su-camino-hacia-el-poder-en-alemania.html",
-  "titulo": "La ultraderecha alemana recurre a la estrategia cultural marxista para ascender al poder",
-  "resumen": "El partido AfD se está fundamentando en la teoría sobre hegemonía cultural del pensador comunista italiano Antonio Gramsci. Con esta táctica, la formación busca consolidarse como la fuerza política predominante en Alemania.",
-  "categoria": "Política",
-  "fecha": "2026-12-06T12:54:08.788202+00:00"
  }
 ]
