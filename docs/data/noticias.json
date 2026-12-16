@@ -1,5 +1,113 @@
 [
  {
+  "id": "1edcdfcebfdc",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/articles/ck7v2p8d02y0o?at_medium=RSS&at_campaign=rss",
+  "titulo": "Polémica entre expertos tras la afirmación del inicio de la singularidad en la inteligencia artificial",
+  "resumen": "Jack Clark, cofundador de Anthropic, sostuvo que ha comenzado la etapa de la singularidad, en la cual las personas no consiguen mantener el ritmo frente a la inteligencia artificial. Sin embargo, las declaraciones del directivo fueron recibidas con dudas y escepticismo por parte de otros especialistas del sector.",
+  "categoria": "Ciencia y Tecnología",
+  "fecha": "2026-12-16T09:07:38.568386+00:00"
+ },
+ {
+  "id": "29389858f399",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/trump-dice-que-podría-establecer-límites-a-la-ia-si-china-lo-hace/a-80235602?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "Estados Unidos contempla condicionar sus regulaciones a la inteligencia artificial a las medidas de China",
+  "resumen": "El mandatario estadounidense declaró que su país podría fijar restricciones a la inteligencia artificial en caso de que China decida aplicar controles a esta tecnología. Sus afirmaciones se produjeron momentos antes de asistir a una cena de carácter privado con el presidente chino Xi Jinping.",
+  "categoria": "Política",
+  "fecha": "2026-12-16T09:07:38.568386+00:00"
+ },
+ {
+  "id": "2a0aad500e72",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/video/20261216-qu%C3%A9-implica-skydive-la-nueva-apuesta-de-openai-para-el-futuro-de-la-ia",
+  "titulo": "OpenAI lanza Skydive, una herramienta de control por voz que abre debates sobre privacidad",
+  "resumen": "La iniciativa Skydive de OpenAI plantea transformar el uso de las computadoras al permitir gestionar programas y ejecutar tareas mediante la voz usando inteligencia artificial. No obstante, este desarrollo ha suscitado inquietudes vinculadas a la privacidad, la protección de información personal y la retención del control humano sobre esta tecnología. El experto Ariel Corgatelli analiza los alcances de esta innovación.",
+  "categoria": "Ciencia y Tecnología",
+  "fecha": "2026-12-16T09:07:38.568386+00:00"
+ },
+ {
+  "id": "37227b431247",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRTBNQTZsWnk5NVdJWEN1SlNSZExkaHU5eVpuYlJvYlZOdlQzUE5TTFB3Y09tVlhEeWxMMUxieXRjazFqQmdQV1N0QjhqUVFzTldRTWd4Q1dEY3l1SEQwcDNTaVZXNGlNcGprQW1SdjBsUVB1bmxES05mR1ZkamFFZFBvVGp6bmh1TnBjdG1Qcmt3ejFlN1E?oc=5",
+  "titulo": "Lionel Messi es galardonado como el Jugador Más Valioso de la MLS",
+  "resumen": "La estrella del fútbol Lionel Messi sumó el premio MVP de la MLS a su trayectoria deportiva. Este reconocimiento se produce tras su coronación previa en la Copa del Mundo.",
+  "categoria": "Deportes",
+  "fecha": "2026-12-16T09:07:38.568386+00:00"
+ },
+ {
+  "id": "380e5246bfe0",
+  "fuente": "El País - Internacional",
+  "enlace": "https://elpais.com/internacional/2026-12-16/la-explosion-de-la-fabrica-de-municiones-en-serbia-abre-una-grieta-en-el-rearme-de-europa.html",
+  "titulo": "Un accidente en una fábrica serbia de municiones complica el rearme en Europa",
+  "resumen": "Una explosión ocurrida en una planta de municiones en Serbia ha generado preocupación por el suministro militar en el continente. La infraestructura afectada es de gran relevancia, ya que en Europa solo existe otra instalación dedicada a la elaboración de TNT para proyectiles y minas.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-16T09:07:38.568386+00:00"
+ },
+ {
+  "id": "3b5cc1e59448",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/australia-pide-salvaguardas-internacionales-para-ia-por-ciberataques/a-80235581?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "Australia reclama regulaciones internacionales sobre inteligencia artificial tras sufrir ciberataques",
+  "resumen": "Debido a una serie de ataques informáticos y filtraciones de datos en compañías locales, Australia ha solicitado la creación de salvaguardas globales para la inteligencia artificial. Las autoridades buscan de esta manera fortalecer la protección ante amenazas en el entorno digital.",
+  "categoria": "Ciencia y Tecnología",
+  "fecha": "2026-12-16T09:07:38.568386+00:00"
+ },
+ {
+  "id": "599d557cf454",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/video/20261216-informe-desde-miami-trump-cierra-la-cumbre-entre-tensiones-comerciales-y-desaf%C3%ADos-diplom%C3%A1ticos",
+  "titulo": "Trump concluye la cumbre del G20 en medio de tensiones diplomáticas y económicas",
+  "resumen": "Al finalizar la reunión del G20, Donald Trump defendió sus nexos con Vladimir Putin, solicitó comicios en Ucrania y culpó a la Reserva Federal por las pérdidas bursátiles. Por su parte, los representantes de México, Canadá y Brasil buscaron estrechar sus lazos comerciales frente a la inestabilidad internacional.",
+  "categoria": "Política",
+  "fecha": "2026-12-16T09:07:38.568386+00:00"
+ },
+ {
+  "id": "5a59aab56333",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOejBiOWh2cmhlcV9RWDNFQXNsZGZzaEVMWE1sdVNKM3A4RHljZmFQRFgwSjI3OEVZY3JWZHFPcW5pLUNMeThUbmNRNW1STV8wdzhlTXFSb04tR0FDeFdUYUwwZmVfNGhhTHdxXzk5bkRQangyZ1Z1RWw1NFNtSDBLUUpjX1FCTW81azJB?oc=5",
+  "titulo": "ESPN Deportes transmite el resumen de la segunda ronda del Campeonato Mundial de Dardos",
+  "resumen": "Se ofrece la emisión en vivo con lo más destacado de la segunda fase del Campeonato Mundial de Dardos 2026/27. La cobertura abarca las acciones ocurridas durante los dos primeros días de este certamen.",
+  "categoria": "Deportes",
+  "fecha": "2026-12-16T09:07:38.568386+00:00"
+ },
+ {
+  "id": "69a839a05d16",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/canadá-y-brasil-iniciarán-negociaciones-de-acuerdo-de-libre-comercio/a-80235303?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "Canadá y Brasil negociarán un nuevo acuerdo comercial",
+  "resumen": "Ambos países comenzarán formalmente las conversaciones para establecer un tratado de libre comercio. El anuncio oficial tuvo lugar durante la celebración de la Cumbre del G20 en Florida, Estados Unidos.",
+  "categoria": "Economía",
+  "fecha": "2026-12-16T09:07:38.568386+00:00"
+ },
+ {
+  "id": "6faf7945ba31",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80ZWU2QlUwQTV3bEhzcnRzNVJGa1ZEdHJRR1N1ZkwxS3FJWi1YYjBMQ3BETWRMU29kaVpkbm1HRmVkcGdpYm9nZnFxR0t3MWtYWXYwd01oSUg?oc=5",
+  "titulo": "Gran convocatoria para el Congreso Apostólico Mundial de la Misericordia",
+  "resumen": "Miles de asistentes se congregarán para formar parte del Congreso Apostólico Mundial de la Misericordia. La cita internacional reunirá a una numerosa multitud de participantes.",
+  "categoria": "Sociedad",
+  "fecha": "2026-12-16T09:07:38.568386+00:00"
+ },
+ {
+  "id": "77ca394c07f5",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcjhka01KbExpTUhkd1d6ZkdzVzYxcUZpNDc4aE5VZGFObXFnc1h2eEVjTDFSd3NheWJ0R1lZVXcxcXBENnc5blY2ZEw1T3VIQ3FNcmpXc0VKZkw2ZnlFVjByMnJDUDdabF85d2tXWEhuRktEeVpBMVBXbjZmaXNwaHpfUGVlQmF2eVp6bFZhZm91TE5hWDdGWHZPTEw3a1ZpeXc?oc=5",
+  "titulo": "Duelo entre Ziraat Bankkart y Vista-Sanat Foolad Sirjan en el Mundial de Voleibol 2026",
+  "resumen": "Los equipos Ziraat Bankkart y Vista-Sanat Foolad Sirjan Iranian se enfrentarán deportivamente. Este partido se enmarca dentro del Campeonato Mundial de Clubes Masculino 2026 organizado por Volleyball World.",
+  "categoria": "Deportes",
+  "fecha": "2026-12-16T09:07:38.568386+00:00"
+ },
+ {
+  "id": "7c2e28703186",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261216-crimen-transnacional-el-caballo-de-troya-sobre-el-que-galopa-la-guerra-h%C3%ADbrida-en-am%C3%A9rica-latina",
+  "titulo": "El avance de la guerra híbrida transforma la seguridad en América Latina",
+  "resumen": "La noción de conflicto en la región se ha modificado tras el enfrentamiento bélico entre Ecuador y Perú en 1995. Hoy en día, la guerra híbrida cobra múltiples formas e involucra hechos de violencia fatal como los acontecidos con Miguel Uribe Turbay en Colombia y Fernando Villavicencio en Ecuador. El alcance real de esta amenaza aún resulta incalculable para la zona.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-16T09:07:38.568386+00:00"
+ },
+ {
   "id": "0db179cae7ac",
   "fuente": "El País - Internacional",
   "enlace": "https://elpais.com/internacional/2026-12-15/la-extrema-derecha-alemana-creara-una-oficina-para-la-remigracion-en-sajonia-anhalt.html",
@@ -1240,113 +1348,5 @@
   "resumen": "El Gobierno de Irán calificó como continuista la posible llegada al poder del opositor Gadi Eisenkot en reemplazo de Benjamín Netanyahu tras los comicios israelíes. El portavoz de la cancillería iraní sostuvo que las disputas internas de Israel no les importan en absoluto. Además, aseguró que la línea de quienes lideran ese régimen implica dar continuidad a la ocupación y al genocidio.",
   "categoria": "Política",
   "fecha": "2026-12-07T21:23:09.765852+00:00"
- },
- {
-  "id": "283c51bdd976",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/c54gnwnj7lp7o?at_medium=RSS&at_campaign=rss",
-  "titulo": "Se revelan las nominaciones oficiales para los Globos de Oro 2027",
-  "resumen": "Este lunes se anunciaron las candidaturas para los Globos de Oro, dando inicio a la temporada de premios en Hollywood. La gala de entrega de estos reconocimientos se llevará a cabo el 10 de enero en Los Ángeles.",
-  "categoria": "Cultura",
-  "fecha": "2026-12-07T21:23:09.765852+00:00"
- },
- {
-  "id": "31556ab68475",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/¿puede-la-música-mejorar-la-salud-de-nuestro-cerebro/a-80163130?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "El proyecto \"Notas y neuronas\" analiza los efectos de la música en la salud cerebral",
-  "resumen": "La iniciativa de conciertos \"Notas y neuronas\" busca profundizar en el ámbito de la investigación sobre el cerebro. Los científicos a cargo pretenden obtener nueva información a través de experimentos realizados directamente con los asistentes.",
-  "categoria": "Ciencia y Tecnología",
-  "fecha": "2026-12-07T21:23:09.765852+00:00"
- },
- {
-  "id": "3d920ec685ec",
-  "fuente": "El País - Internacional",
-  "enlace": "https://elpais.com/internacional/2026-12-07/la-extrema-derecha-de-alemania-aspira-a-formar-su-primer-gobierno-frente-a-un-cordon-sanitario-roto.html",
-  "titulo": "Ulrich Siegmund busca la presidencia regional de Sajonia-Anhalt por la extrema derecha alemana",
-  "resumen": "Ulrich Siegmund, integrante del partido AfD, afronta este martes una votación clave para presidir el Ejecutivo del 'land' de Sajonia-Anhalt. De ser elegido, representaría el primer Gobierno encabezado por la extrema derecha en Alemania tras el debilitamiento del cordón sanitario político.",
-  "categoria": "Política",
-  "fecha": "2026-12-07T21:23:09.765852+00:00"
- },
- {
-  "id": "3e1439bd4dc2",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/cultura/20261207-notre-dame-macron-asiste-a-la-inauguraci%C3%B3n-de-seis-vidrieras-que-est%C3%A1n-causando-controversia",
-  "titulo": "Polémica en Francia por la presentación de nuevas vidrieras en la catedral de Notre-Dame",
-  "resumen": "El mandatario Emmanuel Macron visitó la catedral de Notre-Dame en París para inaugurar seis vidrieras contemporáneas que buscan simbolizar el renacimiento tras el incendio de 2019. La iniciativa genera división entre posturas tradicionales y modernas, además de ser tachada por detractores como un acto caprichoso impulsado por la presidencia.",
-  "categoria": "Cultura",
-  "fecha": "2026-12-07T21:23:09.765852+00:00"
- },
- {
-  "id": "4444a13b845b",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/crkgv1522zqjo?at_medium=RSS&at_campaign=rss",
-  "titulo": "Venezuela revela informe financiero con la deuda externa más alta del mundo",
-  "resumen": "El Gobierno venezolano presentó un reporte oficial sobre las finanzas públicas por primera vez en casi diez años. El documento expone una deuda externa equivalente al 242% del PIB, situación que plantea interrogantes sobre el futuro de la recuperación económica del país.",
-  "categoria": "Economía",
-  "fecha": "2026-12-07T21:23:09.765852+00:00"
- },
- {
-  "id": "63b017d6cb33",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/países-bálticos-deportistas-que-se-preparan-para-la-guerra/a-80162490?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "Jóvenes deportistas de los países bálticos se integran a la instrucción militar",
-  "resumen": "En Estonia, Letonia y Lituania, la formación de las promesas deportivas ha comenzado a trascender el ámbito meramente competitivo. La nueva generación de atletas se adiestra mediante el servicio militar y milicias voluntarias en el flanco oriental de la Unión Europea.",
-  "categoria": "Conflictos",
-  "fecha": "2026-12-07T21:23:09.765852+00:00"
- },
- {
-  "id": "1d05ed402f9c",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/desaparece-en-los-everglades-el-piloto-que-sobrevoló-la-habana/a-80154298?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "Extraviada la aeronave de un piloto canadiense en parques pantanosos de Florida",
-  "resumen": "La pequeña aeronave conducida por el canadiense Steven Edwin Mylrea fue reportada como desaparecida en el sur de Florida. El rastro del avión se perdió en algún punto de una conocida zona pantanosa de la región.",
-  "categoria": "Sociedad",
-  "fecha": "2026-12-07T05:55:12.069840+00:00"
- },
- {
-  "id": "404a75f51d3f",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZmxtWlhTTFBpMUVSeEdaUDBRZU9ad1BuQVR1eTZJNzlpS2czaGRSMzNKVUNZMFg0SlU0a1dXQlBXMVB1Z05xQVNyZkhORjBKTTd3NHNrR25FOUVvWXFMbjY2Q3VWNzlYWVRLYjVCYksxX3c1Z0VKN0VXWHItRTNNMkk5N0Ntb2hZQTZrbmxzSlJ3QUdtMVJTcDZLTW1CYzEx?oc=5",
-  "titulo": "Tiger Woods finaliza en la última casilla del torneo Hero World Challenge",
-  "resumen": "El golfista Tiger Woods concluyó su participación en el certamen Hero World Challenge ocupando la última posición de la competencia. El acontecimiento quedó registrado tras el cierre del evento deportivo.",
-  "categoria": "Deportes",
-  "fecha": "2026-12-07T05:55:12.069840+00:00"
- },
- {
-  "id": "5d49d39b5de1",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/video/20261207-schumer-anuncia-que-no-buscar%C3%A1-su-reelecci%C3%B3n-se-renueva-el-partido-dem%C3%B3crata",
-  "titulo": "Chuck Schumer descarta postularse a la reelección en el Senado para 2028",
-  "resumen": "El líder de la minoría demócrata en el Senado, Chuck Schumer, comunicó que no competirá por la reelección en 2028, favoreciendo un relevo generacional similar al de Nancy Pelosi. A raíz de esta decisión, el académico Jerónimo Cortina afirmó que la bancada demócrata debe ofrecer resultados inmediatos tras las elecciones intermedias. De esta manera, el partido busca estructurar su estrategia de cara a los próximos comicios presidenciales.",
-  "categoria": "Política",
-  "fecha": "2026-12-07T05:55:12.069840+00:00"
- },
- {
-  "id": "73346868b078",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/cmkgklygx545o?at_medium=RSS&at_campaign=rss",
-  "titulo": "El yihadismo replantea su estrategia al priorizar los enfoques locales",
-  "resumen": "Diversos grupos yihadistas han comenzado a concentrar sus acciones en problemas locales en lugar de ejecutar actos de terrorismo internacional. Esta reorientación abre el debate sobre si el extremismo islámico está experimentando una transformación real en sus dinámicas.",
-  "categoria": "Conflictos",
-  "fecha": "2026-12-07T05:55:12.069840+00:00"
- },
- {
-  "id": "82fb3a07f9e2",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/australia-investiga-posible-caso-de-ébola-en-persona-llegada-del-congo/a-80154366?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "Autoridades de Australia analizan posible contagio de ébola en viajero procedente del Congo",
-  "resumen": "Un paciente proveniente del Congo ha sido aislado en Australia tras presentar síntomas compatibles con diversas afecciones contagiosas. Las autoridades sanitarias le realizarán los análisis requeridos para evaluar si se trata de un caso de ébola.",
-  "categoria": "Sociedad",
-  "fecha": "2026-12-07T05:55:12.069840+00:00"
- },
- {
-  "id": "83d26e86f6c9",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/video/20261207-le-pen-se-re%C3%BAne-con-meloni-y-plantea-alianza-con-italia-y-espa%C3%B1a-para-reformar-la-ue",
-  "titulo": "Marine Le Pen y Giorgia Meloni afianzan alianzas en Roma para reformar la Unión Europea",
-  "resumen": "La candidata presidencial francesa Marine Le Pen participó en la asamblea anual del partido de Giorgia Meloni en la capital italiana. Este acercamiento pretende estrechar los lazos de la extrema derecha europea y proponer reformas en la Unión Europea junto a España e Italia. La reunión ocurre en la antesala de los próximos procesos electorales de ambas naciones.",
-  "categoria": "Política",
-  "fecha": "2026-12-07T05:55:12.069840+00:00"
  }
 ]
