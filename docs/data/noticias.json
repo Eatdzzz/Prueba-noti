@@ -1,5 +1,113 @@
 [
  {
+  "id": "03a52ebe0c0c",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONldsSVJuLWotbFd2VFhtbXR4QUhHdm1takFZclBldWpOdGF1eUlEaG1wVFFlMzVsU3RSZjRCQjZtS19xS1JPX095RkNQM1VXTVgwVXpRYnpQbXFwTDhWMTZSWXk5VUlDWWg4UFZRZFlKVzE1RTBHZzcyWkV4N25TbERScExRVHJMN0RndQ?oc=5",
+  "titulo": "La FIFA define la asignación de plazas para el Mundial de 2030",
+  "resumen": "El organismo rector del fútbol confirmó de manera oficial la distribución de cupos para la Copa del Mundo de 2030. De este modo, quedó establecido el número de lugares disponibles para cada una de las confederaciones.",
+  "categoria": "Deportes",
+  "fecha": "2026-12-16T20:49:29.067351+00:00"
+ },
+ {
+  "id": "0b00a8e4ec1c",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaXI5alVPVU9Ic3p2SUlWS0pYOE9lUm1RbU5SOF9ROWl5MjZ3c1NiSlQxZGJrbzBFZW1JM0tDRFNNdXJRZFBWNy1YQkl4aWRzeEotSER6X2d0ZGJ2XzVjbGo1dDZBdmU1NWdwdXRpbWRQZXo3Ty05dnNnQVczWGVmZ2hCSlV1RzI4TE5TRVQ0U2RRTlJUZDd5Vnh5UVNnWVJCc1E?oc=5",
+  "titulo": "Polonia y Brasil se medirán en el Mundial de Clubes de Voleibol 2026",
+  "resumen": "El club polaco Aluron CMC Warta Zawiercie se enfrentará al conjunto brasileño Vôlei Renata. El compromiso se disputará en el marco del Campeonato Mundial de Clubes Masculino de 2026.",
+  "categoria": "Deportes",
+  "fecha": "2026-12-16T20:49:29.067351+00:00"
+ },
+ {
+  "id": "0c79257164cb",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/articles/c6jd74052jkgo?at_medium=RSS&at_campaign=rss",
+  "titulo": "Especialista analiza el papel de la infidelidad en las relaciones actuales",
+  "resumen": "Lucas Bulamah, autor del libro \"Sobre el amor y su reverso: una apología de la traición\", plantea una nueva perspectiva sobre el engaño en la pareja. El psicoanalista propone brindarle un lugar destacado a la infidelidad tanto en su disciplina teórica como en la conformación de los vínculos humanos.",
+  "categoria": "Sociedad",
+  "fecha": "2026-12-16T20:49:29.067351+00:00"
+ },
+ {
+  "id": "18a8d5471e58",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/ojalá-que-ocurra-un-milagro-ucrania-se-prepara-para-la-navidad/a-80245158?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "Ucrania recibe la Navidad con la expectativa de una tregua temporal",
+  "resumen": "Pese a los constantes apagones y bombardeos, la población ucraniana continúa con sus preparativos para celebrar las fiestas navideñas. La posibilidad de un cese al fuego anunciado les brinda la esperanza de pasar estas fechas fuera de los refugios aéreos.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-16T20:49:29.067351+00:00"
+ },
+ {
+  "id": "56f8d6c523d9",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/sudamérica-podría-tener-ocho-participantes-en-el-mundial-2030/a-80245178?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "La FIFA aprueba nuevo reparto de plazas sudamericanas para el Mundial 2030",
+  "resumen": "El máximo organismo del fútbol mundial ratificó la distribución de los cupos de la Conmebol para la Copa del Mundo de 2030. La confederación contará con tres plazas garantizadas para los países sedes, tres boletos directos por clasificación y dos posibilidades de acceso mediante el repechaje.",
+  "categoria": "Deportes",
+  "fecha": "2026-12-16T20:49:29.067351+00:00"
+ },
+ {
+  "id": "6b5ba4ce5238",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/video/20261216-india-y-la-ue-firman-un-megaacuerdo-comercial-que-representa-el-25-del-pib-mundial",
+  "titulo": "La Unión Europea e India concretan un histórico tratado comercial",
+  "resumen": "Tras casi dos décadas de conversaciones, la Unión Europea e India concluyeron un pacto comercial de gran escala que abarca al 25% del PIB global y beneficia a 2.000 millones de personas. Se prevé que el acuerdo comience a operar en 2027, convirtiendo al bloque europeo en el socio comercial más relevante para la nación asiática.",
+  "categoria": "Economía",
+  "fecha": "2026-12-16T20:49:29.067351+00:00"
+ },
+ {
+  "id": "8bb9ae841ffe",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/video/20261216-fernando-del-pozo-la-guerra-h%C3%ADbrida-ha-existido-siempre-pero-con-la-tecnolog%C3%ADa-ha-evolucionado",
+  "titulo": "El uso de la tecnología redefine las tácticas de la guerra híbrida en el mundo",
+  "resumen": "Las disputas entre naciones han incorporado herramientas como ciberataques, desinformación, inteligencia artificial y drones, superando los límites del combate convencional. De acuerdo con el experto Fernando del Pozo, este tipo de agresiones e interferencias a distancia ya se están aplicando en escenarios como Ucrania, Oriente Medio y Europa.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-16T20:49:29.067351+00:00"
+ },
+ {
+  "id": "96457ef3d088",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/video/20261216-freyja-el-sistema-antimisiles-europeo-ucraniano-tendr%C3%A1-su-primer-ensayo-a-comienzos-de-2027",
+  "titulo": "El escudo antimisiles europeo-ucraniano Freyja iniciará pruebas operativas en 2027",
+  "resumen": "El presidente francés Emmanuel Macron anunció que las pruebas iniciales del sistema defensivo Freyja se realizarán a comienzos de 2027, estimando la conclusión del proyecto para finales de ese año. Por su parte, el mandatario ucraniano Volodímir Zelenski cuestionó a Estados Unidos por la demora en el suministro de interceptores Patriot y subrayó la urgencia de desarrollar capacidades antibalísticas propias.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-16T20:49:29.067351+00:00"
+ },
+ {
+  "id": "986b7f59aa75",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/cómo-los-niños-le-ganan-a-la-pobreza-gracias-a-la-educación-en-rumania/a-80244914?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "Desafíos infantiles en Rumania tras erradicar la tutela institucional",
+  "resumen": "Rumania logró eliminar en su mayor parte el sistema de tutela institucional para los menores de edad. Sin embargo, cientos de miles de niños del país aún sufren los riesgos vinculados a la pobreza y la deserción escolar.",
+  "categoria": "Sociedad",
+  "fecha": "2026-12-16T20:49:29.067351+00:00"
+ },
+ {
+  "id": "a25f6a8ed072",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/articles/ck62pj0exyq1o?at_medium=RSS&at_campaign=rss",
+  "titulo": "El dilema de un nicaragüense-palestino varado en Gaza tras asistir a una boda",
+  "resumen": "Un joven de 29 años busca salir de la Franja de Gaza, lugar al que viajó hace cinco años para asistir a un matrimonio y del cual no ha podido retornar. Su mayor temor en la actualidad es dejar su hogar temporal y no volver a reencontrarse con su familia. El afectado anhela regresar al sitio que considera su verdadero hogar.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-16T20:49:29.067351+00:00"
+ },
+ {
+  "id": "a603cf32bd98",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeWJmZkZvMGtLcGVjTUR2clpyS2l5SUVFUGQ1R2tSMkZFTk1Vbmg0RC1FQjlwbVBZaXE4eGVmYm9FYXBZaXAxajlNN0Z2amNoWFRpVXJudnNSOFBNWHhEdmVLdGJlMVdqLXJpUTNzTVpGN3lDLUQybHVQcFNnRXBNMjhlT0dUN25ER2NqRGs4QVJkR1VMZ0JMYjhnWEo1Zw?oc=5",
+  "titulo": "El Foro Económico Mundial abre la consulta temática hacia Davos 2027",
+  "resumen": "El Foro Económico Mundial invita a identificar cuáles son las problemáticas prioritarias para la edición de Davos 2027. La organización busca determinar los asuntos más relevantes para la agenda internacional de los próximos años.",
+  "categoria": "Economía",
+  "fecha": "2026-12-16T20:49:29.067351+00:00"
+ },
+ {
+  "id": "b1b8d6074698",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/europa/20261216-india-y-la-ue-sellan-la-madre-de-todos-los-acuerdos-un-pacto-que-conecta-el-25-del-pib-mundial",
+  "titulo": "India y la Unión Europea concretan un megapacto de libre comercio",
+  "resumen": "El primer ministro Narendra Modi firmó en Bruselas un tratado de libre comercio entre India y la Unión Europea, negociado durante casi dos décadas. El acuerdo vincula el 25 % del PIB global y consolida al bloque europeo como el socio comercial clave de Nueva Delhi. Este pacto ocurre tras registrarse un volumen de intercambio de 180.000 millones de euros en 2025.",
+  "categoria": "Economía",
+  "fecha": "2026-12-16T20:49:29.067351+00:00"
+ },
+ {
   "id": "1edcdfcebfdc",
   "fuente": "BBC Mundo",
   "enlace": "https://www.bbc.com/mundo/articles/ck7v2p8d02y0o?at_medium=RSS&at_campaign=rss",
@@ -1240,113 +1348,5 @@
   "resumen": "De acuerdo con un testimonio presentado ante el Congreso, la empresa Nvidia aceptó condiciones no reveladas de las autoridades chinas para concretar una operación clave. La noticia se divulgó días antes de que su director ejecutivo, Jensen Huang, sea cuestionado por los riesgos de seguridad nacional vinculados a una ejecutiva sospechosa de espionaje.",
   "categoria": "Economía",
   "fecha": "2026-12-08T09:39:32.133482+00:00"
- },
- {
-  "id": "5435929fdd1c",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/la-policía-de-australia-arresta-a-un-supuesto-espía-de-china/a-80163811?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "Autoridades australianas capturan a un sospechoso de realizar espionaje para China",
-  "resumen": "Un ciudadano australiano fue arrestado por la policía de su país tras ser señalado como presunto espía. Al detenido se le acusa de haber recopilado información destinada al Ministerio de Seguridad Estatal de China.",
-  "categoria": "Política",
-  "fecha": "2026-12-08T09:39:32.133482+00:00"
- },
- {
-  "id": "64632effb3c1",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/c9p83dln0152o?at_medium=RSS&at_campaign=rss",
-  "titulo": "Retoman los trabajos de rastreo del vuelo MH370 a más de diez años de su extravío",
-  "resumen": "La búsqueda del avión perteneciente a Malaysia Airlines se ha puesto en marcha nuevamente tras cumplirse más de una década de su desaparición en 2014. Este evento derivó en uno de los operativos de localización más masivos en la historia de la aviación.",
-  "categoria": "Sociedad",
-  "fecha": "2026-12-08T09:39:32.133482+00:00"
- },
- {
-  "id": "8cd5fe081ec7",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/cxzd9gpg204qo?at_medium=RSS&at_campaign=rss",
-  "titulo": "Excomandantes israelíes protegen a recolectores palestinos en Cisjordania",
-  "resumen": "Ante el aumento de la violencia por parte de colonos durante este año, antiguos comandantes israelíes participan como voluntarios para resguardar a la población palestina. Su objetivo es evitar agresiones mientras estas personas realizan la recolección de aceitunas.",
-  "categoria": "Conflictos",
-  "fecha": "2026-12-08T09:39:32.133482+00:00"
- },
- {
-  "id": "a2520fdbb12f",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/ciencia-y-tecnolog%C3%ADas/20261208-la-nasa-revela-las-primeras-fotograf%C3%ADas-de-roman-el-telescopio-que-cartograf%C3%ADa-el-cosmos",
-  "titulo": "La NASA difunde las primeras imágenes captadas por el telescopio espacial Roman",
-  "resumen": "La NASA presentó el lunes 7 de diciembre las primeras fotografías del telescopio espacial Roman, que muestran galaxias, nebulosas y cerca de 300 millones de estrellas. El instrumento pondrá a prueba una tecnología para bloquear la luz estelar y examinar los planetas circundantes. Dicho método podría facilitar la búsqueda de indicios de vida en misiones futuras.",
-  "categoria": "Ciencia y Tecnología",
-  "fecha": "2026-12-08T09:39:32.133482+00:00"
- },
- {
-  "id": "aab7875c3b00",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/departamento-de-estado-de-ee-uu-confirma-violación-de-ciberseguridad/a-80163846?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "El Departamento de Estado de Estados Unidos ratifica un fallo de ciberseguridad",
-  "resumen": "El Departamento de Estado confirmó que sus plataformas digitales sufrieron un problema de seguridad informática. Esta vulneración es el evento más reciente registrado en los sistemas gubernamentales de Estados Unidos.",
-  "categoria": "Política",
-  "fecha": "2026-12-08T09:39:32.133482+00:00"
- },
- {
-  "id": "aeb8f5e87938",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/video/20261208-m%C3%A9xico-aumenta-el-salario-m%C3%ADnimo-y-reduce-la-jornada-laboral",
-  "titulo": "México impulsa reforma laboral para incrementar salarios y recortar la jornada semanal",
-  "resumen": "En acuerdo con las empresas, México oficializó una reforma laboral que bajará la jornada semanal de 48 a 46 horas e incrementará los salarios mínimos. Las alzas serán del 10,5 % a nivel general y del 5 % en la frontera norte, superando así los 10.500 y 14.000 pesos mensuales en cada zona. La decisión se da mientras se evalúa la repercusión de estos aumentos en la inflación.",
-  "categoria": "Economía",
-  "fecha": "2026-12-08T09:39:32.133482+00:00"
- },
- {
-  "id": "0095d5463602",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/c3x29r1750rxo?at_medium=RSS&at_campaign=rss",
-  "titulo": "Un experimento para delegar la organización personal en la inteligencia artificial",
-  "resumen": "Durante un mes, una persona le dio acceso a sus datos y dispositivos a un agente de inteligencia artificial para evaluar su impacto en la gestión diaria. El objetivo del proceso fue comprobar si esta tecnología podía facilitar la administración de la vida personal hasta brindar tranquilidad.",
-  "categoria": "Ciencia y Tecnología",
-  "fecha": "2026-12-07T21:23:09.765852+00:00"
- },
- {
-  "id": "05f7f239d179",
-  "fuente": "El País - Internacional",
-  "enlace": "https://elpais.com/internacional/2026-12-07/malasia-vuelve-a-buscar-los-restos-del-vuelo-mh370-el-mayor-misterio-de-la-aviacion-comercial.html",
-  "titulo": "Reanudan la búsqueda del vuelo MH370 tras doce años de su desaparición",
-  "resumen": "La compañía Ocean Infinity ha retomado los trabajos para localizar los restos del avión de Malaysia Airlines. Esta nueva búsqueda ocurre 12 años después del extravío de la aeronave y tras una operación previa que finalizó sin éxito en enero.",
-  "categoria": "Sociedad",
-  "fecha": "2026-12-07T21:23:09.765852+00:00"
- },
- {
-  "id": "0b2149ca65f7",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZUJyRGJReFZnREY5NF9jcWJncENpNzMwSWE0RWpsWFVjbkI4M0FzR3pOaGxjU1k3bDZGNHcyNklXaTVzVXdCbXdDOG5WXzZFRjZmTjEwd3Q3dGZmV2VFWlFBVll5cGNtX18zSXZtTFlTZm9ZOHFlcTFSaC02VmRreExNX3dIb1FBRlNZ?oc=5",
-  "titulo": "Resumen de las primeras jornadas del Campeonato Mundial de Dardos 2026/27",
-  "resumen": "Se emitió un repaso con los acontecimientos de los dos primeros días de la ronda inicial del Campeonato Mundial de Dardos 2026/27. La cobertura del evento deportivo contó con una transmisión en vivo mediante ESPN Deportes.",
-  "categoria": "Deportes",
-  "fecha": "2026-12-07T21:23:09.765852+00:00"
- },
- {
-  "id": "0e6a17f3b64e",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaXAwSk5pM1VBa0VsVFN6dlFndEZtVy15anRwX3FJR1JiSGViWjh6T0dGV29jaVNWUHpuUzZfUHNDTE5WVndZZEhQNXlfZUIxN0V1bzZkdnYwRGtlelNtX2xqRmlvYnV6T3p4ODlxSjlrdnN5SXBBaDdHSnIteGFtby16aUNRQS1IazhJ?oc=5",
-  "titulo": "Quedan definidos los semifinalistas del Mundial Sub-17",
-  "resumen": "Los equipos clasificados a la fase semifinal de la Copa Mundial Sub-17 ya están confirmados. El pase a esta ronda se logró tras registrarse dos victorias consecutivas mediante remontadas en el marcador.",
-  "categoria": "Deportes",
-  "fecha": "2026-12-07T21:23:09.765852+00:00"
- },
- {
-  "id": "1be049d8084b",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU19MMk1TNXQxajl1UnBPbHcwSXBKNnJvZVB5cmJJRXBITS1NWUNLY1pVYnVGdDdYaTJlU2ZqTlVPTExId0dXRUpPT1NLZzRmRWo3SW9Kam1yc0NZNVlsR25weF9aTkNIU0htNDI1VERveTExQkUwWkxKV192WXRUQkY2aFdBQm5VQkc5TlNzR0psYVM2TURBVkFJd25QcU5HS3V6ZmJrQkI?oc=5",
-  "titulo": "Ulan Bator se posiciona entre las diez ciudades más contaminadas del planeta",
-  "resumen": "El 7 de diciembre de 2026, la ciudad de Ulan Bator se ubicó dentro del ranking de las diez urbes con mayor contaminación a nivel mundial. El reporte fue dado a conocer por la organización IQAir.",
-  "categoria": "Medio Ambiente",
-  "fecha": "2026-12-07T21:23:09.765852+00:00"
- },
- {
-  "id": "1e86d10fe4e8",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/video/20261207-ir%C3%A1n-considera-continuista-el-posible-cambio-de-gobierno-en-israel-no-nos-importa-en-absoluto",
-  "titulo": "Irán considera continuista la eventual sustitución de Benjamín Netanyahu en Israel",
-  "resumen": "El Gobierno de Irán calificó como continuista la posible llegada al poder del opositor Gadi Eisenkot en reemplazo de Benjamín Netanyahu tras los comicios israelíes. El portavoz de la cancillería iraní sostuvo que las disputas internas de Israel no les importan en absoluto. Además, aseguró que la línea de quienes lideran ese régimen implica dar continuidad a la ocupación y al genocidio.",
-  "categoria": "Política",
-  "fecha": "2026-12-07T21:23:09.765852+00:00"
  }
 ]
