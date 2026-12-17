@@ -1,5 +1,41 @@
 [
  {
+  "id": "0b3fa922704d",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/recuperan-chips-de-nvidia-robados-con-valor-de-cientos-de-millones/a-80252712?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "Hallan en California un valioso cargamento de chips de Nvidia que había sido sustraído",
+  "resumen": "Un envío de componentes microelectrónicos valuado en cientos de millones de dólares fue localizado a comienzos de diciembre cerca de Los Ángeles. Este suceso no constituye un caso aislado, pues no es la primera ocasión en que se registra el hurto de esta tecnología en territorio californiano.",
+  "categoria": "Economía",
+  "fecha": "2026-12-17T15:07:50.313063+00:00"
+ },
+ {
+  "id": "0da7d58ef7eb",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
+  "titulo": "Donald Trump frena una iniciativa legal para revelar más documentos del caso Epstein",
+  "resumen": "El mandatario bloqueó un proyecto de ley pocos minutos antes de que concluyera el plazo legal para su tramitación. La norma vetada habría obligado a las autoridades gubernamentales a difundir más expedientes relacionados con el difunto agresor sexual.",
+  "categoria": "Política",
+  "fecha": "2026-12-17T15:07:50.313063+00:00"
+ },
+ {
+  "id": "25ad8d2c622f",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/multa-multimillonaria-la-ue-castiga-a-tiktok-por-su-diseño-adictivo/a-80251435?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "Sanción millonaria de la Unión Europea a TikTok por no mitigar los riesgos de su interfaz adictiva",
+  "resumen": "La Comisión Europea multó a la red social con 1.910 millones de euros tras constatar una infracción a la Ley de Servicios Digitales. La medida castiga la falta de evaluación sobre los efectos perjudiciales que el diseño de la aplicación causa en la salud física y mental de quienes la utilizan.",
+  "categoria": "Ciencia y Tecnología",
+  "fecha": "2026-12-17T15:07:50.313063+00:00"
+ },
+ {
+  "id": "577f473d27dc",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/europa/20261217-el-primer-ministro-brit%C3%A1nico-propone-reemplazar-la-c%C3%A1mara-de-los-lores-por-un-senado-electo",
+  "titulo": "Proponen reemplazar la Cámara de los Lores por un Senado elegido por votación",
+  "resumen": "Burnham planteó una modificación institucional orientada a disolver la actual Cámara de los Lores. La iniciativa busca establecer en su lugar un organismo senatorial cuyos miembros sean designados por vía electoral.",
+  "categoria": "Política",
+  "fecha": "2026-12-17T15:07:50.313063+00:00"
+ },
+ {
   "id": "041f081ab4f8",
   "fuente": "BBC Mundo",
   "enlace": "https://www.bbc.com/mundo/articles/c67422ldpxw3o?at_medium=RSS&at_campaign=rss",
@@ -1311,42 +1347,6 @@
   "titulo": "Una reclusa belga escapa de prisión tras suplantar la identidad de su hija adolescente",
   "resumen": "Una psiquiatra encarcelada por el asesinato de su cónyuge logró fugarse de prisión tras intercambiar sus prendas de vestir con su hija de 15 años. Mientras la menor permaneció retenida dentro del recinto penitenciario, la mujer concretó la huida en compañía de su actual pareja sentimental.",
   "categoria": "Sociedad",
-  "fecha": "2026-12-08T23:00:47.256620+00:00"
- },
- {
-  "id": "1dc53d8f4f4c",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/cmedqp2we1v4o?at_medium=RSS&at_campaign=rss",
-  "titulo": "Ulrich Siegmund hace historia al asumir el mando de un estado federado alemán con la ultraderecha",
-  "resumen": "El dirigente de la formación AfD se convirtió en el primer representante de extrema derecha en liderar un estado en Alemania desde 1945. Nacido en las inmediaciones de Berlín tras el proceso de reunificación, Siegmund tuvo una etapa previa de militancia en la centroderecha y se dedicó al comercio de fragancias antes de imponerse en los comicios regionales.",
-  "categoria": "Política",
-  "fecha": "2026-12-08T23:00:47.256620+00:00"
- },
- {
-  "id": "1f960f12143a",
-  "fuente": "El País - Internacional",
-  "enlace": "https://elpais.com/internacional/2026-12-08/lecornu-recurre-al-decreto-para-aprobar-los-presupuestos-y-se-arriesga-a-que-una-mocion-de-censura-tumbe-el-gobierno.html",
-  "titulo": "El uso del decreto presupuestario arriesga la continuidad del Ejecutivo ante una moción de censura",
-  "resumen": "Lecornu determinó avalar los presupuestos estatales mediante un decreto, una medida que deja al Gobierno expuesto a una posible moción de censura promovida para destituirlo. Ante el respaldo anunciado por la izquierda para cesar a la administración, la supervivencia del gabinete y la ratificación de las cuentas dependen de la postura que adopte la ultraderecha de Marine Le Pen.",
-  "categoria": "Política",
-  "fecha": "2026-12-08T23:00:47.256620+00:00"
- },
- {
-  "id": "423c782a91f8",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/video/20261208-siria-dos-a%C3%B1os-despu%C3%A9s-de-la-ca%C3%ADda-de-bashar-al-assad-entre-la-celebraci%C3%B3n-y-la-reconstrucci%C3%B3n",
-  "titulo": "Siria conmemora dos años sin el régimen de Assad en medio de retos de reconstrucción",
-  "resumen": "A dos años del cese del gobierno de Bashar al-Assad, miles de ciudadanos en Damasco y Alepo celebran la libertad, el fin de la represión y la salida de prisioneros. Sin embargo, el país continúa lidiando con grandes desafíos para consolidar su estabilidad y lograr su reconstrucción. Ante este panorama, la población mantiene altas expectativas respecto a la gestión de las nuevas autoridades.",
-  "categoria": "Sociedad",
-  "fecha": "2026-12-08T23:00:47.256620+00:00"
- },
- {
-  "id": "427f4fa32929",
-  "fuente": "El País - Internacional",
-  "enlace": "https://elpais.com/internacional/2026-12-08/el-lider-de-la-ultraderechista-afd-envuelve-una-agenda-radical-en-simpatia-y-cercania.html",
-  "titulo": "Trayectoria política de Ulrich Siegmund y la conformación de su gabinete",
-  "resumen": "Ulrich Siegmund formó parte de los democristianos durante seis años antes de dar el paso hacia la extrema derecha. Por otro lado, se conoció que su equipo de gobierno estará integrado de forma exclusiva por hombres.",
-  "categoria": "Política",
   "fecha": "2026-12-08T23:00:47.256620+00:00"
  }
 ]
