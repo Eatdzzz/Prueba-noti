@@ -1,5 +1,113 @@
 [
  {
+  "id": "041f081ab4f8",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/articles/c67422ldpxw3o?at_medium=RSS&at_campaign=rss",
+  "titulo": "Cuatro cascos azules de la ONU fallecen por un disparo de artillería israelí en los Altos del Golán",
+  "resumen": "Cuatro integrantes nepalíes de las fuerzas de paz de la ONU perdieron la vida en los Altos del Golán. El deceso ocurrió cuando un proyectil de artillería del ejército israelí impactó involuntariamente una posición de las Naciones Unidas.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-17T04:32:49.528631+00:00"
+ },
+ {
+  "id": "144048384311",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTlpwM3J0QndGSHNUYTN4VkYzQzNLbjRZcVRKQ21zeUN6YXJuUW1yUXBRNk54RHBHOGNIdEJ4UVdnUTVrTDgybE13S3Vmb3lUZE9hb3UybDBJSlQ2RmNLbllENWlVemd6Z1c5RG9TejY5NlJlX2xEQWxkOWpmVi1qTUVYelNQdnY2?oc=5",
+  "titulo": "Presentan el Informe sobre las Migraciones en el Mundo 2026",
+  "resumen": "ReliefWeb ha dado a conocer el Informe sobre las Migraciones en el Mundo 2026. Esta publicación abarca los datos e información referente a la situación migratoria global correspondiente a dicho año.",
+  "categoria": "Sociedad",
+  "fecha": "2026-12-17T04:32:49.528631+00:00"
+ },
+ {
+  "id": "2c8de0ea9258",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/articles/cqgm3020y14do?at_medium=RSS&at_campaign=rss",
+  "titulo": "Madre exige justicia y demanda al gobierno malasio tras el asesinato de su hija en una escuela",
+  "resumen": "Aapple Wong emprendió acciones legales tras la absolución del joven de 14 años que mató a su hija en el colegio. La demanda de la madre está dirigida contra el menor, sus padres, el personal escolar y el gobierno de Malasia.",
+  "categoria": "Sociedad",
+  "fecha": "2026-12-17T04:32:49.528631+00:00"
+ },
+ {
+  "id": "4f0a56a17bbe",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdXhkdjE1RWQzTy1ZQ240MjlTaENBRE1SckJ0UlV2YVhGbDZ1VmZUeWRvZlYyZWVWTm1GSUQ4Z3NrQ2pwbXNGWDhyd3lQR3hOUjBpTmp6VVdtN0RZdEVfbVB2UFpVSm13U2pXMnBJQWRZTDhyYnRqVnpsN1RVN180ZjlsdzZwbUhiWldzU3VhRDI?oc=5",
+  "titulo": "El Salvador albergará la Copa Mundial de Fútbol Playa 2027",
+  "resumen": "El Salvador fue seleccionado para ser la sede de la Copa Mundial de Fútbol Playa en el año 2027. La información sobre la organización del evento fue dada a conocer por el sitio especializado futbolmundial.com.",
+  "categoria": "Deportes",
+  "fecha": "2026-12-17T04:32:49.528631+00:00"
+ },
+ {
+  "id": "5a2263254f69",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/filipinas-senado-vota-veredicto-en-juicio-político-de-sara-duterte/a-80246534?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "El Senado filipino delibera sobre la destitución de la vicepresidenta Sara Duterte",
+  "resumen": "Los miembros del Senado de Filipinas emiten su voto decisivo en el juicio político contra la vicepresidenta Sara Duterte. Se requiere una mayoría de al menos 14 votos sobre un total de 20 senadores para hacer efectiva su remoción del cargo.",
+  "categoria": "Política",
+  "fecha": "2026-12-17T04:32:49.528631+00:00"
+ },
+ {
+  "id": "5ef3aac7b3a3",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRmlMd0dNa1pMeTBMdDdYYTB0WDk1bVJkbFNCRklKUUtFcFRXMGJOdWxzVnA0YXZpMFU5RWJaOXVnMEFMMWwwajRDNFRseTNYcXJ0UVlJR21YeWNvZzB3Y1B5MFJjM1hrVS1iQ3NzZXB1Y1F4TDVTcWlDWGtpYVFNeTY4SGFfMHVGd0czZ3g1TzVPR3FNUGNkLUx6VXVfMGM4MHhXaXVaRmlOS1pTdFNHb2piUmNldw?oc=5",
+  "titulo": "World Aquatics se pronuncia ante la amenaza de exclusión olímpica para dos disciplinas acuáticas",
+  "resumen": "El organismo rector World Aquatics ha emitido una respuesta oficial tras evaluarse la eventual salida del waterpolo y de las aguas abiertas de las Olimpiadas. La entidad reaccionó públicamente para fijar su postura sobre el futuro olímpico de ambos deportes.",
+  "categoria": "Deportes",
+  "fecha": "2026-12-17T04:32:49.528631+00:00"
+ },
+ {
+  "id": "690761c30aa6",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/video/20261217-informe-desde-buenos-aires-milei-logra-aprobar-su-reforma-electoral",
+  "titulo": "Argentina ratifica la reforma electoral del Ejecutivo nacional en plena contracción económica",
+  "resumen": "El Congreso argentino aprobó la propuesta de Javier Milei que cancela las primarias PASO previas a 2027 y modifica regulaciones sobre propaganda, debates y candidaturas. La decisión coincide con el ingreso del país en recesión técnica tras registrar dos trimestres consecutivos de caída en la economía.",
+  "categoria": "Política",
+  "fecha": "2026-12-17T04:32:49.528631+00:00"
+ },
+ {
+  "id": "6fddd1c9121f",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-por-qu%C3%A9-colombia-rompe-relaciones-con-cuba-y-nicaragua-y-qu%C3%A9-papel-juega-trump-en-esa-decisi%C3%B3n",
+  "titulo": "Abelardo de la Espriella rompe los lazos diplomáticos de Colombia con Cuba y Nicaragua",
+  "resumen": "El dirigente Abelardo de la Espriella retiró a Colombia de sus relaciones diplomáticas con Cuba y Nicaragua, distanciándose de un antiguo garante de paz y de un rival geopolítico. La ruptura ocurre en un contexto donde el gobierno estadounidense de Donald Trump ejerce presión hacia La Habana para un cambio de régimen.",
+  "categoria": "Política",
+  "fecha": "2026-12-17T04:32:49.528631+00:00"
+ },
+ {
+  "id": "85dd187e2c26",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/video/20261217-la-guerra-h%C3%ADbrida-afecta-tambi%C3%A9n-a-am%C3%A9rica-latina",
+  "titulo": "El avance de las estrategias de guerra híbrida en el crimen organizado latinoamericano",
+  "resumen": "Grupos armados en territorios como México, Colombia y Ecuador recurren a la violencia, la corrupción, la tecnología y redes transnacionales para incrementar su dominio. Este modo de operación fue evaluado por Fernando Vaccotti, capitán de navío retirado uruguayo y exasesor de seguridad para la ONU. El análisis aborda cómo este modelo de conflicto no convencional redefine el accionar delictivo regional.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-17T04:32:49.528631+00:00"
+ },
+ {
+  "id": "9e3e590499e3",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/articles/crq5vn5qlpjvo?at_medium=RSS&at_campaign=rss",
+  "titulo": "La disputa por el control de las armas profundiza la división interna en Líbano",
+  "resumen": "La posesión del arsenal en manos de la milicia de Hezbolá se mantiene en el núcleo de las tensiones internas en Líbano. Esta discrepancia histórica sobre quién cuenta con la legitimidad de portar armamento sigue fracturando al país.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-17T04:32:49.528631+00:00"
+ },
+ {
+  "id": "b68c7af9c606",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/la-ue-arropa-a-ucrania-e-insta-a-rusia-a-poder-negociar-la-paz-en-g20/a-80246465?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "La representación de Ucrania se hace notar en la cumbre del G20 con respaldo europeo",
+  "resumen": "António Costa, presidente del Consejo Europeo, afirmó que la postura ucraniana se encontró representada durante el encuentro del G20. Con ello, la Unión Europea subrayó la presencia e importancia de dicha nación en el foro multilateral.",
+  "categoria": "Política",
+  "fecha": "2026-12-17T04:32:49.528631+00:00"
+ },
+ {
+  "id": "baac48d10a34",
+  "fuente": "El País - Internacional",
+  "enlace": "https://elpais.com/internacional/2026-12-16/xi-y-trump-de-tu-a-tu.html",
+  "titulo": "Intereses personales se anteponen a los riesgos de la inteligencia artificial en las potencias mundiales",
+  "resumen": "Los dirigentes de las mayores superpotencias del planeta muestran una mayor inquietud por sus propios asuntos que por establecer salvaguardas para la inteligencia artificial. Esta postura deja en un segundo plano las garantías y precauciones necesarias en torno al desarrollo tecnológico.",
+  "categoria": "Política",
+  "fecha": "2026-12-17T04:32:49.528631+00:00"
+ },
+ {
   "id": "03a52ebe0c0c",
   "fuente": "Reuters World (vía Google News)",
   "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONldsSVJuLWotbFd2VFhtbXR4QUhHdm1takFZclBldWpOdGF1eUlEaG1wVFFlMzVsU3RSZjRCQjZtS19xS1JPX095RkNQM1VXTVgwVXpRYnpQbXFwTDhWMTZSWXk5VUlDWWg4UFZRZFlKVzE1RTBHZzcyWkV4N25TbERScExRVHJMN0RndQ?oc=5",
@@ -1240,113 +1348,5 @@
   "resumen": "Ulrich Siegmund formó parte de los democristianos durante seis años antes de dar el paso hacia la extrema derecha. Por otro lado, se conoció que su equipo de gobierno estará integrado de forma exclusiva por hombres.",
   "categoria": "Política",
   "fecha": "2026-12-08T23:00:47.256620+00:00"
- },
- {
-  "id": "4cf46858d902",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/china-y-el-g20-así-quiere-pekín-cambiar-las-reglas-del-juego/a-80173616?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "Los planes de Pekín para redefinir el orden económico en el G20",
-  "resumen": "Pekín busca ajustar el orden económico global para alinearlo de forma más conveniente con sus intereses. En el marco de la cumbre de Miami, el país tendrá la ocasión de incrementar su influencia y reconocimiento internacional. Asimismo, intentará consolidar su posicionamiento como portavoz del Sur global.",
-  "categoria": "Economía",
-  "fecha": "2026-12-08T23:00:47.256620+00:00"
- },
- {
-  "id": "57e44b556643",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/ckd71xdq5pleo?at_medium=RSS&at_campaign=rss",
-  "titulo": "El particular camino de Luis Carlos Rúa hacia el Senado colombiano",
-  "resumen": "Luis Carlos Rúa logró ganar un asiento en el Senado de Colombia gracias a las denuncias ciudadanas que difundía usando un disfraz de elefante blanco. A raíz de este trabajo y notoriedad, la revista Time lo ha catalogado como una estrella emergente. El congresista conversó sobre su experiencia en una entrevista.",
-  "categoria": "Política",
-  "fecha": "2026-12-08T23:00:47.256620+00:00"
- },
- {
-  "id": "5a0894618e98",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HeEE2Z1FzSWpkdUtMcXFhdlVYb2lZX1NRdU5tM09qVTVRb0pPb3JzVy16aFZ6UlpkV2h6THdVT0YycXBMdXRMYVh2d3BOUDNILVpDOFZyYXBBSElPci1EcWp4Y3lmV1VUMXc?oc=5",
-  "titulo": "El elenco de ‘Dune: 3’ exhibe llamativos atuendos en su gira promocional",
-  "resumen": "Durante la gira de prensa internacional de ‘Dune: 3’, se dieron a conocer fotografías con los destacados atuendos lucidos por el elenco. Entre las figuras presentes en esta exhibición mediática se encuentran Zendaya, Anya Taylor-Joy y Timothée Chalamet.",
-  "categoria": "Cultura",
-  "fecha": "2026-12-08T23:00:47.256620+00:00"
- },
- {
-  "id": "62803b38f9c7",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/hutíes-de-yemen-amenazan-rascacielos-de-riad-tras-nuevo-ataque-saudita/a-80173624?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "Rebeldes hutíes de Yemen lanzan advertencias contra rascacielos en Riad",
-  "resumen": "Las fuerzas hutíes amenazaron los rascacielos de la capital saudita luego de una nueva ofensiva militar en su contra. Esta advertencia responde a los múltiples bombardeos efectuados por Arabia Saudita sobre la ciudad de Saná y diversas zonas controladas por los insurgentes.",
-  "categoria": "Conflictos",
-  "fecha": "2026-12-08T23:00:47.256620+00:00"
- },
- {
-  "id": "6aa908fc5645",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/video/20261208-trump-amenaza-cortar-la-ayuda-a-ucrania-si-no-se-aprueba-el-presupuesto",
-  "titulo": "Trump vincula la ayuda a Ucrania con el acuerdo del presupuesto federal",
-  "resumen": "Donald Trump advirtió con suspender los fondos de ayuda a Ucrania si no se ratifica el presupuesto en el Congreso estadounidense. En la actualidad, legisladores demócratas y republicanos continúan sin alcanzar un consenso para financiar las actividades de la Administración federal. De no lograrse una prórroga antes del viernes 11 de diciembre, se desencadenará un cierre parcial del Gobierno.",
-  "categoria": "Política",
-  "fecha": "2026-12-08T23:00:47.256620+00:00"
- },
- {
-  "id": "6f90bba2174e",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/alemania-primer-jefe-de-gobierno-regional-de-ultraderecha-desde-1945/a-80173675?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "Histórica asunción de un líder de ultraderecha en un estado federado alemán",
-  "resumen": "Ulrich Siegmund se convirtió en el primer político de un partido calificado como de extrema derecha por la inteligencia estatal en encabezar Sajonia-Anhalt. Esta designación marca un hecho sin precedentes en la conducción de un gobierno regional en Alemania desde 1945. Su llegada al poder sitúa la atención sobre la administración de este estado federado.",
-  "categoria": "Política",
-  "fecha": "2026-12-08T23:00:47.256620+00:00"
- },
- {
-  "id": "0b0e2b9a6a06",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeTJrc0pKSFk5X0hPbmJoTU9NNmh6WlFSeDFaSjA4RFFBTlVFUGwxRlByX2ZwV2JRRExia3NSZ0laSEFYSGNZTWNiTTctQVhBRGdELWlPbGVOZnd2dElSV0x2Qy05c28zQnJOcXQ5RTkyZFZHdVJOLVo1NjRWbGdjci1n?oc=5",
-  "titulo": "La eliminación de Japón en el Mundial Sub-17 concluye la participación asiática",
-  "resumen": "La salida de la selección japonesa del Mundial Sub-17 marcó el final de la presencia del continente asiático en la competición. Con este resultado se cierra un año desfavorable para los equipos de dicha región.",
-  "categoria": "Deportes",
-  "fecha": "2026-12-08T09:39:32.133482+00:00"
- },
- {
-  "id": "172fe7e7565c",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdWI4dGItN29qclVINHdEel9ySEl2aUhMb1BlNzVvd3JnUzB0R0ZLYnllWGxRZTJ6QnpPQ2tUUzN3VUJ6V1dVMUxzU2s3Y1Y1OWtTekpLS1EyU3BRM3lxMzJtQVUyUHJqaXNVbklWb19RUGEwNzQ4d1ZMLWZsempmdllxM2VJVi1OOThz?oc=5",
-  "titulo": "ESPN Deportes transmite el resumen del Campeonato Mundial de Dardos",
-  "resumen": "Se emitió en vivo el programa de resumen sobre las dos primeras jornadas de la ronda inicial del Campeonato Mundial de Dardos 2026/27. La transmisión de esta cobertura deportiva se realizó por medio de ESPN Deportes.",
-  "categoria": "Deportes",
-  "fecha": "2026-12-08T09:39:32.133482+00:00"
- },
- {
-  "id": "345b3c487616",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/elecciones-en-sajonia-anhalt-la-extrema-derecha-intenta-gobernar/live-80164862?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "La extrema derecha busca liderar el gobierno del estado de Sajonia-Anhalt",
-  "resumen": "El partido AfD aspira a asumir la gestión del estado alemán de Sajonia-Anhalt con Ulrich Siegmund como candidato. De ganar, Siegmund se convertiría en el primer mandatario regional de extrema derecha en Alemania desde la derrota del nazismo en 1945.",
-  "categoria": "Política",
-  "fecha": "2026-12-08T09:39:32.133482+00:00"
- },
- {
-  "id": "376b814b12b3",
-  "fuente": "El País - Internacional",
-  "enlace": "https://elpais.com/internacional/2026-12-08/la-vida-bajo-el-asedio-de-los-drones-en-el-ultimo-10-del-donbas-en-manos-de-ucrania.html",
-  "titulo": "El avance ruso complica la supervivencia en la región del Donbás",
-  "resumen": "Las condiciones de vida en el frente del Donbás sufren complicaciones debido a las acciones de las tropas rusas. Actualmente, Ucrania mantiene la gestión de solo un diez por ciento de dicho territorio, donde las ciudades enfrentan el asedio constante de drones.",
-  "categoria": "Conflictos",
-  "fecha": "2026-12-08T09:39:32.133482+00:00"
- },
- {
-  "id": "437dd1696b24",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/cmy861e5jye7o?at_medium=RSS&at_campaign=rss",
-  "titulo": "La NASA difunde las primeras fotografías tomadas por su nuevo telescopio espacial",
-  "resumen": "La agencia NASA hizo públicas las primeras imágenes del cosmos captadas por el potente telescopio Nancy Grace Roman. Estas fotografías representan los registros iniciales logrados por este nuevo dispositivo en el espacio.",
-  "categoria": "Ciencia y Tecnología",
-  "fecha": "2026-12-08T09:39:32.133482+00:00"
- },
- {
-  "id": "43e7aaed5140",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/ciencia-y-tecnolog%C3%ADas/20261208-nvidia-acept%C3%B3-condiciones-chinas-no-divulgadas-para-asegurarse-una-tecnolog%C3%ADa-clave",
-  "titulo": "Nvidia habría aceptado exigencias secretas de China para autorizar una transacción crucial",
-  "resumen": "De acuerdo con un testimonio presentado ante el Congreso, la empresa Nvidia aceptó condiciones no reveladas de las autoridades chinas para concretar una operación clave. La noticia se divulgó días antes de que su director ejecutivo, Jensen Huang, sea cuestionado por los riesgos de seguridad nacional vinculados a una ejecutiva sospechosa de espionaje.",
-  "categoria": "Economía",
-  "fecha": "2026-12-08T09:39:32.133482+00:00"
  }
 ]
