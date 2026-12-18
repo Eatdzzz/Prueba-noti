@@ -1,5 +1,41 @@
 [
  {
+  "id": "25040b8a98cc",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261218-la-onu-sin-sucesor-qu%C3%A9-pasar%C3%A1-tras-la-inminente-salida-de-guterres",
+  "titulo": "La falta de consenso para relevar a António Guterres deja a la ONU al borde de un vacío de liderazgo",
+  "resumen": "El Consejo de Seguridad aún no logra ponerse de acuerdo sobre quién tomará las riendas de la ONU tras la salida de António Guterres. Si no se alcanza una resolución antes del 31 de diciembre, la organización afrontará el inicio del próximo año sin una dirigencia establecida. Para evitar este escenario, los responsables sostendrán un encuentro el lunes con el objetivo de designar al menos una conducción interina.",
+  "categoria": "Política",
+  "fecha": "2026-12-18T23:32:35.124382+00:00"
+ },
+ {
+  "id": "42a29f799e9b",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/francia-lecornu-consigue-aprobación-de-presupuesto-para-2027/a-80265356?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "Francia aprueba su presupuesto para 2027 enfocado en disminuir el déficit",
+  "resumen": "El primer ministro francés logró que se apruebe el proyecto de presupuesto previsto para el año 2027. El plan económico incluye considerables disminuciones en los gastos públicos para situar el déficit en el 5 %.",
+  "categoria": "Economía",
+  "fecha": "2026-12-18T23:32:35.124382+00:00"
+ },
+ {
+  "id": "42c1413f0d21",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/articles/cwyvdv4m885po?at_medium=RSS&at_campaign=rss",
+  "titulo": "Condenan a más de 35 años de cárcel al atacante del director ejecutivo de UnitedHealthcare",
+  "resumen": "La justicia dictó este viernes una pena superior a los 35 años de prisión contra Luigi Mangione. El fallo responde a su responsabilidad en la muerte a tiros de Brian Thompson, quien lideraba la compañía de seguros de salud más relevante de Estados Unidos.",
+  "categoria": "Sociedad",
+  "fecha": "2026-12-18T23:32:35.124382+00:00"
+ },
+ {
+  "id": "466e1f22ae7b",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/articles/cm4gng91zd5po?at_medium=RSS&at_campaign=rss",
+  "titulo": "Se vuelve viral una entrevista de 1971 sobre igualdad de género",
+  "resumen": "Una antigua grabación de la BBC realizada en 1971 ha ganado gran difusión en los últimos días tras circular nuevamente. En el registro, Polly Weitzman y Vivienne Cole respondían y exponían su visión frente a la desigualdad que enfrentaban las mujeres.",
+  "categoria": "Sociedad",
+  "fecha": "2026-12-18T23:32:35.124382+00:00"
+ },
+ {
   "id": "116c541af52f",
   "fuente": "France 24",
   "enlace": "https://www.france24.com/es/video/20261218-los-estrenos-de-avengers-doomsday-y-duna-parte-tres-se-toman-los-cines",
@@ -1312,41 +1348,5 @@
   "resumen": "Una serie de detonaciones en una planta de municiones en Serbia dejó un saldo de al menos 11 personas fallecidas y más de 1.600 heridas. Ante la magnitud del incidente en las instalaciones castrenses, las autoridades del país no descartan que se haya tratado de un acto de sabotaje.",
   "categoria": "Conflictos",
   "fecha": "2026-12-12T23:39:09.741886+00:00"
- },
- {
-  "id": "9eddb29f4bb7",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/miles-de-personas-se-manifiestan-en-alemania-contra-la-ultraderecha/a-80210136?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "Miles de ciudadanos se movilizan en Alemania en rechazo a la ultraderecha",
-  "resumen": "Miles de personas marcharon en distintas localidades de Alemania para manifestar su postura contraria a los movimientos de ultraderecha. El principal foco de la protesta tuvo lugar en la Puerta de Brandeburgo, en Berlín, reuniendo a cerca de ocho mil participantes.",
-  "categoria": "Política",
-  "fecha": "2026-12-12T23:39:09.741886+00:00"
- },
- {
-  "id": "ab8203e80ead",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/europa-ee-uu-y-rusia-ofrecen-ayuda-a-serbia-tras-explosiones-masivas/a-80210334?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "La comunidad internacional brinda respaldo a Serbia tras graves explosiones cerca de Belgrado",
-  "resumen": "Naciones de Europa, Estados Unidos y Rusia ofrecieron asistencia a Serbia a raíz de los graves estallidos registrados en una planta de explosivos en las inmediaciones de la capital. La tragedia ocurrida en las instalaciones industriales provocó la muerte de 11 personas y más de 1.600 lesionados.",
-  "categoria": "Política",
-  "fecha": "2026-12-12T23:39:09.741886+00:00"
- },
- {
-  "id": "01ef1e41ee52",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/c6wy0lpxyl9jo?at_medium=RSS&at_campaign=rss",
-  "titulo": "Recomendaciones frente a los riesgos cibernéticos provocados por la inteligencia artificial",
-  "resumen": "El desarrollo de la inteligencia artificial está empezando a vulnerar los sistemas que han operado con estabilidad durante décadas. Ante este panorama, se han difundido cuatro pautas prácticas diseñadas por expertos para ayudar a la población a prepararse. El objetivo de estas medidas es ofrecer herramientas de protección frente al incremento de fallas e intrusiones informáticas.",
-  "categoria": "Ciencia y Tecnología",
-  "fecha": "2026-12-12T05:00:48.217607+00:00"
- },
- {
-  "id": "2ac603ae1ee4",
-  "fuente": "El País - Internacional",
-  "enlace": "https://elpais.com/internacional/historias-de-corresponsal/2026-12-12/la-guerra-cultural-del-azulejo-estalla-en-el-magreb.html",
-  "titulo": "Tensión patrimonial entre Marruecos y Argelia por el registro de mosaicos tradicionales",
-  "resumen": "El gobierno de Marruecos calificó de piratería la acción de Argelia de registrar ante la Unesco los mosaicos de azulejos esmaltados llamados zelliges. Estas piezas decorativas son representativas de edificaciones históricas destacadas, entre ellas la Alhambra. El hecho ha detonado una confrontación de índole cultural entre ambas naciones norteafricanas.",
-  "categoria": "Cultura",
-  "fecha": "2026-12-12T05:00:48.217607+00:00"
  }
 ]
