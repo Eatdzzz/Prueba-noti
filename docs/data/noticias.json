@@ -1,5 +1,113 @@
 [
  {
+  "id": "01fe0c42e470",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/spacex-aplaza-recuperación-de-cohete-starship/a-80268615?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "SpaceX posterga la recuperación de la nave Starship debido a una fuga",
+  "resumen": "La empresa espacial resolvió aplazar las labores para rescatar su cohete Starship luego de detectar un escape de propelentes. El equipo responsable proyecta concretar esta histórica misión en el transcurso de los días siguientes a la reparación.",
+  "categoria": "Ciencia y Tecnología",
+  "fecha": "2026-12-20T23:04:21.637657+00:00"
+ },
+ {
+  "id": "3c4e78382ab2",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261220-ataques-de-trump-en-el-caribe-y-el-pac%C3%ADfico-73-bombardeos-m%C3%A1s-de-250-muertos-y-denuncias-contra-ee-uu",
+  "titulo": "Cuestionan legalidad de bombardeos marítimos de Estados Unidos que dejan más de 250 muertos",
+  "resumen": "La ofensiva militar estadounidense denominada Operación Lanza del Sur acumula más de 250 personas fallecidas tras 73 ataques contra presuntas narcolanchas en aguas del Caribe y el Pacífico. La legitimidad de estas acciones ha sido denunciada por la ONU, abogados militares y allegados en Colombia, Ecuador y Trinidad y Tobago, debido a que Washington rara vez aporta pruebas sobre el cargamento de drogas ni identifica a las víctimas.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-20T23:04:21.637657+00:00"
+ },
+ {
+  "id": "49ffe373162d",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/eeuu-senado-aprueba-control-a-venta-de-chips-tras-escándalo-de-nvidia/a-80268587?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "El Senado estadounidense impulsa controles a la venta de chips de inteligencia artificial",
+  "resumen": "El Senado de Estados Unidos aprobó proyectos de ley diseñados para supervisar la distribución y comercio de microchips. El objetivo de estas medidas es impedir que herramientas avanzadas de inteligencia artificial lleguen al control de países competidores.",
+  "categoria": "Política",
+  "fecha": "2026-12-20T23:04:21.637657+00:00"
+ },
+ {
+  "id": "4aaa2fbac054",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/ataque-a-tiros-contra-simpatizantes-de-hezbolá-deja-al-menos-un-muerto/a-80268340?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "Tiroteo contra simpatizantes de Hezbolá provoca al menos un muerto",
+  "resumen": "Un ataque con armas de fuego dirigido hacia adeptos del movimiento Hezbolá dejó un saldo de al menos una persona sin vida. Las fuerzas armadas libanesas capturaron al sospechoso del tiroteo, aunque optaron por no divulgar su filiación política, credo religioso ni identidad.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-20T23:04:21.637657+00:00"
+ },
+ {
+  "id": "598b1a12804e",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261220-el-fen%C3%B3meno-lula-el-l%C3%ADder-progresista-de-81-a%C3%B1os-que-sigue-despertando-pasiones-enfrentadas",
+  "titulo": "Lula da Silva encara su nuevo mandato en un Brasil dividido",
+  "resumen": "El mandatario brasileño de 81 años se prepara para una investidura multitudinaria tras haber sido reelegido, centrando su agenda en la lucha contra la desigualdad y la soberanía del país. Sin embargo, su liderazgo continúa generando una marcada división social y un fuerte rechazo por parte de los sectores bolsonaristas.",
+  "categoria": "Política",
+  "fecha": "2026-12-20T23:04:21.637657+00:00"
+ },
+ {
+  "id": "665b4dfbe325",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/%C3%A1frica/20261220-ataques-con-drones-dejan-decenas-de-muertos-incluidos-ni%C3%B1os-en-un-campamento-de-desplazados-en-sud%C3%A1n",
+  "titulo": "Bombardeos con drones causan decenas de víctimas en un campamento de Sudán",
+  "resumen": "Naciones Unidas reportó que un ataque con aeronaves no tripuladas contra un asentamiento de desplazados cerca de Nyala dejó decenas de muertos, entre ellos varios menores de edad. Dicha urbe, administrada por el grupo paramilitar Fuerzas de Apoyo Rápido, ha sido blanco de recurrentes incursiones aéreas atribuidas a las fuerzas del Ejército.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-20T23:04:21.637657+00:00"
+ },
+ {
+  "id": "77ee5c73e28d",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/hutíes-reivindican-ataques-contra-puertos-e-instalaciones-sauditas/a-80268479?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "Los hutíes asumen la autoría de ofensivas contra puertos e instalaciones en Arabia Saudita",
+  "resumen": "El grupo insurgente de Yemen se adjudicó diversos ataques dirigidos a infraestructura portuaria y otros objetivos sauditas. Según afirmaron los propios rebeldes, estas operaciones representan una respuesta directa a los bombardeos ejecutados por la coalición liderada por Riad sobre Saná y Taiz.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-20T23:04:21.637657+00:00"
+ },
+ {
+  "id": "aaf91a8fbb79",
+  "fuente": "El País - Internacional",
+  "enlace": "https://elpais.com/internacional/2026-12-20/varios-muertos-en-la-explosion-de-un-vehiculo-en-iran-que-reaviva-el-temor-a-los-asesinatos-selectivos.html",
+  "titulo": "Un atentado contra un vehículo provoca dos muertes en Irán",
+  "resumen": "La explosión de un automóvil en territorio iraní causó el fallecimiento de dos personas, entre las que figura un especialista en tecnología de acuerdo con medios oficiales. El suceso, calificado como un atentado por la prensa estatal, ha reavivado la preocupación en el país frente a eventuales asesinatos selectivos.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-20T23:04:21.637657+00:00"
+ },
+ {
+  "id": "ab089a6da577",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/articles/crjwjjzg9479o?at_medium=RSS&at_campaign=rss",
+  "titulo": "Reclutan a menores para envenenar a decenas de militares en Ucrania",
+  "resumen": "Alrededor de sesenta soldados ucranianos han resultado afectados tras ser blanco de una táctica de envenenamiento atribuida a Rusia. Las autoridades policiales señalaron que para este fin se captó a adolescentes en situación de vulnerabilidad. Varias de las personas señaladas como sospechosas son menores de edad.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-20T23:04:21.637657+00:00"
+ },
+ {
+  "id": "c363a1d77c0f",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/articles/cxp808y98y8vo?at_medium=RSS&at_campaign=rss",
+  "titulo": "Penas de hasta 38 años de cárcel para bomberos y funcionarios por siniestros mortales en Chile",
+  "resumen": "La justicia chilena sentenció a siete bomberos y funcionarios forestales a penas de entre 20 y 38 años de prisión. Las condenas están vinculadas a los incendios ocurridos en 2024 en el país sudamericano. Aquella catástrofe dejó un saldo de más de 130 personas fallecidas.",
+  "categoria": "Sociedad",
+  "fecha": "2026-12-20T23:04:21.637657+00:00"
+ },
+ {
+  "id": "c3c9b6db2d5b",
+  "fuente": "El País - Internacional",
+  "enlace": "https://elpais.com/internacional/2026-12-20/ucrania-ataca-el-puente-de-crimea-con-mas-de-200-drones-y-misiles.html",
+  "titulo": "Ofensiva ucraniana contra el puente de Crimea y letal bombardeo ruso en Zaporiyia",
+  "resumen": "Las fuerzas ucranianas atacaron el puente de Crimea empleando más de doscientos drones y misiles. En otra acción militar, las tropas rusas bombardearon la zona de Zaporiyia. Esta última ofensiva provocó la muerte de cuatro personas y dejó heridas a otras 65.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-20T23:04:21.637657+00:00"
+ },
+ {
+  "id": "cc6710f865e7",
+  "fuente": "El País - Internacional",
+  "enlace": "https://elpais.com/internacional/2026-12-20/no-sabemos-hacia-donde-vamos-la-crisis-de-la-onu-sume-al-organismo-en-el-desconcierto.html",
+  "titulo": "La falta de consenso sobre el futuro liderazgo sume a la ONU en una profunda crisis",
+  "resumen": "Naciones Unidas enfrenta un escenario de desconcierto debido a la falta de acuerdos entre las grandes potencias mundiales. La discrepancia radica en la designación de la persona que asumirá el próximo liderazgo del organismo internacional. Este desacuerdo ha empujado a la institución hacia un terreno totalmente desconocido.",
+  "categoria": "Política",
+  "fecha": "2026-12-20T23:04:21.637657+00:00"
+ },
+ {
   "id": "0a4e83f3d2ca",
   "fuente": "Reuters World (vía Google News)",
   "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwcTZWRHhGYWRtUnRDZThpc1dmTEZiTlliOVdMWXZ2M2YyQTJ4WE9Rdk5vZ0pqX0R5TGVhV1hwMV9HSnRFdUgxSy1oNHhqaHhTTkRRTXRKUnJBM2pfQWZNTjdqSFFUWkZGTGo2VTQ2OA?oc=5",
@@ -1240,113 +1348,5 @@
   "resumen": "La posesión del arsenal en manos de la milicia de Hezbolá se mantiene en el núcleo de las tensiones internas en Líbano. Esta discrepancia histórica sobre quién cuenta con la legitimidad de portar armamento sigue fracturando al país.",
   "categoria": "Conflictos",
   "fecha": "2026-12-17T04:32:49.528631+00:00"
- },
- {
-  "id": "b68c7af9c606",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/la-ue-arropa-a-ucrania-e-insta-a-rusia-a-poder-negociar-la-paz-en-g20/a-80246465?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "La representación de Ucrania se hace notar en la cumbre del G20 con respaldo europeo",
-  "resumen": "António Costa, presidente del Consejo Europeo, afirmó que la postura ucraniana se encontró representada durante el encuentro del G20. Con ello, la Unión Europea subrayó la presencia e importancia de dicha nación en el foro multilateral.",
-  "categoria": "Política",
-  "fecha": "2026-12-17T04:32:49.528631+00:00"
- },
- {
-  "id": "baac48d10a34",
-  "fuente": "El País - Internacional",
-  "enlace": "https://elpais.com/internacional/2026-12-16/xi-y-trump-de-tu-a-tu.html",
-  "titulo": "Intereses personales se anteponen a los riesgos de la inteligencia artificial en las potencias mundiales",
-  "resumen": "Los dirigentes de las mayores superpotencias del planeta muestran una mayor inquietud por sus propios asuntos que por establecer salvaguardas para la inteligencia artificial. Esta postura deja en un segundo plano las garantías y precauciones necesarias en torno al desarrollo tecnológico.",
-  "categoria": "Política",
-  "fecha": "2026-12-17T04:32:49.528631+00:00"
- },
- {
-  "id": "03a52ebe0c0c",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONldsSVJuLWotbFd2VFhtbXR4QUhHdm1takFZclBldWpOdGF1eUlEaG1wVFFlMzVsU3RSZjRCQjZtS19xS1JPX095RkNQM1VXTVgwVXpRYnpQbXFwTDhWMTZSWXk5VUlDWWg4UFZRZFlKVzE1RTBHZzcyWkV4N25TbERScExRVHJMN0RndQ?oc=5",
-  "titulo": "La FIFA define la asignación de plazas para el Mundial de 2030",
-  "resumen": "El organismo rector del fútbol confirmó de manera oficial la distribución de cupos para la Copa del Mundo de 2030. De este modo, quedó establecido el número de lugares disponibles para cada una de las confederaciones.",
-  "categoria": "Deportes",
-  "fecha": "2026-12-16T20:49:29.067351+00:00"
- },
- {
-  "id": "0b00a8e4ec1c",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaXI5alVPVU9Ic3p2SUlWS0pYOE9lUm1RbU5SOF9ROWl5MjZ3c1NiSlQxZGJrbzBFZW1JM0tDRFNNdXJRZFBWNy1YQkl4aWRzeEotSER6X2d0ZGJ2XzVjbGo1dDZBdmU1NWdwdXRpbWRQZXo3Ty05dnNnQVczWGVmZ2hCSlV1RzI4TE5TRVQ0U2RRTlJUZDd5Vnh5UVNnWVJCc1E?oc=5",
-  "titulo": "Polonia y Brasil se medirán en el Mundial de Clubes de Voleibol 2026",
-  "resumen": "El club polaco Aluron CMC Warta Zawiercie se enfrentará al conjunto brasileño Vôlei Renata. El compromiso se disputará en el marco del Campeonato Mundial de Clubes Masculino de 2026.",
-  "categoria": "Deportes",
-  "fecha": "2026-12-16T20:49:29.067351+00:00"
- },
- {
-  "id": "0c79257164cb",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/c6jd74052jkgo?at_medium=RSS&at_campaign=rss",
-  "titulo": "Especialista analiza el papel de la infidelidad en las relaciones actuales",
-  "resumen": "Lucas Bulamah, autor del libro \"Sobre el amor y su reverso: una apología de la traición\", plantea una nueva perspectiva sobre el engaño en la pareja. El psicoanalista propone brindarle un lugar destacado a la infidelidad tanto en su disciplina teórica como en la conformación de los vínculos humanos.",
-  "categoria": "Sociedad",
-  "fecha": "2026-12-16T20:49:29.067351+00:00"
- },
- {
-  "id": "18a8d5471e58",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/ojalá-que-ocurra-un-milagro-ucrania-se-prepara-para-la-navidad/a-80245158?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "Ucrania recibe la Navidad con la expectativa de una tregua temporal",
-  "resumen": "Pese a los constantes apagones y bombardeos, la población ucraniana continúa con sus preparativos para celebrar las fiestas navideñas. La posibilidad de un cese al fuego anunciado les brinda la esperanza de pasar estas fechas fuera de los refugios aéreos.",
-  "categoria": "Conflictos",
-  "fecha": "2026-12-16T20:49:29.067351+00:00"
- },
- {
-  "id": "56f8d6c523d9",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/sudamérica-podría-tener-ocho-participantes-en-el-mundial-2030/a-80245178?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "La FIFA aprueba nuevo reparto de plazas sudamericanas para el Mundial 2030",
-  "resumen": "El máximo organismo del fútbol mundial ratificó la distribución de los cupos de la Conmebol para la Copa del Mundo de 2030. La confederación contará con tres plazas garantizadas para los países sedes, tres boletos directos por clasificación y dos posibilidades de acceso mediante el repechaje.",
-  "categoria": "Deportes",
-  "fecha": "2026-12-16T20:49:29.067351+00:00"
- },
- {
-  "id": "6b5ba4ce5238",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/video/20261216-india-y-la-ue-firman-un-megaacuerdo-comercial-que-representa-el-25-del-pib-mundial",
-  "titulo": "La Unión Europea e India concretan un histórico tratado comercial",
-  "resumen": "Tras casi dos décadas de conversaciones, la Unión Europea e India concluyeron un pacto comercial de gran escala que abarca al 25% del PIB global y beneficia a 2.000 millones de personas. Se prevé que el acuerdo comience a operar en 2027, convirtiendo al bloque europeo en el socio comercial más relevante para la nación asiática.",
-  "categoria": "Economía",
-  "fecha": "2026-12-16T20:49:29.067351+00:00"
- },
- {
-  "id": "8bb9ae841ffe",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/video/20261216-fernando-del-pozo-la-guerra-h%C3%ADbrida-ha-existido-siempre-pero-con-la-tecnolog%C3%ADa-ha-evolucionado",
-  "titulo": "El uso de la tecnología redefine las tácticas de la guerra híbrida en el mundo",
-  "resumen": "Las disputas entre naciones han incorporado herramientas como ciberataques, desinformación, inteligencia artificial y drones, superando los límites del combate convencional. De acuerdo con el experto Fernando del Pozo, este tipo de agresiones e interferencias a distancia ya se están aplicando en escenarios como Ucrania, Oriente Medio y Europa.",
-  "categoria": "Conflictos",
-  "fecha": "2026-12-16T20:49:29.067351+00:00"
- },
- {
-  "id": "96457ef3d088",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/video/20261216-freyja-el-sistema-antimisiles-europeo-ucraniano-tendr%C3%A1-su-primer-ensayo-a-comienzos-de-2027",
-  "titulo": "El escudo antimisiles europeo-ucraniano Freyja iniciará pruebas operativas en 2027",
-  "resumen": "El presidente francés Emmanuel Macron anunció que las pruebas iniciales del sistema defensivo Freyja se realizarán a comienzos de 2027, estimando la conclusión del proyecto para finales de ese año. Por su parte, el mandatario ucraniano Volodímir Zelenski cuestionó a Estados Unidos por la demora en el suministro de interceptores Patriot y subrayó la urgencia de desarrollar capacidades antibalísticas propias.",
-  "categoria": "Conflictos",
-  "fecha": "2026-12-16T20:49:29.067351+00:00"
- },
- {
-  "id": "986b7f59aa75",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/cómo-los-niños-le-ganan-a-la-pobreza-gracias-a-la-educación-en-rumania/a-80244914?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "Desafíos infantiles en Rumania tras erradicar la tutela institucional",
-  "resumen": "Rumania logró eliminar en su mayor parte el sistema de tutela institucional para los menores de edad. Sin embargo, cientos de miles de niños del país aún sufren los riesgos vinculados a la pobreza y la deserción escolar.",
-  "categoria": "Sociedad",
-  "fecha": "2026-12-16T20:49:29.067351+00:00"
- },
- {
-  "id": "a25f6a8ed072",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/ck62pj0exyq1o?at_medium=RSS&at_campaign=rss",
-  "titulo": "El dilema de un nicaragüense-palestino varado en Gaza tras asistir a una boda",
-  "resumen": "Un joven de 29 años busca salir de la Franja de Gaza, lugar al que viajó hace cinco años para asistir a un matrimonio y del cual no ha podido retornar. Su mayor temor en la actualidad es dejar su hogar temporal y no volver a reencontrarse con su familia. El afectado anhela regresar al sitio que considera su verdadero hogar.",
-  "categoria": "Conflictos",
-  "fecha": "2026-12-16T20:49:29.067351+00:00"
  }
 ]
