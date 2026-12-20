@@ -1,5 +1,113 @@
 [
  {
+  "id": "07bced84936d",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/video/20261219-gaza-nuevos-ataques-israel%C3%ADes-evidencian-continuidad-de-la-estrategia-militar-en-gobierno-eisenkot",
+  "titulo": "Nuevos bombardeos en Gaza dejan víctimas mortales mientras Israel descarta replegarse",
+  "resumen": "Ataques recientes de las fuerzas israelíes en la Franja de Gaza causaron múltiples muertes, entre ellas la de una adolescente de 15 años en Deir al-Balah. Estos bombardeos se producen en un contexto de denuncias crecientes sobre rupturas de la tregua. Frente a esta situación, el primer ministro Gadi Eizenkot descartó una retirada de tropas del enclave a corto plazo.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-20T10:00:26.915940+00:00"
+ },
+ {
+  "id": "0f6e842bed57",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261220-qu%C3%A9-se-sabe-sobre-el-ataque-estadounidense-contra-una-lancha-en-el-pac%C3%ADfico-que-dej%C3%B3-tres-sobrevivientes",
+  "titulo": "Militares de EE. UU. entregan a Colombia a sobrevivientes tras operativo en el Pacífico",
+  "resumen": "Quince meses después de un bombardeo en el Caribe donde murieron náufragos aferrados a los restos de una embarcación, la Operación Lanza del Sur modificó sus protocolos. En una acción similar en aguas del Pacífico, los supervivientes de un bote atacado fueron puestos a disposición de las autoridades colombianas.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-20T10:00:26.915940+00:00"
+ },
+ {
+  "id": "129be52a628a",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/nueve-personas-ejecutadas-en-jordania-por-cargos-de-terrorismo/a-80267285?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "Jordania ejecuta a nueve condenados en su mayor aplicación de la pena capital desde 2017",
+  "resumen": "Nueve individuos sentenciados por delitos de terrorismo fueron ejecutados en Jordania. Se trata de la mayor cifra de ajusticiamientos en el reino desde marzo de 2017. En aquella fecha previa, las autoridades habían aplicado la pena de muerte a 15 personas señaladas como terroristas y delincuentes.",
+  "categoria": "Sociedad",
+  "fecha": "2026-12-20T10:00:26.915940+00:00"
+ },
+ {
+  "id": "12a801d8ab12",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261219-el-ni%C3%B1o-deja-casi-un-centenar-de-muertos-y-miles-de-damnificados-en-ecuador-y-paraguay",
+  "titulo": "El fenómeno de El Niño provoca cerca de cien muertes y miles de damnificados en Sudamérica",
+  "resumen": "El paso de El Niño ha causado casi un centenar de víctimas fatales en Ecuador y Paraguay. Además del saldo mortal, miles de personas resultaron damnificadas por los efectos de este evento en ambas naciones.",
+  "categoria": "Medio Ambiente",
+  "fecha": "2026-12-20T10:00:26.915940+00:00"
+ },
+ {
+  "id": "2ccdf4b614dc",
+  "fuente": "El País - Internacional",
+  "enlace": "https://elpais.com/internacional/2026-12-20/delirio-trumpista-en-doral-naufragio-en-washington.html",
+  "titulo": "Tensión republicana en el Capitolio mientras Trump se presenta en Miami",
+  "resumen": "Donald Trump celebró su evento protagónico en el marco de la cumbre del G-20 en Miami. Al mismo tiempo, en el Capitolio de Washington se gestaba la deserción de sus tropas republicanas.",
+  "categoria": "Política",
+  "fecha": "2026-12-20T10:00:26.915940+00:00"
+ },
+ {
+  "id": "39d86df9bc3a",
+  "fuente": "El País - Internacional",
+  "enlace": "https://elpais.com/internacional/2026-12-20/una-onu-debilitada-en-un-mundo-que-la-necesita-mas-que-nunca.html",
+  "titulo": "Una profunda crisis de liderazgo afecta el papel global de la ONU",
+  "resumen": "Las Naciones Unidas enfrentan una crisis directiva que agrava las dificultades del único espacio capaz de reunir a rivales irreconciliables. Esta debilidad institucional se produce en un contexto mundial que requiere más que nunca de la organización.",
+  "categoria": "Política",
+  "fecha": "2026-12-20T10:00:26.915940+00:00"
+ },
+ {
+  "id": "6a41e28596db",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU1lZRXpKOUV1WFk1aWlpNE9neXFCMHRGLXVXZXdmWFc3VF9PZTRqQlBfYU9RZ0dGdTZabEVXX2plbVpFZTBkUzNzVWItc2IyV0xnak5pR1FZVWlPOHlZZWRqWUx6cUQxRTBVNEU2OEVfZE1xR056Q0xFOHdJYW9CR3hILTV2VGUxaFJwdUFmLVQ0bUt4WU51cER0dHlBLTc0dllUV2J2b1kweVE?oc=5",
+  "titulo": "Arcángel culmina su gira mundial con un espectáculo en Puerto Rico",
+  "resumen": "El cantante Arcángel finalizó su serie de conciertos denominada ‘La 8va Maravilla World Tour’. El cierre del evento se celebró en Puerto Rico y contó con la presencia de Elvis Crespo.",
+  "categoria": "Cultura",
+  "fecha": "2026-12-20T10:00:26.915940+00:00"
+ },
+ {
+  "id": "7999507ecdcb",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1SRGgyQTN1VGtDZmVrV081Y1doVTY0NzJFZVMxRk9ORUR3RHBKSU11RWEtSWtkVDlEaC11NzZ2dlpZNG84ZGYway1QNA?oc=5",
+  "titulo": "Equipos femeninos conocen a sus rivales para el Mundial de 2027 en Brasil",
+  "resumen": "Las selecciones femeninas de fútbol han descubierto contra qué países se enfrentarán en la próxima Copa del Mundo. La competencia internacional se llevará a cabo en Brasil durante el año 2027.",
+  "categoria": "Deportes",
+  "fecha": "2026-12-20T10:00:26.915940+00:00"
+ },
+ {
+  "id": "7ac4574debd1",
+  "fuente": "El País - Internacional",
+  "enlace": "https://elpais.com/internacional/2026-12-20/los-palestinos-cristianos-viven-su-navidad-mas-amarga.html",
+  "titulo": "Ataques contra templos religiosos en Cisjordania aumentan la preocupación de los cristianos palestinos",
+  "resumen": "La comunidad cristiana local enfrenta momentos de zozobra tras los ataques perpetrados por colonos israelíes extremistas contra un monasterio y dos iglesias en Cisjordania. La situación se agrava tras tres años complicados que han motivado la emigración de decenas de familias hacia otros países.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-20T10:00:26.915940+00:00"
+ },
+ {
+  "id": "7fb6b5d09c33",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBcWRoeGlqUTJhWFk5NnJYb1IyZS11OFJmQmRadXpIUGZBSDg5YWNWWk1FRjl3WHZLbG82dkFlSmtfOTZwODg0em10OWg0di1EZVR2TjhIN2ZMV013VFB2UnVEYUFIMTRn?oc=5",
+  "titulo": "La nueva cinta bélica del director de 'Call of Duty' retrocede en Netflix",
+  "resumen": "La reciente película ambientada en la Segunda Guerra Mundial y dirigida por el realizador de 'Call of Duty' ha perdido posiciones oficialmente dentro de la plataforma Netflix. El desempeño de esta producción cinematográfica fue reportado a través de IMDb.",
+  "categoria": "Cultura",
+  "fecha": "2026-12-20T10:00:26.915940+00:00"
+ },
+ {
+  "id": "88fb6dc7d0eb",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/ucrania-lanza-ataque-con-drones-y-misiles-contra-el-puente-de-kerch/a-80267414?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "Ataque ucraniano con proyectiles y drones fuerza el cierre ferroviario en el puente de Kerch",
+  "resumen": "Fuerzas ucranianas perpetraron una ofensiva con drones y misiles contra el puente de Kerch. A consecuencia de esta acción, las autoridades rusas establecidas en la península de Crimea debieron suspender una vez más el paso de los trenes.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-20T10:00:26.915940+00:00"
+ },
+ {
+  "id": "8ac06fe81f63",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/video/20261220-china-cancela-proyecci%C3%B3n-de-la-tercera-pel%C3%ADcula-de-dune-por-vestuario-inspirado-en-el-dalai-lama",
+  "titulo": "China suspende el estreno de 'Dune 3' por referencias textiles vinculadas al Dalai Lama",
+  "resumen": "El gobierno de China prohibió la exhibición de la tercera entrega de 'Dune' al considerar inaceptable el uso de vestuarios inspirados en el Dalai Lama, a quien cataloga de separatista. Aunque los cines continúan comercializando entradas para la función del 31 de diciembre con promesas de pósteres promocionales, no existe garantía de que los boletos sean válidos. La incertidumbre persiste entre los espectadores ante la cancelación oficial de la proyección.",
+  "categoria": "Cultura",
+  "fecha": "2026-12-20T10:00:26.915940+00:00"
+ },
+ {
   "id": "15246798d293",
   "fuente": "France 24",
   "enlace": "https://www.france24.com/es/video/20261220-nueva-jornada-de-protestas-en-francia-con-fuerte-presencia-policial",
@@ -1240,113 +1348,5 @@
   "resumen": "Miles de asistentes se congregarán para formar parte del Congreso Apostólico Mundial de la Misericordia. La cita internacional reunirá a una numerosa multitud de participantes.",
   "categoria": "Sociedad",
   "fecha": "2026-12-16T09:07:38.568386+00:00"
- },
- {
-  "id": "77ca394c07f5",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcjhka01KbExpTUhkd1d6ZkdzVzYxcUZpNDc4aE5VZGFObXFnc1h2eEVjTDFSd3NheWJ0R1lZVXcxcXBENnc5blY2ZEw1T3VIQ3FNcmpXc0VKZkw2ZnlFVjByMnJDUDdabF85d2tXWEhuRktEeVpBMVBXbjZmaXNwaHpfUGVlQmF2eVp6bFZhZm91TE5hWDdGWHZPTEw3a1ZpeXc?oc=5",
-  "titulo": "Duelo entre Ziraat Bankkart y Vista-Sanat Foolad Sirjan en el Mundial de Voleibol 2026",
-  "resumen": "Los equipos Ziraat Bankkart y Vista-Sanat Foolad Sirjan Iranian se enfrentarán deportivamente. Este partido se enmarca dentro del Campeonato Mundial de Clubes Masculino 2026 organizado por Volleyball World.",
-  "categoria": "Deportes",
-  "fecha": "2026-12-16T09:07:38.568386+00:00"
- },
- {
-  "id": "7c2e28703186",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261216-crimen-transnacional-el-caballo-de-troya-sobre-el-que-galopa-la-guerra-h%C3%ADbrida-en-am%C3%A9rica-latina",
-  "titulo": "El avance de la guerra híbrida transforma la seguridad en América Latina",
-  "resumen": "La noción de conflicto en la región se ha modificado tras el enfrentamiento bélico entre Ecuador y Perú en 1995. Hoy en día, la guerra híbrida cobra múltiples formas e involucra hechos de violencia fatal como los acontecidos con Miguel Uribe Turbay en Colombia y Fernando Villavicencio en Ecuador. El alcance real de esta amenaza aún resulta incalculable para la zona.",
-  "categoria": "Conflictos",
-  "fecha": "2026-12-16T09:07:38.568386+00:00"
- },
- {
-  "id": "0db179cae7ac",
-  "fuente": "El País - Internacional",
-  "enlace": "https://elpais.com/internacional/2026-12-15/la-extrema-derecha-alemana-creara-una-oficina-para-la-remigracion-en-sajonia-anhalt.html",
-  "titulo": "Planes de la extrema derecha sobre remigración en Sajonia-Anhalt generan advertencias económicas",
-  "resumen": "La extrema derecha en Sajonia-Anhalt planea establecer una oficina enfocada en la remigración de extranjeros. Frente a esto, la oposición ha advertido que la salida de esta población impactará negativamente en la economía y en los ingresos fiscales del territorio.",
-  "categoria": "Política",
-  "fecha": "2026-12-15T18:11:53.213714+00:00"
- },
- {
-  "id": "0f782f15a193",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/medio-oriente/20261215-kallas-afirma-que-israel-se-aleja-de-ideas-extremistas-en-una-visita-para-restaurar-lazos-con-la-ue",
-  "titulo": "Kaja Kallas busca estrechar lazos entre la Unión Europea e Israel durante su visita oficial",
-  "resumen": "La jefa de la diplomacia de la Unión Europea, Kaja Kallas, visitó Israel tras la asunción del gobierno de Gadi Eisenkot, marcando la primera visita de una autoridad extranjera bajo el nuevo Ejecutivo. Kallas afirmó que existe una vía para recomponer las relaciones bilaterales al notar un alejamiento de posturas extremistas. Sin embargo, instó a frenar los ataques de colonos en Cisjordania y a aplicar el plan de Trump para Gaza.",
-  "categoria": "Política",
-  "fecha": "2026-12-15T18:11:53.213714+00:00"
- },
- {
-  "id": "2f14e51fcd42",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/cq0k6lx8nl1ro?at_medium=RSS&at_campaign=rss",
-  "titulo": "La deuda pública en México llega a un máximo histórico en los últimos 35 años",
-  "resumen": "El nivel de endeudamiento público en México ha alcanzado su punto más elevado registrado en 35 años. Esta situación ha generado señales de alarma respecto a las repercusiones futuras que podrían surgir si la deuda sigue aumentando.",
-  "categoria": "Economía",
-  "fecha": "2026-12-15T18:11:53.213714+00:00"
- },
- {
-  "id": "4feb69724f53",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/cocaína-cómo-una-droga-de-lujo-pasó-a-ser-producto-de-consumo-masivo/a-80231340?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "El aumento global del tráfico y consumo de cocaína genera alerta en Europa",
-  "resumen": "A nivel global se han alcanzado récords sin precedentes en la producción, el uso y las incautaciones de cocaína, la cual pasó a ser una droga de consumo masivo. Ante esta situación, en Europa se buscan soluciones para enfrentar el problema.",
-  "categoria": "Sociedad",
-  "fecha": "2026-12-15T18:11:53.213714+00:00"
- },
- {
-  "id": "5fadb7fd1e6d",
-  "fuente": "El País - Internacional",
-  "enlace": "https://elpais.com/america/2026-12-15/noche-de-abrazos-en-las-plazas-de-caracas-tras-la-liberacion-de-presos-politicos-dicen-que-me-dan-un-perdon-pero-yo-no-cometi-ningun-delito.html",
-  "titulo": "Comienza la liberación de prisioneros políticos tras indulto en Venezuela",
-  "resumen": "Diversos autobuses comenzaron el traslado de los primeros excarcelados desde las prisiones hacia distintas ciudades del país. Entre las personas liberadas mediante este indulto masivo se encuentran varios integrantes de las fuerzas armadas y el abogado de María Corina Machado.",
-  "categoria": "Política",
-  "fecha": "2026-12-15T18:11:53.213714+00:00"
- },
- {
-  "id": "712f0eddf015",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TSzE4Rm5veHlWMEdPdUU2TGZXMlVXRW0yN0RTaGR2RzNEMVowU2hUN3c2ZGZwOEJXa3BfS2duVWVqMTZVTzBXWGRBM21mTVJ3VUF1RjI0NVIwUE5PY1Q5ZlBjQWdoUlctUU5SUnRPcVRJdw?oc=5",
-  "titulo": "El Vaticano acepta formalmente la renuncia del obispo Uglietto",
-  "resumen": "La Santa Sede ha dado su aprobación a la dimisión presentada por el obispo Uglietto. La información sobre la aceptación del retiro fue dada a conocer públicamente el 15 de diciembre de 2026.",
-  "categoria": "Sociedad",
-  "fecha": "2026-12-15T18:11:53.213714+00:00"
- },
- {
-  "id": "7d4877bc6da7",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/cm0qjx3d4d5jo?at_medium=RSS&at_campaign=rss",
-  "titulo": "Una mujer revela haber sido víctima de agresión sexual por parte de su pareja",
-  "resumen": "En una entrevista para la cadena BBC, Joanne Young relató cómo su cónyuge la drogó para someterla a abusos junto con otros hombres. La víctima explicó que consideraba su matrimonio de dos décadas como una etapa feliz antes de conocer los hechos.",
-  "categoria": "Sociedad",
-  "fecha": "2026-12-15T18:11:53.213714+00:00"
- },
- {
-  "id": "84800257f4e9",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/alemania-afd-anuncia-oficina-de-remigración-en-sajonia-anhalt/a-80230068?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "La extrema derecha alemana impulsará una oficina de remigración en Sajonia-Anhalt",
-  "resumen": "El dirigente Ulrich Siegmund anunció la apertura de un centro enfocado en coordinar la remigración en la región de Sajonia-Anhalt. Esta iniciativa estará a cargo del primer Ejecutivo regional del partido ultraderechista Alternativa para Alemania.",
-  "categoria": "Política",
-  "fecha": "2026-12-15T18:11:53.213714+00:00"
- },
- {
-  "id": "887cf4ffd427",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/israel-reconoce-violencia-de-colonos-en-gaza-y-se-acerca-a-la-ue/a-80228437?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "Kaja Kallas insta a Israel a detener la violencia de colonos y ejecutar el plan de paz",
-  "resumen": "La alta representante de la Unión Europea para Asuntos Exteriores y Seguridad realizó una visita oficial a Israel. Durante su estancia, solicitó la aplicación del plan de paz diseñado para Gaza y demandó frenar la creciente agresión por parte de colonos en Cisjordania.",
-  "categoria": "Conflictos",
-  "fecha": "2026-12-15T18:11:53.213714+00:00"
- },
- {
-  "id": "8d8a65043a76",
-  "fuente": "El País - Internacional",
-  "enlace": "https://elpais.com/america/2026-12-14/delcy-rodriguez-anuncia-un-indulto-para-mas-de-1000-personas-vinculadas-al-conflicto-politico-en-venezuela.html",
-  "titulo": "Venezuela otorga la medida de indulto más amplia de su historia a implicados en disputas políticas",
-  "resumen": "La presidenta encargada, Delcy Rodríguez, hizo público el indulto concedido a más de 1.000 individuos vinculados al contexto del conflicto político en Venezuela. La funcionaria calificó este acto de gracia como el más extenso registrado en la historia del país.",
-  "categoria": "Política",
-  "fecha": "2026-12-15T18:11:53.213714+00:00"
  }
 ]
