@@ -1,5 +1,113 @@
 [
  {
+  "id": "0c35ce11acc5",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/articles/crgqq2d7k7edo?at_medium=RSS&at_campaign=rss",
+  "titulo": "El origen de la tradición navideña del pesebre promovida por San Francisco de Asís",
+  "resumen": "Los expertos afirman que el objetivo de Francisco de Asís no consistía en crear un adorno navideño. En su lugar, el santo buscaba conmemorar la misa de Nochebuena mediante una modalidad diferente.",
+  "categoria": "Cultura",
+  "fecha": "2026-12-24T21:04:24.077018+00:00"
+ },
+ {
+  "id": "22b7a81ce8ed",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUzV6Y1B6ZjMxWWlMUXJxS0RPZTBYM3JReGJpRGdpQ2FGT2M1QjZVbTA5M09EWVZwNWJ1R29fS0RZUVM1d3N1TzFnQTY2RjFiakNGSnFIYzJFam5qLU16WnBpWU11ZG84TXg5SmtoZlNRdjJHc2RXS2dTWWhCUGJ0RGdkMmo1c2lWZl8tblhpWXJaY2hVRkRYWlh5cUN2cnZBeU1TQm12S3ZQNkIydWFuaEpScFlyM25pOVJXNU1vUi1RNG9Cc21FV28zb1RfVmlLZkVjZXp1cFI?oc=5",
+  "titulo": "Una coleccionista peruana aspira al Récord Guinness con sus pesebres navideños",
+  "resumen": "Miriam Valencia presenta en Lima una muestra de 500 nacimientos compuesta por 2.750 piezas recopiladas a lo largo de 35 años. La colección reúne objetos de distintas zonas de Perú y de diversas partes del mundo. Con esta iniciativa, la coleccionista aspira a obtener la certificación del Récord Guinness.",
+  "categoria": "Cultura",
+  "fecha": "2026-12-24T21:04:24.077018+00:00"
+ },
+ {
+  "id": "2345567ebece",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/mukbang-¿por-qué-nos-gusta-ver-comer-a-desconocidos/a-80282392?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "Las explicaciones científicas del auge del fenómeno 'mukbang' en internet",
+  "resumen": "La ciencia examina los motivos por los cuales atrae ver vídeos de mukbang, una de las tendencias gastronómicas más famosas de la red. Los hallazgos atribuyen esta fascinación a factores que incluyen el acompañamiento, la satisfacción sensorial y la excitación sexual.",
+  "categoria": "Ciencia y Tecnología",
+  "fecha": "2026-12-24T21:04:24.077018+00:00"
+ },
+ {
+  "id": "300d8df0a1cb",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-reconocen-que-fue-un-absurdo-el-escritor-mexicano-cuya-novela-fue-vinculada-con-un-feminicidio",
+  "titulo": "Piden archivar la causa contra un escritor mexicano vinculado erróneamente a un feminicidio",
+  "resumen": "La Fiscalía de Jalisco solicitó concluir el proceso penal iniciado contra el escritor Sergio Jesús Rodríguez por apología del delito. El autor había sido acusado debido a que una novela de terror lanzada en 2013 presuntamente motivó un feminicidio. El cierre del caso, respaldado por juristas y defensores de derechos humanos, impulsa el debate sobre la justicia en México y la responsabilidad autoral.",
+  "categoria": "Sociedad",
+  "fecha": "2026-12-24T21:04:24.077018+00:00"
+ },
+ {
+  "id": "4c24a8ff5a18",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NVGFSR1ZPR3R4eUVkSmUwY3BlWGR6MEw1Yk5Rb0M5X2sxRldGb0lVUVFQczNmYWFqcVpKQ0taUnZYM2dGWXZ3N2FJSHNldnJZTFBJbjNrb1pVRDRXT2RGczJTNS1jZDNSS3lVSE5Ub3Yxdzkw?oc=5",
+  "titulo": "Netflix transmitirá contenidos relacionados con el Mundial Femenino Brasil 2027",
+  "resumen": "La plataforma Netflix ofrecerá información, vídeos y novedades sobre la Copa Mundial Femenina de la FIFA que se disputará en Brasil en 2027. El público podrá acceder a material audiovisual y diversos detalles vinculados al torneo internacional.",
+  "categoria": "Deportes",
+  "fecha": "2026-12-24T21:04:24.077018+00:00"
+ },
+ {
+  "id": "6cd6ed3ba97f",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/video/20261224-estados-unidos-y-china-prorrogan-su-tregua-arancelaria-hasta-julio-de-2027",
+  "titulo": "Estados Unidos y China extienden su acuerdo de tregua comercial",
+  "resumen": "Las autoridades de Estados Unidos y China acordaron prolongar por seis meses la suspensión de los aranceles surgidos de su disputa comercial. La medida mantendrá congelados estos impuestos hasta el 10 de julio de 2027. Según el presidente estadounidense, esta decisión se enmarca en un proceso de fortalecimiento de las relaciones bilaterales.",
+  "categoria": "Economía",
+  "fecha": "2026-12-24T21:04:24.077018+00:00"
+ },
+ {
+  "id": "9c782eee3e22",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/video/20261224-el-gran-bazar-de-teher%C3%A1n-vuelve-a-llenarse-un-a%C3%B1o-despu%C3%A9s-pero-los-bolsillos-siguen-muy-golpeados",
+  "titulo": "El Gran Bazar de Teherán recobra el movimiento público pese a la crisis económica",
+  "resumen": "Las calles del Gran Bazar de Teherán registraron un aumento de concurrencia tras la parálisis vivida a finales de 2025 por protestas contra la inflación y la devaluación de la moneda. A pesar de la reanudación de la actividad en Irán, los comerciantes locales sostienen que la capacidad de compra de la población sigue fuertemente mermada.",
+  "categoria": "Economía",
+  "fecha": "2026-12-24T21:04:24.077018+00:00"
+ },
+ {
+  "id": "ae81b2daf724",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/articles/cm4ggd4wll0go?at_medium=RSS&at_campaign=rss",
+  "titulo": "El Reino Unido plantea poner fin a la histórica Cámara de los Lores",
+  "resumen": "El ejecutivo británico evalúa la abolición de la Cámara de los Lores tras casi 700 años de funcionamiento. Dicho organismo legislativo ha superado revoluciones y la expulsión de aristócratas hereditarios a lo largo de su historia. No obstante, los debates acerca de qué entidad debe redactar las normas en una democracia han vuelto a comprometer su permanencia.",
+  "categoria": "Política",
+  "fecha": "2026-12-24T21:04:24.077018+00:00"
+ },
+ {
+  "id": "b19fc0a93bfa",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/steinmeier-democracia-alemana-más-fuerte-de-lo-que-algunos-piensan/a-80292818?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "El presidente alemán pronuncia su último discurso navideño antes de dejar el cargo",
+  "resumen": "El mandatario de Alemania ofreció su mensaje final de Navidad previo a la conclusión de su mandato en marzo. Durante su intervención, admitió que existen motivos de inquietud, aunque también resaltó que hay razones para valorar lo que posee el país.",
+  "categoria": "Política",
+  "fecha": "2026-12-24T21:04:24.077018+00:00"
+ },
+ {
+  "id": "bc6f607fae7e",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/articles/cj2006kgvg1qo?at_medium=RSS&at_campaign=rss",
+  "titulo": "Comienza la primera restauración en seis siglos del lugar atribuido al nacimiento de Jesús",
+  "resumen": "La Gruta de la Natividad atraviesa su primer proceso de remodelación en 600 años. Se estima que las obras en este emblemático sitio sagrado del cristianismo concluyan a mediados del año 2027.",
+  "categoria": "Cultura",
+  "fecha": "2026-12-24T21:04:24.077018+00:00"
+ },
+ {
+  "id": "c15384e7eb3b",
+  "fuente": "El País - Internacional",
+  "enlace": "https://elpais.com/internacional/2026-12-24/explosion-en-la-fabrica-de-tnt-en-serbia-que-se-sabe-hasta-ahora.html",
+  "titulo": "Investigan las causas de la detonación en una planta de TNT en Serbia",
+  "resumen": "Los servicios de inteligencia estadounidenses atribuyen la explosión en la fábrica serbia a una maniobra rusa. Sin embargo, las autoridades judiciales locales mantienen abierta la hipótesis de que se tratara de un accidente por negligencia industrial.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-24T21:04:24.077018+00:00"
+ },
+ {
+  "id": "c35deafd87fb",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/articles/cqp833lknnkmo?at_medium=RSS&at_campaign=rss",
+  "titulo": "La Guaira vive la Navidad tras medio año de devastadores sismos en Venezuela",
+  "resumen": "A seis meses de los terremotos que causaron miles de víctimas mortales, la zona de La Guaira intenta conmemorar las festividades. En diversos puntos del lugar, las labores de rescate aún continúan sacando cuerpos de entre los escombros.",
+  "categoria": "Sociedad",
+  "fecha": "2026-12-24T21:04:24.077018+00:00"
+ },
+ {
   "id": "118cf7f0450b",
   "fuente": "Reuters World (vía Google News)",
   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORmlnTkdHZUhxYTBocnYxamJ4UWlWLVo1aTRpMkMzSldqUXZYaGtoS0xaMHplQkFLa0k0dldBNzd6b0N2NW9lWE50bFRLR192REN2Z3VWbXc4U3hYZXhNRlhjUzdkWU9tOENKQXV2N082RG1xcHl4a3pabXFwdnM2LVdpTGRlcUx5YWtlOFN0NlNxcHRuaGxmNGZrNE9zYlB0bkJnZ3ozUDVUeG9rX21PZHZoZDdVU3Fxa0oxY3VuWQ?oc=5",
@@ -1240,113 +1348,5 @@
   "resumen": "Un puesto perteneciente a los cascos azules fue impactado por fuego de artillería en la zona sur de Siria el pasado miércoles. Dicho incidente causó el fallecimiento de cuatro integrantes militares de nacionalidad nepalí.",
   "categoria": "Conflictos",
   "fecha": "2026-12-19T16:38:09.008043+00:00"
- },
- {
-  "id": "0ca4947cb42e",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ2I0Sklsand5S21RNVZRUk1YU3F6dzZSaGJFTWdmM1lPMERsTV9oSWVGaXp5YTBxclQ1TUFIVXBPVDV2eER2RkNuS1hvOXJHTXNERFMxUHdrRzlPNVB3MjhEQlc4cjNkN2M0aE80dzJyVkk3Slp6ekVLbkVFb0NLdE9zSnJSeXBZNE1F?oc=5",
-  "titulo": "Transmisión en directo del Campeonato Mundial de Lanzamiento de Hacha y Cuchillo 2025",
-  "resumen": "ESPN Deportes emite la señal en vivo correspondiente al World Axe & Knife Throwing Championship 2025. La cobertura televisiva permite seguir el desarrollo de esta competencia.",
-  "categoria": "Deportes",
-  "fecha": "2026-12-19T16:38:09.008043+00:00"
- },
- {
-  "id": "143b88d93b5c",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/c6d0199jpnldo?at_medium=RSS&at_campaign=rss",
-  "titulo": "La labor de una descendiente para reivindicar la vigencia del pueblo selk'nam en Chile",
-  "resumen": "Hema'ny Molina conoció que su abuelo había sido un niño selk'nam apartado de sus orígenes y territorio. Tras ese hallazgo, dedicó varias décadas de trabajo para demostrar en Chile la supervivencia de su pueblo originario.",
-  "categoria": "Sociedad",
-  "fecha": "2026-12-19T16:38:09.008043+00:00"
- },
- {
-  "id": "06399a76335b",
-  "fuente": "El País - Internacional",
-  "enlace": "https://elpais.com/us/2026-12-18/luigi-mangione-es-sentenciado-a-35-anos-de-prision-por-la-muerte-del-ceo-de-unitedhealthcare.html",
-  "titulo": "Condenan a 35 años de cárcel a Luigi Mangione por el asesinato del CEO Brian Thompson",
-  "resumen": "Un tribunal federal de Nueva York impuso una pena de 35 años de prisión a Luigi Mangione dos años después del crimen del ejecutivo. Durante la audiencia de sentencia, el propio acusado rechazó que se le considere un héroe y a la víctima un villano.",
-  "categoria": "Sociedad",
-  "fecha": "2026-12-19T09:56:35.394528+00:00"
- },
- {
-  "id": "0818cfece1a0",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/cmd911z8ye2vo?at_medium=RSS&at_campaign=rss",
-  "titulo": "Los retos y oportunidades que plantea la llegada de la singularidad tecnológica",
-  "resumen": "El fenómeno de la singularidad implica que las máquinas puedan crear de forma autónoma otros sistemas con mayor capacidad intelectual que la humana. Esta posibilidad ofrece importantes beneficios, pero al mismo tiempo supone graves riesgos para la humanidad.",
-  "categoria": "Ciencia y Tecnología",
-  "fecha": "2026-12-19T09:56:35.394528+00:00"
- },
- {
-  "id": "2df12c03a130",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/video/20261219-misi%C3%B3n-finul-se-retirar%C3%A1-de-l%C3%ADbano-el-papel-de-los-cascos-azules-en-la-regi%C3%B3n",
-  "titulo": "El Consejo de Seguridad acuerda el retiro progresivo de los cascos azules en el Líbano",
-  "resumen": "La ONU aprobó finalizar el mandato de la misión FINUL en el Líbano a partir del 31 de diciembre mediante un proceso gradual, aunque mantendrá ciertas funciones. La decisión causa inquietud entre los residentes fronterizos, para quienes la presencia internacional garantizaba tranquilidad y mediación.",
-  "categoria": "Conflictos",
-  "fecha": "2026-12-19T09:56:35.394528+00:00"
- },
- {
-  "id": "2f05add109dc",
-  "fuente": "El País - Internacional",
-  "enlace": "https://elpais.com/internacional/2026-12-19/se-busca-banco-europeo-para-salvar-a-tribunal-internacional-en-riesgo.html",
-  "titulo": "El Tribunal Penal Internacional busca una entidad bancaria en Europa frente a las sanciones de EE. UU.",
-  "resumen": "El TPI realiza gestiones a contrarreloj en territorio europeo para acordar servicios con una institución financiera antes de abril. Con esta medida pretenden eludir el impacto total de las sanciones dispuestas por el Gobierno estadounidense.",
-  "categoria": "Economía",
-  "fecha": "2026-12-19T09:56:35.394528+00:00"
- },
- {
-  "id": "5a678f4a4665",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/cuba-y-venezuela-¿qué-hay-detrás-de-la-liberación-de-presos/a-80264872?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "Analistas evalúan las razones tras la liberación de prisioneros en Cuba y Venezuela",
-  "resumen": "Cuatro especialistas consultados por DW analizaron las razones detrás de la liberación de prisioneros en Cuba y Venezuela. El análisis cuestiona si estas acciones representan destellos de apertura política o tácticas para mantenerse en el poder. Además, se subraya el papel fundamental que desempeñan los Estados Unidos en este proceso.",
-  "categoria": "Política",
-  "fecha": "2026-12-19T09:56:35.394528+00:00"
- },
- {
-  "id": "5c75a27dadc5",
-  "fuente": "El País - Internacional",
-  "enlace": "https://elpais.com/us/2026-12-19/los-republicanos-se-rebelan-contra-trump-por-la-gestion-sobre-el-caso-epstein-y-el-escandalo-de-nvidia.html",
-  "titulo": "Crece el descontento republicano en el Congreso por la gestión presidencial",
-  "resumen": "Los resultados de los conservadores en las elecciones de medio mandato han comenzado a pasar factura al presidente. Integrantes del Partido Republicano se han rebelado ante el manejo del caso Epstein y el escándalo de Nvidia. Esta situación pone fin a la etapa de subordinación que mantenía el Congreso.",
-  "categoria": "Política",
-  "fecha": "2026-12-19T09:56:35.394528+00:00"
- },
- {
-  "id": "93ce72252529",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZMVZiUi1TM3F1RVcyZi0tX3RKYkxfVlREckV1c2duNy1KN3d3TmNrd3lKdUE2MVBHQndoOFhzZVp3MHBRMnNxdXYwYnJCajZoUTdUUDQyYmllMDNKUFk0UDhEaUZEQQ?oc=5",
-  "titulo": "Anuncian el estreno del reinicio del anime World Trigger para 2027",
-  "resumen": "Se ha dado a conocer la fecha prevista para el lanzamiento del proyecto de reinicio de la serie animada World Trigger. De acuerdo con los datos brindados, la presentación de esta producción ocurrirá durante el mes de octubre de 2027.",
-  "categoria": "Cultura",
-  "fecha": "2026-12-19T09:56:35.394528+00:00"
- },
- {
-  "id": "a001d31780a9",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/video/20261219-aumentan-los-asesinatos-de-influencers-en-m%C3%A9xico-en-medio-de-la-lucha-contra-el-narcotr%C3%A1fico",
-  "titulo": "Aumentan los ataques mortales contra creadores de contenido en México",
-  "resumen": "La lucha contra el tráfico de drogas en México ha desencadenado un fenómeno violento con agresiones dirigidas a generadores de contenido en redes sociales. En la última década se registran 39 influencers asesinados, ocurriendo la mayoría de los casos en los años recientes. Algunos de estos crímenes sucedieron de forma directa mientras las víctimas transmitían en vivo por Facebook y TikTok.",
-  "categoria": "Sociedad",
-  "fecha": "2026-12-19T09:56:35.394528+00:00"
- },
- {
-  "id": "a737a87c08ad",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/francia-abre-investigación-por-ciberataque-contra-firma-de-inversiones/a-80265404?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "Indagan hackeo masivo a empresa de inversiones en Francia",
-  "resumen": "Las autoridades francesas iniciaron una investigación tras confirmarse una vulneración informática contra la firma Ardian. Los atacantes habrían sustraído alrededor de 600 gigabytes de información que incluía datos de clientes, correos electrónicos y expedientes empresariales.",
-  "categoria": "Economía",
-  "fecha": "2026-12-19T09:56:35.394528+00:00"
- },
- {
-  "id": "ae0f870a14b4",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRlVJYWZPRHFzME10SnZRN2V0RVZJSDd0aVN4UGx5bFpFTlljTlRWSnloVncwRkxqZkVWY3FKRktaMG5xZDBTRGt6T002NWx6bVJ4cVFNX0tKS2lkUmtwcFlsSC1rc01QSzhBSWlPd0xCdUNqb1dndU1hNXNvYTVHQVlyYlIydU1Ja1BJ?oc=5",
-  "titulo": "Emisión en directo de la primera ronda del Campeonato Mundial de Dardos",
-  "resumen": "El Campeonato Mundial de Dardos 2026/27 presentará la transmisión en vivo de su fase inicial. La cobertura del evento programado para el 18 de diciembre de 2026 estará a cargo de ESPN Deportes.",
-  "categoria": "Deportes",
-  "fecha": "2026-12-19T09:56:35.394528+00:00"
  }
 ]
