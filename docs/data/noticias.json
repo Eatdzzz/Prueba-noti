@@ -1,5 +1,113 @@
 [
  {
+  "id": "08d39b616a69",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/indonesia-desmiente-que-vaya-a-recibir-sistema-antimisiles-de-turquía/a-80300697?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "Yakarta niega la recepción de un sistema defensivo ruso desde Turquía",
+  "resumen": "Indonesia rechazó las informaciones periodísticas que señalaban que recibiría un sistema antimisiles S-400 de fabricación rusa procedente de Turquía. La posible entrega respondía a la exigencia impuesta a Ankara de deshacerse de dicho armamento para poder adquirir aviones estadounidenses.",
+  "categoria": "Política",
+  "fecha": "2026-12-27T23:29:48.658859+00:00"
+ },
+ {
+  "id": "093e193fabaf",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRG8wbGh0UEdRZlNvdk5UTXV2WkNNdUJfeWxqbjBiRkdUdnZ4SU5OampTOV9aOE81bjJyR2lKaUJxWU1LWFRtMnlTb0lNMmdTZzhWcUxINWhPcGpwTEYyNlNURnFIZ0JQYjZXdFJBdVhOQ1EzYVVkMmRkUDJCSTU1WTVrTmhWeFNsTkZyM203bl9SaHZHdHFXbzJOOHdaNEhUVmc?oc=5",
+  "titulo": "Tampa acogerá el festival de inflables más grande del mundo en 2027",
+  "resumen": "El festival de casas inflables más grande del mundo se celebrará en la ciudad de Tampa. Este acontecimiento está previsto para llevarse a cabo durante el mes de marzo de 2027.",
+  "categoria": "Sociedad",
+  "fecha": "2026-12-27T23:29:48.658859+00:00"
+ },
+ {
+  "id": "255c1b57f878",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-estados-unidos-moviliza-m%C3%A1s-de-20-aeronaves-cerca-de-cuba-y-aumenta-la-tensi%C3%B3n-en-el-caribe",
+  "titulo": "Despliegue aéreo de Estados Unidos en Florida eleva la tensión con Cuba",
+  "resumen": "Las Fuerzas Armadas de Estados Unidos movilizaron al menos 22 aviones cisterna en Florida cerca de Cuba el pasado sábado 26 de diciembre. La acción militar ocurre en un contexto de presión por un bloqueo petrolero contra la isla. El mandatario Miguel Díaz-Canel sostuvo que no habrá rendición por parte del país caribeño.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-27T23:29:48.658859+00:00"
+ },
+ {
+  "id": "3c62977e41c1",
+  "fuente": "El País - Internacional",
+  "enlace": "https://elpais.com/internacional/2026-12-27/el-candidato-de-la-lista-estudiantil-se-impone-de-forma-holgada-en-las-presidenciales-de-serbia-segun-las-primeras-proyecciones.html",
+  "titulo": "El docente Radomir Saicic lidera holgadamente los comicios presidenciales en Serbia",
+  "resumen": "Con más de la mitad de los votos escrutados en las elecciones serbias, el candidato Radomir Saicic supera el 80% de las preferencias. El aspirante es un profesor de química de 65 años impulsado por el movimiento social que venció a Vucic.",
+  "categoria": "Política",
+  "fecha": "2026-12-27T23:29:48.658859+00:00"
+ },
+ {
+  "id": "541fde94808b",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/articles/cwvggp9e5gq0o?at_medium=RSS&at_campaign=rss",
+  "titulo": "Cuba asegura que defenderá su soberanía hasta las últimas consecuencias ante amenazas de EE. UU.",
+  "resumen": "El presidente Miguel Díaz-Canel afirmó que su país no teme a una confrontación bélica ante una posible intervención militar de Estados Unidos. Asimismo, enfatizó que la nación defenderá su soberanía de manera absoluta.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-27T23:29:48.658859+00:00"
+ },
+ {
+  "id": "5e3048663fe0",
+  "fuente": "El País - Internacional",
+  "enlace": "https://elpais.com/us/2026-12-27/diaz-canel-ante-la-escalada-de-tension-con-ee-uu-no-queremos-la-guerra-pero-no-la-tememos.html",
+  "titulo": "Maniobras navales de EE. UU. cerca de Cuba incrementan la tensión militar",
+  "resumen": "Donald Trump sostuvo que Washington cuenta con la oportunidad de liberar a Cuba mientras se realizan maniobras militares estadounidenses cerca de la isla. Ante este escenario, el mandatario Díaz-Canel reiteró que los cubanos se defenderán y no le temen a la guerra.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-27T23:29:48.658859+00:00"
+ },
+ {
+  "id": "5ecc4e1b01f6",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/video/20261227-informe-desde-tokio-jap%C3%B3n-aprueba-presupuesto-r%C3%A9cord-para-defensa",
+  "titulo": "Japón aprueba inversión récord en defensa para el próximo año fiscal",
+  "resumen": "La primera ministra Sanae Takaichi asignó un presupuesto histórico de 82.200 millones de dólares en materia de defensa. Los recursos se enfocarán en la producción de armas, tecnología de inteligencia artificial militar y drones de bajo costo. La medida responde a las crecientes tensiones regionales con Corea del Norte y China.",
+  "categoria": "Economía",
+  "fecha": "2026-12-27T23:29:48.658859+00:00"
+ },
+ {
+  "id": "619e07702a32",
+  "fuente": "El País - Internacional",
+  "enlace": "https://elpais.com/internacional/2026-12-27/hezbola-entierra-en-medio-de-una-demostracion-de-fuerza-a-su-jefe-militar-asesinado-por-israel.html",
+  "titulo": "Hezbolá despide con una demostración de fuerza a su líder militar asesinado",
+  "resumen": "El grupo chií Hezbolá realizó el entierro de Bilal Abu Issa, su jefe militar abatido en un ataque ejecutado por Israel. La víctima representa la baja de mayor rango que ha sufrido la organización en el último año. La acción militar ocurrió pocos días después de la llegada al poder de Gadi Eisenkot.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-27T23:29:48.658859+00:00"
+ },
+ {
+  "id": "75d2e6b21f54",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/irán-las-víctimas-de-las-protestas-siguen-sin-justicia/a-80299264?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "Familias de víctimas en Irán exigen respuestas tras un año de protestas",
+  "resumen": "A un año de las manifestaciones en Irán, los allegados de las víctimas continúan sin recibir explicaciones claras por parte de las autoridades. Grupos defensores de los derechos humanos advierten sobre la ejecución de juicios parciales, torturas y la ausencia de investigaciones de carácter independiente.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-27T23:29:48.658859+00:00"
+ },
+ {
+  "id": "8c1190ca60b8",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOE5LMUdoTzV5T2hiOUE3YWZ1WndTbE1sM2ttMEpzY3gyb1dmYlRmZFBzNmdRMGljSXUxb0JjeDBxU1lfY1cxMnpKLVpub3lrM3VXTllBVnB6QVhjeDRPZDVOekFPbTNQdjl3UlF6d2tfdTlDalZwazZnc3FYd3UyMnlwb3JPUG1PVHNxRWM4Ukc0NnFKeHUxcEFQdDZESGNTMW5FNkJQaDhnQQ?oc=5",
+  "titulo": "El FC Barcelona busca renovar a tres de sus promesas de la selección Sub-17",
+  "resumen": "El conjunto azulgrana trabaja en la elaboración de contratos mejorados para los futbolistas Jordi Pesquer, Sergi Mayans e Ïu Martínez. Los tres jóvenes deportistas han destacado recientemente por su participación con España en la Copa Mundial Sub-17.",
+  "categoria": "Deportes",
+  "fecha": "2026-12-27T23:29:48.658859+00:00"
+ },
+ {
+  "id": "8c9d8d018b4b",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/articles/cw8dv1yqq029o?at_medium=RSS&at_campaign=rss",
+  "titulo": "Polémica en redes sociales por la costumbre de aplaudir al aterrizar un avión",
+  "resumen": "Reconocer el gusto por aplaudir tras el aterrizaje de un vuelo desencadenó un acalorado debate y rechazo en plataformas digitales. Especialistas en psicología analizan por qué este breve gesto suele generar reacciones desproporcionadas e intensas en el público.",
+  "categoria": "Sociedad",
+  "fecha": "2026-12-27T23:29:48.658859+00:00"
+ },
+ {
+  "id": "b8daaa400e53",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/video/20261227-tercer-s%C3%A1bado-de-violentas-manifestaciones-en-israel-contra-el-gobierno-de-eisenkot",
+  "titulo": "Protestas contra el Gobierno en Israel terminan con enfrentamientos y decenas de detenciones",
+  "resumen": "Los disturbios ocurridos el 26 de diciembre en Tel Aviv se saldaron con al menos 37 policías heridos y más de cien manifestantes arrestados. El primer ministro Gadi Eisenkot reprobó los actos violentos registrados en la movilización, mientras que el opositor Benjamin Netanyahu animó a la ciudadanía a proseguir con las protestas.",
+  "categoria": "Política",
+  "fecha": "2026-12-27T23:29:48.658859+00:00"
+ },
+ {
   "id": "0e9562b95e97",
   "fuente": "DW Español",
   "enlace": "https://www.dw.com/es/ucrania-confirma-uso-de-misil-fp-7-en-ataque-a-fábrica-rusa/a-80301086?maca=spa-rss-sp-all-1122-rdf",
@@ -1240,113 +1348,5 @@
   "resumen": "Donald Trump sostuvo un encuentro con Eisenkot en Florida en el que se determinó que no hay acciones bélicas inmediatas planeadas contra Irán. Durante la reunión, el expresidente afirmó que Israel ya no aguarda financiamiento por parte de Estados Unidos.",
   "categoria": "Política",
   "fecha": "2026-12-23T04:39:12.574873+00:00"
- },
- {
-  "id": "3c7725b0a8bd",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40THljVEpDdHFmb0V6OWhBQWliV09KT2JGUGctaEE2UkZ6R0RualVSRzhQOWJSaVk2TGlGQUNDaWJhSVljZEFwYjZJQVhwcnNxRmJoYXdhN1M5UDZLMEdPVkliVU5jcXli?oc=5",
-  "titulo": "Jumanji: Open World logra una puntuación récord para la franquicia en Rotten Tomatoes",
-  "resumen": "La producción Jumanji: Open World ha debutado en la plataforma Rotten Tomatoes obteniendo la mejor calificación en toda la historia de la saga. Este acontecimiento marca un hito de recepción crítica para la franquicia de entretenimiento.",
-  "categoria": "Cultura",
-  "fecha": "2026-12-23T04:39:12.574873+00:00"
- },
- {
-  "id": "3e1a890da1fc",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/cm0llw9yl1zyo?at_medium=RSS&at_campaign=rss",
-  "titulo": "Aumenta la tensión geopolítica entre Estados Unidos y Cuba por maniobras militares",
-  "resumen": "Las constantes amenazas expresadas por Trump hacia el gobierno de Díaz-Canel han vuelto a centrar la atención global en las relaciones bilaterales. Esta escalada de tensión coincide con la ejecución de ejercicios militares por parte de Washington en las proximidades de la isla.",
-  "categoria": "Política",
-  "fecha": "2026-12-23T04:39:12.574873+00:00"
- },
- {
-  "id": "65482ca45267",
-  "fuente": "El País - Internacional",
-  "enlace": "https://elpais.com/internacional/2026-12-22/corea-del-norte-adopta-medidas-adicionales-para-reforzar-su-capacidad-nuclear.html",
-  "titulo": "Corea del Norte fortalece su programa atómico sin nombrar directamente a sus rivales",
-  "resumen": "El gobierno norcoreano ha aprobado nuevas medidas para incrementar su capacidad nuclear en medio de las tensiones por el rearme de Japón. A pesar de las recientes advertencias de Pyongyang, el líder Kim Jong-un prefirió no hacer mención explícita a Estados Unidos ni al país nipón.",
-  "categoria": "Conflictos",
-  "fecha": "2026-12-23T04:39:12.574873+00:00"
- },
- {
-  "id": "7e6bd72af21a",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/cultura/20261223-casi-un-siglo-de-cine-el-actor-y-director-clint-eastwood-muere-a-los-96-a%C3%B1os-informa-el-new-york-times",
-  "titulo": "Fallece el emblemático cineasta Clint Eastwood a la edad de 96 años",
-  "resumen": "El famoso actor y director estadounidense Clint Eastwood ha muerto a los 96 años, según publicó el diario New York Times. Con su partida se despide una figura histórica que acumuló casi un siglo de vínculo con el séptimo arte.",
-  "categoria": "Cultura",
-  "fecha": "2026-12-23T04:39:12.574873+00:00"
- },
- {
-  "id": "84eb064b9435",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/video/20261223-hait%C3%AD-m%C3%A1s-de-30-000-personas-huyen-de-carrefour-por-la-violencia-de-las-pandillas",
-  "titulo": "Éxodo masivo en Haití: más de 30.000 personas abandonan Carrefour por enfrentamientos armados",
-  "resumen": "Miles de familias se han visto obligadas a huir de la zona periférica de Puerto Príncipe por rutas marítimas y de montaña debido a los combates entre bandas criminales y las fuerzas de seguridad. La Organización de las Naciones Unidas advirtió que la escalada del conflicto intensifica la crisis humanitaria en el territorio.",
-  "categoria": "Sociedad",
-  "fecha": "2026-12-23T04:39:12.574873+00:00"
- },
- {
-  "id": "86c588f717e8",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/el-gigante-de-hollywood-clint-eastwood-muere-a-los-96-años/a-80282741?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "Muere en su residencia de California el laureado actor y director Clint Eastwood",
-  "resumen": "El célebre artista de Hollywood falleció a los 96 años en su hogar ubicado en el estado de California. Reconocido por su participación en cientos de películas, Eastwood deja tras de sí una destacada trayectoria en la que obtuvo cuatro premios Oscar.",
-  "categoria": "Cultura",
-  "fecha": "2026-12-23T04:39:12.574873+00:00"
- },
- {
-  "id": "87cf8806b13f",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/cmvggd29wee7o?at_medium=RSS&at_campaign=rss",
-  "titulo": "Fallece a los 96 años el célebre actor y director Clint Eastwood",
-  "resumen": "El reconocido actor y director de Hollywood Clint Eastwood falleció a la edad de 96 años. Su vasta trayectoria profesional abarcó un periodo de siete décadas, comenzando con su primer papel acreditado en 1955. A lo largo de su carrera, se mantuvo activo en la industria cinematográfica realizando labores de dirección e interpretación incluso tras haber superado los 90 años.",
-  "categoria": "Cultura",
-  "fecha": "2026-12-23T04:39:12.574873+00:00"
- },
- {
-  "id": "9a578d309d51",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/rusia-ataca-kiev-con-misiles-balísticos-y-bombardea-zaporiyia/a-80282699?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "Rusia intensifica ofensiva sobre Kiev y la región de Zaporiyia",
-  "resumen": "Las fuerzas rusas perpetraron un ataque con misiles balísticos contra la ciudad de Kiev y bombardearon la zona de Zaporiyia. Ante esta situación, el presidente Volodímir Zelenski sostuvo que las acciones del Kremlin buscan colapsar la infraestructura derribando todos los puentes. De acuerdo con el mandatario, el objetivo final de estos bombardeos es fraccionar el territorio de Zaporiyia en dos partes.",
-  "categoria": "Conflictos",
-  "fecha": "2026-12-23T04:39:12.574873+00:00"
- },
- {
-  "id": "9f9c4abc22a8",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb2JOZnZBbDYzVThsbW9zWF81SkFaWW11bENJM25wNF9fYVU2bGFLY1labHB6WjJCdjZhTUNyX1p5Vl9WdG8zQkNDVDE5ZHVlV2MyNklGVHRobmtLVU9qakY4aFhCcVd1SmpJOXVKWUJ1NlY1Q2lUd0ROR3lPTlhvODVkUVJ4MUZyNTJB?oc=5",
-  "titulo": "Transmisión en directo del Campeonato Mundial de Dardos 2026/27",
-  "resumen": "La cadena ESPN Deportes ofrecerá la emisión en vivo de la segunda ronda del Campeonato Mundial de Dardos 2026/27. El evento deportivo está programado para ser transmitido vía streaming el 23 de diciembre de 2026.",
-  "categoria": "Deportes",
-  "fecha": "2026-12-23T04:39:12.574873+00:00"
- },
- {
-  "id": "a263ab33de99",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPa2VXc1hLMmtTN3V6alF3ZzBSejR2RFB4VVMwSWdMVWlaei1XajdSZW1HeXdkanpmd0V2Z0JRX0p1YVh6eTVrRmtjVUtKMHlvY1luUDFqU1hyeXYySXAybFNBaTJ5Mm1SMTRhUG55aEI5YnREdkhIME1JN1FmdmJtejg1dy1YcVlqb0RLYlREUWFtbVlaaUFGVE12ZmFxaDdZTUxhbk9Ja0huckNfaWUxNGxRN1ZHcVgycVg1WElJTDljaHF6OGpwanB2RlJVa0twUnU1cU1hVmJKdHBzYkt3OXFPRDdjMzFMWkVUZWdITQ?oc=5",
-  "titulo": "Jenni Rodas y Oscar Rodríguez conducen el espacio Esta Semana Con El Wenatchee World",
-  "resumen": "Los conductores Jenni Rodas y Oscar Rodríguez lideran la presentación del programa titulado Esta Semana Con El Wenatchee World. Dicho espacio de comunicación es difundido a través del medio The Wenatchee World.",
-  "categoria": "Sociedad",
-  "fecha": "2026-12-23T04:39:12.574873+00:00"
- },
- {
-  "id": "018bf1a5c928",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeldteG82NEFQZGdkVE1zdVJlMFJfWFZUeUNndnlpdDZHM2daVWNyWnhQLU56RXY1SmhSQU9iWGU0dEFNampIQldkODd0dnFadzNqcE11am5xX0dPU2VQWERyakx5bWp4c3ZtODFKZnQxWmFWQ2tJXy14UU9HUGowUVdWaWlrenl3RXZtRmxNc0JHT2JkNVE?oc=5",
-  "titulo": "Malas noticias de Guinness World Records para Cristiano Ronaldo",
-  "resumen": "La entidad de los Guinness World Records ha dado a conocer una información perjudicial para el futbolista Cristiano Ronaldo. El reporte sobre esta situación fue publicado por el medio Yahoo Sports.",
-  "categoria": "Deportes",
-  "fecha": "2026-12-22T21:14:51.315668+00:00"
- },
- {
-  "id": "0f79fe74da7e",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/la-deuda-externa-de-argentina-alcanza-un-récord-de-330-147-millones/a-80282382?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "La deuda externa argentina marca un máximo histórico pese a mejoras en el comercio",
-  "resumen": "El endeudamiento externo de Argentina alcanzó una cifra récord de 330.147 millones según datos oficiales. No obstante, las estadísticas del tercer trimestre informadas por el Indec muestran un avance favorable en la balanza comercial y en otras áreas económicas.",
-  "categoria": "Economía",
-  "fecha": "2026-12-22T21:14:51.315668+00:00"
  }
 ]
