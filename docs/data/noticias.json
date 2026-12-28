@@ -1,5 +1,113 @@
 [
  {
+  "id": "1091a38e58b1",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss",
+  "titulo": "Donald Trump ataca La Habana tras acusar a Cuba de mantener un programa secreto de armas",
+  "resumen": "El presidente estadounidense Donald Trump realizó un ataque contra La Habana durante la madrugada del lunes después de varios meses de tensión diplomática. El mandatario cubano, Miguel Díaz-Canel, calificó la agresión como un golpe limitado que provocó un herido y rechazó las acusaciones sobre armamento por considerarlas falsas. La acción militar ha generado diversas reacciones internacionales y celebraciones dentro de la comunidad cubana radicada en Miami.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-28T18:34:39.503516+00:00"
+ },
+ {
+  "id": "1b86abb6d082",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/berlín-pone-en-duda-la-legalidad-del-ataque-de-trump-contra-cuba/a-80309521?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "El Gobierno alemán cuestiona la legitimidad de la acción militar de Estados Unidos en Cuba",
+  "resumen": "Alemania ha solicitado explicaciones oficiales a Washington tras el ataque y solicitó tomar medidas para evitar un aumento de las hostilidades militares. Al mismo tiempo, diversos líderes políticos y medios de comunicación germanos han puesto en duda la validez de los argumentos expresados por Donald Trump.",
+  "categoria": "Política",
+  "fecha": "2026-12-28T18:34:39.503516+00:00"
+ },
+ {
+  "id": "24948a578c1b",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-en-directo-trump-lanza-un-ataque-de-precisi%C3%B3n-contra-cuba",
+  "titulo": "Donald Trump descarta la necesidad de efectuar nuevos ataques militares en Cuba",
+  "resumen": "El presidente de Estados Unidos, Donald Trump, aseguró que no considera indispensable realizar intervenciones armadas adicionales contra la isla. Con estas declaraciones, el mandatario estadounidense sostuvo que no prevé nuevas acciones de carácter militar en territorio cubano.",
+  "categoria": "Política",
+  "fecha": "2026-12-28T18:34:39.503516+00:00"
+ },
+ {
+  "id": "2764a3e29de2",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTXU2V2lWbXBpMW85SkRXTmZnLUdhZUZhcGxmNU9jZUpRVzZhY0Y3cEFodDNZSkhfa0FoUjdoVjF1Tk53ZEg5TjlsTkc0dnMtcDlQcmFLOTZ2LW9wd0lQNWI2RnZEcnhSbG04cUJvQnFZM0xQRHc2MjdNU1BSVTdJOThRMkVOUFZvQ0Rr?oc=5",
+  "titulo": "ESPN Deportes transmitirá en vivo la tercera ronda del Campeonato Mundial de Dardos 2026/27",
+  "resumen": "La cadena ESPN Deportes ofrecerá la emisión en directo de las competencias correspondientes a la tercera ronda del Campeonato Mundial de Dardos 2026/27. La cobertura de la jornada deportiva está pautada para realizarse el 28 de diciembre de 2026.",
+  "categoria": "Deportes",
+  "fecha": "2026-12-28T18:34:39.503516+00:00"
+ },
+ {
+  "id": "42bdc2257bb9",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MekVmLTZBYkcxTDZtamtnUDc0X21MRGRfelRQUGRNVGNpd19iNjA2dFozWGc2YzllLXVNRnJINjJVT1F3T1pOcW0yQkFTN1Q5anc?oc=5",
+  "titulo": "Exiliados cubanos en Miami se manifiestan tras la acción militar de Estados Unidos",
+  "resumen": "Un grupo de exiliados cubanos se reunió en la ciudad de Miami para celebrar la ofensiva lanzada por Estados Unidos contra Cuba. Durante la concentración, los asistentes expresaron júbilo y proclamaron lemas como «¡Cuba libre!».",
+  "categoria": "Sociedad",
+  "fecha": "2026-12-28T18:34:39.503516+00:00"
+ },
+ {
+  "id": "4becdfc87a34",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/putin-promete-que-no-se-repetirá-un-incidente-como-el-de-finlandia/a-80309587?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "Putin atribuye a un error técnico el ingreso de un misil ruso en Finlandia",
+  "resumen": "El presidente de Rusia reconoció la gravedad de la incursión de un misil de su país en territorio finlandés, aunque afirmó que el hecho se debió a un fallo técnico. Asimismo, el mandatario se comprometió a hacer todo lo posible para evitar que una situación semejante vuelva a ocurrir.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-28T18:34:39.503516+00:00"
+ },
+ {
+  "id": "4d5deae28a9d",
+  "fuente": "El País - Internacional",
+  "enlace": "https://elpais.com/us/2026-12-28/las-imagenes-del-supuesto-armamento-y-drones-que-ee-uu-dice-haber-destruido-en-el-ataque-en-cuba.html",
+  "titulo": "Difunden imágenes del equipamiento militar supuestamente neutralizado por Estados Unidos en Cuba",
+  "resumen": "Se han dado a conocer imágenes de los drones y armamento que el gobierno estadounidense sostiene haber destruido en su reciente ataque. El presidente Trump afirmó que la ofensiva armada se realizó con el objetivo de eliminar el programa de misiles y aeronaves de La Habana.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-28T18:34:39.503516+00:00"
+ },
+ {
+  "id": "733d05d8d86b",
+  "fuente": "El País - Internacional",
+  "enlace": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html",
+  "titulo": "Estados Unidos realiza una operación de precisión en Cuba y amenaza con nuevas acciones",
+  "resumen": "El mandatario estadounidense calificó de éxito absoluto el bombardeo de precisión lanzado para erradicar un programa de drones en Cuba, advirtiendo que responderá con más ataques si La Habana toma represalias. Por su parte, la representación gubernamental cubana contestó a la amenaza con la proclama «Patria o muerte, venceremos».",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-28T18:34:39.503516+00:00"
+ },
+ {
+  "id": "829d735601d9",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/las-exportaciones-de-armas-terminan-2026-en-nivel-récord-en-alemania/a-80309506?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "Alemania alcanza una cifra histórica en su venta de armamento al exterior",
+  "resumen": "Durante el año 2026, el gobierno alemán comercializó material bélico por un monto superior a los 20.000 millones de euros. El ministro de Exteriores, Johann Wadephul, sostuvo que este volumen de ventas corresponde a una estrategia de política internacional adecuadamente planificada.",
+  "categoria": "Economía",
+  "fecha": "2026-12-28T18:34:39.503516+00:00"
+ },
+ {
+  "id": "9758f1994057",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/articles/cmdxxn7lp7wno?at_medium=RSS&at_campaign=rss",
+  "titulo": "Estados Unidos efectúa incursiones aéreas sobre objetivos militares en Cuba",
+  "resumen": "Las fuerzas de Washington ejecutaron diversos ataques dirigidos a infraestructura militar ubicada en la isla caribeña. Esta acción armada se produjo luego de varios meses de fricciones diplomáticas que aumentaron de intensidad en fechas recientes.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-28T18:34:39.503516+00:00"
+ },
+ {
+  "id": "a76c065971d9",
+  "fuente": "El País - Internacional",
+  "enlace": "https://elpais.com/internacional/2026-12-28/cuba-y-la-ley-del-mas-fuerte.html",
+  "titulo": "Denuncian la ilegitimidad de los ataques estadounidenses contra el territorio cubano",
+  "resumen": "Las recientes acciones de bombardeo emprendidas por Washington representan una transgresión directa a la soberanía de la isla. Asimismo, se señala que dicho acto militar carece por completo de justificación o respaldo legal.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-28T18:34:39.503516+00:00"
+ },
+ {
+  "id": "c9553ab03e2e",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/video/20261228-el-canciller-cubano-bruno-rodr%C3%ADguez-anuncia-la-ruptura-de-relaciones-diplom%C3%A1ticas-con-ee-uu",
+  "titulo": "Cuba interrumpe sus lazos diplomáticos con Estados Unidos tras la ofensiva militar",
+  "resumen": "El canciller cubano, Bruno Rodríguez, comunicó la ruptura de los vínculos diplomáticos con Washington a raíz de la agresión sufrida en La Habana. El funcionario denunció que la maniobra puso en riesgo a unas 6.000 personas en un sector altamente poblado. Asimismo, enfatizó que el resguardo de la población civil constituye una responsabilidad humanitaria ineludible.",
+  "categoria": "Política",
+  "fecha": "2026-12-28T18:34:39.503516+00:00"
+ },
+ {
   "id": "3345f6385fab",
   "fuente": "Reuters World (vía Google News)",
   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR0ItaVFQUllTLTQtaTZMZ0Q1c0ZBbWFkbV84QnIwdWd6MFZwNlhrVy11NTFBVjVHS2VtbnhFT2hKMEozT19acTBqRU80WmhSMXhMRlRXREpfZ3RLWFNaaldIV0lzNWtIV3k1S3VRVmVzLXpiVVZVVFpfZWZnQjNnNGJGX2pXNUxDY1pKYm1hZmZmNDRPTC1xREU0OTJhQQ?oc=5",
@@ -1240,113 +1348,5 @@
   "resumen": "Donald Trump calificó a Cuba como un Estado fallido y anticipó cambios trascendentales orientados a promover una transición de régimen en la isla. La postura fue secundada por diversos funcionarios del gobierno estadounidense en un contexto de creciente confrontación discursiva. Este panorama genera incertidumbre sobre el futuro de la nación caribeña y abre la posibilidad de una intervención militar.",
   "categoria": "Política",
   "fecha": "2026-12-24T04:41:16.471943+00:00"
- },
- {
-  "id": "21fe0898f9b7",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/video/20261224-una-guyanesa-hace-historia-catherine-pollard-liderar%C3%A1-la-onu-de-forma-interina",
-  "titulo": "Catherine Pollard asume la dirección interina de las Naciones Unidas",
-  "resumen": "La Asamblea General de la ONU designó a la guyanesa Catherine Pollard para encabezar el organismo como secretaria general interina. Su mandato abarcará desde el 1 de enero hasta el 28 de febrero de 2027. Durante este intervalo, la organización continuará la búsqueda de quien sustituirá de forma definitiva a António Guterres.",
-  "categoria": "Política",
-  "fecha": "2026-12-24T04:41:16.471943+00:00"
- },
- {
-  "id": "287e42719d5c",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/estados-unidos-y-china-extienden-su-tregua-arancelaria-por-seis-meses/a-80290278?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "Pausa arancelaria de seis meses acordada entre Estados Unidos y China",
-  "resumen": "Ambas potencias determinaron postergar durante medio año la aplicación de medidas arancelarias mutuas. La resolución se anunció una semana después de una reunión oficial con el mandatario Xi Jinping. Al mismo tiempo, se analiza la posibilidad de adoptar nuevas restricciones a los envíos de semiconductores hacia el mercado chino.",
-  "categoria": "Economía",
-  "fecha": "2026-12-24T04:41:16.471943+00:00"
- },
- {
-  "id": "288608074b7b",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/cm4ggxw0n3gko?at_medium=RSS&at_campaign=rss",
-  "titulo": "Histórica designación interina de una mujer al frente de la ONU",
-  "resumen": "Catherine Pollard fue nombrada secretaria general interina de Naciones Unidas, convirtiéndose en la primera mujer en asumir dicho cargo. Su designación se produce ante la falta de consenso para nombrar al reemplazante definitivo de António Guterres. Actualmente persiste la disputa por este puesto clave al que aspira América Latina.",
-  "categoria": "Política",
-  "fecha": "2026-12-24T04:41:16.471943+00:00"
- },
- {
-  "id": "2ae5ca391b25",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNME5Zci1iZGNzT1ZFYm1XZHlZZEdOVURXenFoNWJOa3BEX2FjNUo3NzNKT2tZRGNSLVVqSUR3M2dmcHZuTmxmUHIwQnhtZWwzRnRUZENOMFZTU201NFhfcEw1ZVRfbXY2R1pXSkdMVVhMd25yRDU0b1BxSDVDSTNEdmMxVHdna2taTTRjTF9CSkE0M0xHb1p6SkNFSQ?oc=5",
-  "titulo": "Inversionistas de Emiratos Árabes ceden casi la mitad de World Liberty Financial",
-  "resumen": "Un grupo de inversionistas de Emiratos Árabes Unidos concretó la donación de una participación correspondiente al 49% en World Liberty Financial. El hecho financiero fue registrado y difundido a través de la plataforma CoinMarketCap.",
-  "categoria": "Economía",
-  "fecha": "2026-12-24T04:41:16.471943+00:00"
- },
- {
-  "id": "751602c09b84",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-anglo-american-la-minera-que-encara-la-justicia-y-la-ira-en-chile-por-el-desastre-ambiental-de-mapocho",
-  "titulo": "Anglo American afronta acciones judiciales y protestas por vertidos en Chile",
-  "resumen": "El director ejecutivo de Anglo American compareció ante la Fiscalía de Chile tras una denuncia penal por vertidos tóxicos de la mina Los Bronces hacia el río Mapocho. Ante los posibles daños causados al entorno, las autoridades dispusieron la suspensión de las faenas en el yacimiento minero. Asimismo, cientos de ciudadanos se manifestaron frente a las instalaciones corporativas de la firma para protestar por la contaminación.",
-  "categoria": "Medio Ambiente",
-  "fecha": "2026-12-24T04:41:16.471943+00:00"
- },
- {
-  "id": "8aa8015697cb",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/cm5yy3564j40o?at_medium=RSS&at_campaign=rss",
-  "titulo": "Recuento de los principales hallazgos de la ciencia en 2026",
-  "resumen": "El año 2026 ofreció múltiples logros científicos que van desde la exploración de partículas diminutas hasta la localización de antiguos naufragios. Dentro de este balance anual se incluye una revelación exclusiva entre los hallazgos más destacados.",
-  "categoria": "Ciencia y Tecnología",
-  "fecha": "2026-12-24T04:41:16.471943+00:00"
- },
- {
-  "id": "a523fedc2e0f",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/video/20261224-el-ni%C3%B1o-golpea-am%C3%A9rica-latina-graves-inundaciones-en-paraguay-y-ley-de-alivio-financiero-en-ecuador",
-  "titulo": "Impacto del fenómeno de El Niño en varios países de América Latina",
-  "resumen": "Las intensas lluvias vinculadas a El Niño provocaron severas inundaciones en Paraguay, lo que llevó al Gobierno a declarar la catástrofe climática ante miles de familias damnificadas. Por su parte, el parlamento de Ecuador dio luz verde a una ley de alivio financiero para ayudar a quienes resultaron perjudicados. Además, el fenómeno también se manifestó mediante fuertes incendios en Bolivia y Perú.",
-  "categoria": "Medio Ambiente",
-  "fecha": "2026-12-24T04:41:16.471943+00:00"
- },
- {
-  "id": "abb0e3adf65d",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/juez-frena-plan-de-trump-para-deportar-unos-4-400-refugiados-somalíes/a-80290286?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "Una decisión judicial frena la expulsión de refugiados somalíes en Estados Unidos",
-  "resumen": "La justicia detuvo el plan impulsado por el gobierno de Donald Trump para expulsar del país a cerca de 4.400 personas refugiadas de origen somalí. Los individuos contemplados para la deportación habían ingresado formalmente a territorio estadounidense por vías regulares.",
-  "categoria": "Política",
-  "fecha": "2026-12-24T04:41:16.471943+00:00"
- },
- {
-  "id": "b9b6526d5e80",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/cqwyy90ddew4o?at_medium=RSS&at_campaign=rss",
-  "titulo": "Homenaje a las películas más memorables en la trayectoria de Clint Eastwood",
-  "resumen": "Un recuento cinematográfico resalta seis filmes esenciales de Clint Eastwood, incluyendo el aclamado título \"Million Dollar Baby\". El fallecido artista fue reconocido tanto por su versatilidad actoral como por su sello particular al desempeñarse como director.",
-  "categoria": "Cultura",
-  "fecha": "2026-12-24T04:41:16.471943+00:00"
- },
- {
-  "id": "c0d95f56464c",
-  "fuente": "El País - Internacional",
-  "enlace": "https://elpais.com/internacional/2026-12-16/el-g-20-trumpista-en-mar-a-lago-horrendo-retrato-de-una-epoca.html",
-  "titulo": "Cuestionamientos a la cumbre trumpista desarrollada en Mar-a-Lago",
-  "resumen": "El encuentro celebrado en Mar-a-Lago ha sido señalado por exhibir un panorama de impunidad y personalización institucional. Asimismo, se criticó que la reunión reflejó a un Estado alineado con actores económicos depredadores en lugar de imponerles límites.",
-  "categoria": "Política",
-  "fecha": "2026-12-24T04:41:16.471943+00:00"
- },
- {
-  "id": "09b6a6769bea",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/francia-adelanta-una-semana-las-elecciones-para-evitar-el-1º-de-mayo/a-80289693?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "Francia modifica las fechas de sus elecciones presidenciales",
-  "resumen": "Los comicios en Francia se adelantarán una semana para esquivar la festividad del 1º de mayo. De esta manera, los ciudadanos acudirán a las urnas para la primera vuelta el 11 de abril y para el balotaje el 25 del mismo mes.",
-  "categoria": "Política",
-  "fecha": "2026-12-23T21:02:35.711280+00:00"
- },
- {
-  "id": "0a7dfcd23818",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWlZmNFhMWXF3WWVhRVJadXlMZnB2ckJsODF1Xy0yOG1TVWtiRlVGd2FWMEFsVXczRGFNeC1TYUw3ZDJBNzBMVVFUMzhDX3NEQzBoMjZWTFg1Y2R4QU9lTnY3Y3lNSlZtTjdSTWZsVkpHdTdPeEE0TGxxaG56d3RxOTQtRWJkc0RVeTdVNg?oc=5",
-  "titulo": "Transmisión en directo del Campeonato Mundial de Dardos 2026/27",
-  "resumen": "ESPN Deportes ofrecerá la emisión en vivo de los enfrentamientos correspondientes a la segunda ronda del Campeonato Mundial de Dardos 2026/27. La retransmisión de esta competencia está fijada para la jornada del 23 de diciembre de 2026.",
-  "categoria": "Deportes",
-  "fecha": "2026-12-23T21:02:35.711280+00:00"
  }
 ]
