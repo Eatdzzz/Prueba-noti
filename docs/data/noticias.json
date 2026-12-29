@@ -1,5 +1,113 @@
 [
  {
+  "id": "082dab384183",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMVdYQTgyanRwblZMcHBDSHBqaF9DNUFEWWRuaEg5YTFIMnRDbkNGV0MzbkFmbjNVMVZaWDlBOXNnalZYQW10S0ZRMjdIeFBKS3puZmg2QjMxenhDb3JCeExULU1nckhESlpLakxDdlVpMDhHN2FxbE5zdDlOaTgtWFJxZ2dWYzE3eUczOGJvTFlDVEh1eVE?oc=5",
+  "titulo": "Declaraciones de Lamine Yamal en la gala Globe Soccer 2026",
+  "resumen": "El futbolista Lamine Yamal ofreció diversas declaraciones durante su participación en Globe Soccer 2026. En dicho encuentro, el jugador se refirió al Espanyol, a Joan Laporta, a la Copa del Mundo y a su hermano.",
+  "categoria": "Deportes",
+  "fecha": "2026-12-29T02:49:38.282373+00:00"
+ },
+ {
+  "id": "17deb95cecbc",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/video/20261229-cubanos-en-miami-celebran-el-ataque-de-estados-unidos-contra-cuba",
+  "titulo": "Comunidad cubana en Miami se manifiesta tras la ofensiva de Washington",
+  "resumen": "Grupos de cubanos en Miami se congregaron para respaldar y festejar el ataque armado de Estados Unidos contra La Habana bajo el lema de libertad. Los manifestantes expresaron su anhelo de cambio y catalogaron la maniobra como un paso inicial hacia la liberación del territorio cubano.",
+  "categoria": "Sociedad",
+  "fecha": "2026-12-29T02:49:38.282373+00:00"
+ },
+ {
+  "id": "1cbcaa30af87",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/articles/c65yyv12n15no?at_medium=RSS&at_campaign=rss",
+  "titulo": "Especialistas dudan del peligro militar atribuido a Cuba",
+  "resumen": "Pese a que Estados Unidos afirmó haber desmantelado un plan de armas ofensivas en Cuba, diversos analistas ponen en duda la gravedad real de esa amenaza. Los expertos recalcan, a su vez, las condiciones de deterioro en las que se encuentran las Fuerzas Armadas cubanas.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-29T02:49:38.282373+00:00"
+ },
+ {
+  "id": "3d0998cc2828",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/video/20261229-el-fin-de-la-revoluci%C3%B3n-no-garantiza-una-cuba-libre-puede-ser-controlada-por-ee-uu-ted-henken",
+  "titulo": "Expertos debaten el impacto y los límites de la intervención estadounidense en Cuba",
+  "resumen": "A raíz de las celebraciones en Miami por el ataque contra La Habana, diversos especialistas señalaron que una ofensiva armada de Washington no garantiza una transición política. Asimismo, analistas argumentan que el camino hacia la libertad en el país también depende del fin de las sanciones impuestas por Estados Unidos.",
+  "categoria": "Política",
+  "fecha": "2026-12-29T02:49:38.282373+00:00"
+ },
+ {
+  "id": "61053279ad6a",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/ataque-saudí-en-puerto-yemenita-de-mocha-deja-al-menos-10-muertos/a-80311175?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "Bombardeo saudí contra el puerto yemení de Mocha causa al menos una decena de fallecidos",
+  "resumen": "Una ofensiva saudí perpetrada en las instalaciones portuarias de Mocha ha provocado la muerte de al menos diez personas. De acuerdo con las autoridades locales, la cifra de afectados entre rescatistas y empleados del lugar podría incrementarse con el paso de las horas.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-29T02:49:38.282373+00:00"
+ },
+ {
+  "id": "6505af18b89c",
+  "fuente": "El País - Internacional",
+  "enlace": "https://elpais.com/internacional/2026-12-28/amanece-en-la-habana-entre-el-miedo-a-una-invasion-y-el-deseo-de-cambio.html",
+  "titulo": "Incertidumbre en la capital cubana ante el temor a una intervención militar",
+  "resumen": "La población en La Habana afronta una jornada marcada tanto por el anhelo de cambio como por el recelo ante una potencial invasión. Diversas voces, dentro y fuera de la isla, coinciden en advertir que una escalada bélica solo aumentaría el sufrimiento de los habitantes.",
+  "categoria": "Sociedad",
+  "fecha": "2026-12-29T02:49:38.282373+00:00"
+ },
+ {
+  "id": "71e0490c8c4c",
+  "fuente": "El País - Internacional",
+  "enlace": "https://elpais.com/us/2026-12-28/cuba-rompe-relaciones-con-estados-unidos-tras-el-ataque-militar-en-la-habana.html",
+  "titulo": "El gobierno cubano corta sus lazos diplomáticos con Washington tras ataque armado",
+  "resumen": "Las autoridades de Cuba han resuelto dar por concluidos sus vínculos oficiales con Estados Unidos a raíz de una agresión militar en La Habana. Como consecuencia directa, el canciller Bruno Rodríguez exigió la retirada del personal diplomático estadounidense de la isla.",
+  "categoria": "Política",
+  "fecha": "2026-12-29T02:49:38.282373+00:00"
+ },
+ {
+  "id": "75783c759c2f",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQblJ3cmdKVzNxcHptc1FGQk1CM0wxRkhXYjRmWmFfVi15cU5NTkZndWxGOWNqVDN6MVNKZDhPZVA0a2g0bl9qQVc0Yi1CLTlkUjF4LV9tWVdMMThHLXQ3VXJCc1ZfUGZHakhXRHFLaGthZGhKUllQVi1WUElrOXlZUXV3ZFJqd0ZLbWpz?oc=5",
+  "titulo": "Emisión en directo de la cuarta fase del campeonato mundial de dardos",
+  "resumen": "La cuarta ronda correspondiente al torneo mundial de dardos de la temporada 2026/27 se transmitirá en vivo a través de la plataforma de ESPN Deportes. Esta difusión deportiva se encuentra programada para el 29 de diciembre de 2026.",
+  "categoria": "Deportes",
+  "fecha": "2026-12-29T02:49:38.282373+00:00"
+ },
+ {
+  "id": "819af34eba75",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMGI2ZE5LVF93TC0tdFdQQU81bTZvd0hJZktXNVpMdVh4ZHJGRHY1aFVfdWtYT2x0cGd3XzhLUHV6RTFhWnZhWm50SUxpLTlPUldTVVRzMXhfek91dlBZQXBsdjNDVjF1R0V2eWZxaVRndjA0Rkt4MXpVZEhBYWpIcXU2RHNVSjZIbWFiSDF5SWNQN1NLc3VmZVk2UXFnblByUVhrak11NU01QQ?oc=5",
+  "titulo": "Gilberto Santa Rosa anuncia su nueva gira mundial para el año 2027",
+  "resumen": "El artista Gilberto Santa Rosa dio a conocer los planes para su próxima gira internacional denominada \"La Media Vuelta World Tour 2027\". Con este proyecto, el cantante llevará su música a diversos escenarios globales.",
+  "categoria": "Cultura",
+  "fecha": "2026-12-29T02:49:38.282373+00:00"
+ },
+ {
+  "id": "82b149c40e21",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/eeuu-destruye-dron-marítimo-iraní-sospechoso-de-colocar-minas-en-ormuz/a-80311182?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "Estados Unidos destruye un dron marítimo iraní en el estrecho de Ormuz",
+  "resumen": "Fuerzas militares de Estados Unidos emplearon municiones de precisión desde una aeronave para neutralizar una embarcación no tripulada de origen iraní. Las autoridades castrenses sospechaban que el vehículo marítimo estaba instalando minas en la zona.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-29T02:49:38.282373+00:00"
+ },
+ {
+  "id": "904dfd6676cd",
+  "fuente": "El País - Internacional",
+  "enlace": "https://elpais.com/us/2026-12-28/se-sintio-fuerte-y-olor-a-quemado-la-habana-se-despierta-tras-el-ataque-de-estados-unidos.html",
+  "titulo": "Intensidad y confusión en La Habana tras la ofensiva en los astilleros de Casablanca",
+  "resumen": "Residentes capitalinos reportaron haber sentido un fuerte impacto y olor a quemado tras el ataque estadounidense registrado en la zona de los astilleros de Casablanca. La potencia de los estruendos provocó que varios ciudadanos los confundieran en un inicio con truenos.",
+  "categoria": "Conflictos",
+  "fecha": "2026-12-29T02:49:38.282373+00:00"
+ },
+ {
+  "id": "9b184f7bb112",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/articles/c8r446ynxgnxo?at_medium=RSS&at_campaign=rss",
+  "titulo": "Analizan el peso político e histórico de la acción militar de EE. UU. en Cuba",
+  "resumen": "El ataque hecho público por Trump posee un impacto trascendental en el plano político e histórico que va más allá de sus objetivos bélicos. A pesar de la relevancia del acontecimiento, sus repercusiones definitivas continúan siendo inciertas.",
+  "categoria": "Política",
+  "fecha": "2026-12-29T02:49:38.282373+00:00"
+ },
+ {
   "id": "1091a38e58b1",
   "fuente": "BBC Mundo",
   "enlace": "https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss",
@@ -1240,113 +1348,5 @@
   "resumen": "Tras un 2026 marcado por alertas sobre inteligencia artificial capaz de explotar vulnerabilidades de seguridad masivas, tres expertos señalaron que esta tecnología aún responde a órdenes humanas. Sin embargo, advirtieron que los ciberataques podrían multiplicarse en 2027 si no se implementan regulaciones oportunas. Por ello, instaron a legislar antes de que el avance tecnológico supere a las leyes, en medio de la disputa entre Estados Unidos y China.",
   "categoria": "Ciencia y Tecnología",
   "fecha": "2026-12-24T15:28:00.637842+00:00"
- },
- {
-  "id": "3f10bb3d78e6",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UMTExTXRSZVV6UW5hSWxUOWFDOTdQRXF4QXhuVFoxUzJ1S01CdmQzc21iOGk1MWE0aWducF9lczBTZ2ozWC1tRHhIU1NFcGJpS1dGem5ibkY0YjJZQkZ6TmJEcWMwNjE1?oc=5",
-  "titulo": "Jumanji: Open World recibe reconocimientos por su innovadora mecánica de juego",
-  "resumen": "El título Jumanji: Open World ha obtenido diversos elogios en el sector. Estas valoraciones positivas responden a su particular propuesta de intercambiar a los jugadores que se encuentran detrás de los avatares.",
-  "categoria": "Cultura",
-  "fecha": "2026-12-24T15:28:00.637842+00:00"
- },
- {
-  "id": "4143b692f6ee",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/medio-oriente/20261224-en-directo-macron-condena-ante-el-presidente-de-ir%C3%A1n-las-acciones-consideradas-hostiles-contra-francia",
-  "titulo": "Emmanuel Macron condena ante el presidente de Irán las acciones hostiles contra Francia",
-  "resumen": "El presidente francés, Emmanuel Macron, sostuvo una llamada telefónica con su par iraní, Masoud Pezeshkian, para repudiar los actos considerados hostiles hacia Francia. El diálogo ocurrió después de que la Unión Europea sancionara a tres ciudadanos vinculados a la Guardia Revolucionaria y a una entidad iraní. Dichas sanciones se aplicaron por su presunta participación en un ciberataque a supermercados en territorio francés.",
-  "categoria": "Política",
-  "fecha": "2026-12-24T15:28:00.637842+00:00"
- },
- {
-  "id": "590591c73c28",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wYk1TYjlhSnNvZmdxRWVOUFA4Z1RjUWFyOU1rWVVDRUx3ODRWdi16RGhDTFVWOG1ETGlRZUJxNVd5bzIyM3dwbS1VNnQ5c0ZoTzM1dVRCczV4bGlrTGh1NnlZMU00ZEg0c0FuYnJzSQ?oc=5",
-  "titulo": "¿Cuánto requiere recaudar la tercera entrega de Jumanji para recuperar su inversión?",
-  "resumen": "Se analiza cuánto dinero necesita generar en taquilla la tercera película de Jumanji, protagonizada por Dwayne Johnson, para cubrir sus costos de producción. El reporte aborda la cifra necesaria que el filme debe alcanzar para lograr el punto de equilibrio financiero.",
-  "categoria": "Cultura",
-  "fecha": "2026-12-24T15:28:00.637842+00:00"
- },
- {
-  "id": "5fb9a3fbcac4",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/zelenski-propone-extender-hasta-el-7-de-enero-la-tregua-de-48-horas/a-80292065?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "Zelenski propone extender la tregua hasta enero y la UE apoya la medida",
-  "resumen": "El presidente ucraniano planteó ampliar la tregua de 48 horas hasta el 7 de enero tras argumentar que lo idóneo es no retomar las acciones bélicas. A pesar de que la Unión Europea respaldó la iniciativa, el Kremlin la rechazó por completo.",
-  "categoria": "Conflictos",
-  "fecha": "2026-12-24T15:28:00.637842+00:00"
- },
- {
-  "id": "619475211d54",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/watch/cwzdd1dzdlzjo?at_medium=RSS&at_campaign=rss",
-  "titulo": "La pareja británica que invitó a un extraño por Navidad y terminó acogiéndolo durante 45 años",
-  "resumen": "Una joven pareja de origen británico abrió las puertas de su hogar a un desconocido para compartir las festividades navideñas. La estadía temporal se convirtió de manera inesperada en una convivencia que duró 45 años. Esta historia es presentada en la primera entrega del videopodcast Escucha BBC Mundo.",
-  "categoria": "Sociedad",
-  "fecha": "2026-12-24T15:28:00.637842+00:00"
- },
- {
-  "id": "6e583b0e9384",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/el-rey-de-bélgica-considera-fracaso-colectivo-la-caída-del-gobierno/a-80292786?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "El rey Felipe de Bélgica tilda de fracaso colectivo el colapso del Gobierno",
-  "resumen": "El monarca belga criticó a la clase política de su país por anteponer los intereses individuales al bien común tras la dimisión del Ejecutivo. Además, la autoridad máxima advirtió que la nación no está en condiciones de soportar un estado de crisis prolongado.",
-  "categoria": "Política",
-  "fecha": "2026-12-24T15:28:00.637842+00:00"
- },
- {
-  "id": "7fd2d6f09d09",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/cqz00m8npv77o?at_medium=RSS&at_campaign=rss",
-  "titulo": "Finaliza la disputa judicial del presidente del Grupo SK tras ratificarse un pacto millonario",
-  "resumen": "La justicia de Corea del Sur ha confirmado un acuerdo por 700 millones de dólares entre el presidente del Grupo SK y su exesposa. Este fallo concluye una batalla legal que se extendió durante nueve años entre ambas partes. El caso ha sido calificado como el divorcio del siglo en el país asiático.",
-  "categoria": "Sociedad",
-  "fecha": "2026-12-24T15:28:00.637842+00:00"
- },
- {
-  "id": "a202d3bc83a4",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/ucrania-y-rusia-se-acusan-mutuamente-de-violar-la-tregua/a-80292340?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "Rusia y Ucrania se responsabilizan mutuamente por el incumplimiento del cese al fuego",
-  "resumen": "Tanto Moscú como Kiev han denunciado violaciones a la tregua en sus respectivos frentes de combate. Las autoridades ucranianas registraron explosiones, drones en Zaporiyia y ofensivas en Donetsk, mientras que la parte rusa aseguró haber sufrido ataques de artillería contra sus tropas.",
-  "categoria": "Conflictos",
-  "fecha": "2026-12-24T15:28:00.637842+00:00"
- },
- {
-  "id": "ac198c90c80d",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/europa/20261224-la-ue-y-los-l%C3%ADderes-europeos-respaldan-el-llamamiento-de-ucrania-a-una-tregua-continua-hasta-el-8-de-enero",
-  "titulo": "Líderes de la Unión Europea apoyan extender la tregua en Ucrania hasta el 8 de enero",
-  "resumen": "La Unión Europea y diversos mandatarios del continente han expresado su respaldo a la petición del gobierno ucraniano para mantener un cese al fuego continuo. Esta iniciativa busca prolongar las medidas de pacificación en la zona hasta el próximo 8 de enero.",
-  "categoria": "Política",
-  "fecha": "2026-12-24T15:28:00.637842+00:00"
- },
- {
-  "id": "ac198c90c80d",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/europa/20261224-la-ue-y-los-l%C3%ADderes-europeos-respaldan-el-llamamiento-de-ucrania-a-una-tregua-continua-hasta-el-8-de-enero",
-  "titulo": "Entra en vigor un alto al fuego de 48 horas en Ucrania entre amenazas de represalias",
-  "resumen": "Una tregua navideña de 48 horas comenzó el miércoles por la noche tras una serie de ofensivas rusas con misiles y drones que causaron la muerte de al menos 12 personas. Aunque ambas naciones amenazaron con responder de inmediato ante cualquier violación del acuerdo, los líderes europeos respaldan la petición ucraniana de mantener el cese de hostilidades hasta el 8 de enero.",
-  "categoria": "Conflictos",
-  "fecha": "2026-12-24T15:28:00.637842+00:00"
- },
- {
-  "id": "0b7be5a48b18",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeG5reWJvV0lGZThNVERJUWhWY2JpQVp6WExoTC1zTGdmT0JCeXFiajZCcWNpWkNwNTctTTZPVjZrb2l5OGtJNzhnUkxRYzZxU0hBLWIzTTltQ1dlZjA0Nk0wR2VScFV6ejUtR1NvVGdyOEpmVXE0WklUWnY3alhUMEtoZmRJVTV6MmNCY1h6NkQ2T1pfeFhyU2V2SFJCdThvTy1HSndHRkJqSXhoMXgwN3M2T0IzR29Ua3Z2OGVwYXc0dw?oc=5",
-  "titulo": "Tiger Woods pide una exención para competir en la próxima temporada de la PGA",
-  "resumen": "El golfista Tiger Woods tramitó una solicitud de exención fundamentada en su historial de ganancias para poder disputar otro año en el circuito de la PGA. Esta petición le permitiría asegurar su participación competitiva en el próximo periodo de torneos.",
-  "categoria": "Deportes",
-  "fecha": "2026-12-24T04:41:16.471943+00:00"
- },
- {
-  "id": "149538d7902c",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-trump-amenaza-a-cuba-por-ser-un-estado-fallido-realmente-lo-es",
-  "titulo": "Tensión política por advertencias de Donald Trump respecto a Cuba",
-  "resumen": "Donald Trump calificó a Cuba como un Estado fallido y anticipó cambios trascendentales orientados a promover una transición de régimen en la isla. La postura fue secundada por diversos funcionarios del gobierno estadounidense en un contexto de creciente confrontación discursiva. Este panorama genera incertidumbre sobre el futuro de la nación caribeña y abre la posibilidad de una intervención militar.",
-  "categoria": "Política",
-  "fecha": "2026-12-24T04:41:16.471943+00:00"
  }
 ]
