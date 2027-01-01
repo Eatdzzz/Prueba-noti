@@ -1,5 +1,113 @@
 [
  {
+  "id": "05d03d5ee4eb",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRExCemlReU5Paktobnd5cUQ2Q2VjY1NnQW81VlFkVjk4Z3drYWVDM3IxVnJQdTdadnBlbGZOZEZ3SEt5QndQcV9EUXFyS2dqQ0pncVRZX3FnNE9IN2dCV2lReUY4MFRoekVwQmpTMzlURE43S3FnZ1BwcjV5QkZOTVZQTTJYSHhSbkpn?oc=5",
+  "titulo": "Transmisión en vivo de los cuartos de final del Mundial de Dardos",
+  "resumen": "ESPN Deportes emitirá en directo la fase de cuartos de final del Campeonato Mundial de Dardos 2026/27. La cobertura del evento deportivo está programada para emitirse el primero de enero de 2027.",
+  "categoria": "Deportes",
+  "fecha": "2027-01-01T01:09:26.067104+00:00"
+ },
+ {
+  "id": "1151d6a704cc",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/am%C3%A9rica-latina/20261231-inteligencia-israel%C3%AD-y-llamado-a-la-resistencia-en-v%C3%ADsperas-del-aniversario-de-la-revoluci%C3%B3n-cuba-sigue-revuelta",
+  "titulo": "Tensión diplomática entre Estados Unidos y Cuba tras revelaciones de inteligencia",
+  "resumen": "De acuerdo con France 24, Donald Trump señaló a NBC News haber recibido reportes de inteligencia israelí sobre un presunto plan desde La Habana contra su finca de Mar-a-Lago. Ante el escenario, Kim Jong-Un exhortó al país caribeño a defender su soberanía. Al mismo tiempo, el mandatario Miguel Díaz-Canel manifestó su disposición a resolver la situación mediante el diálogo.",
+  "categoria": "Política",
+  "fecha": "2027-01-01T01:09:26.067104+00:00"
+ },
+ {
+  "id": "31c974b35dd9",
+  "fuente": "DW Español",
+  "enlace": "https://www.dw.com/es/ee-uu-subirá-a-35-aranceles-adicionales-a-automóviles-de-canadá/a-80328728?maca=spa-rss-sp-all-1122-rdf",
+  "titulo": "Estados Unidos elevará al 35% los aranceles a los vehículos canadienses",
+  "resumen": "Según reportó DW Español, Washington aumentará a un 35% los gravámenes adicionales aplicados a los automóviles provenientes de Canadá. La medida comenzará a regir una semana después de que se publique oficialmente la orden correspondiente. Frente a esta decisión, Canadá anunció que tomará medidas de represalia.",
+  "categoria": "Economía",
+  "fecha": "2027-01-01T01:09:26.067104+00:00"
+ },
+ {
+  "id": "3a9b79873e27",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/video/20261231-exiliados-cubanos-en-miami-manifiestan-incertidumbre-tras-ataques-de-ee-uu",
+  "titulo": "División de opiniones en el exilio cubano de Miami frente al porvenir de la isla",
+  "resumen": "France 24 informó que los cubanos residentes en Miami enfrentan discrepancias generacionales sobre las vías para lograr transformaciones políticas, dividiéndose entre el apoyo a una intervención militar o a un acercamiento diplomático. Además, encuestas citadas revelan que el 78 % de los cubano-estadounidenses ve poco probable retornar a Cuba. Este desinterés en regresar se mantendría aun frente a un eventual cambio político.",
+  "categoria": "Sociedad",
+  "fecha": "2027-01-01T01:09:26.067104+00:00"
+ },
+ {
+  "id": "617b803c17ae",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/video/20261231-informe-desde-guayaquil-ecuador-declara-emergencia-en-manab%C3%AD-por-inundaciones",
+  "titulo": "El fenómeno de El Niño causa estragos y decenas de muertes en Ecuador",
+  "resumen": "Las intensas lluvias vinculadas a El Niño han provocado una emergencia nacional en Ecuador, dejando más de un centenar de fallecidos y cerca de 396.000 damnificados. Manabí se convirtió en la séptima provincia en declarar la emergencia al ser la zona más golpeada, con 34 muertes confirmadas. Ante el peligro latente, los organismos oficiales determinaron la evacuación obligatoria de residentes en al menos 65 localidades críticas.",
+  "categoria": "Medio Ambiente",
+  "fecha": "2027-01-01T01:09:26.067104+00:00"
+ },
+ {
+  "id": "66dba99ac38b",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/watch/cr5yyjyd31w3o?at_medium=RSS&at_campaign=rss",
+  "titulo": "Recomendaciones desde la neurociencia para distanciarse de entornos perjudiciales",
+  "resumen": "La especialista en neurociencia Tali Sharot analiza en detalle los mecanismos cerebrales detrás del fenómeno de habituación. Asimismo, la experta brinda pautas orientadas a que las personas logren apartarse de realidades o vivencias que resultan dañinas.",
+  "categoria": "Ciencia y Tecnología",
+  "fecha": "2027-01-01T01:09:26.067104+00:00"
+ },
+ {
+  "id": "9096459ed09e",
+  "fuente": "France 24",
+  "enlace": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261231-las-p%C3%A9rdidas-de-la-pol%C3%ADtica-la-cultura-y-el-arte-en-2026",
+  "titulo": "Recuento de las figuras mundiales y del espectáculo fallecidas en 2026",
+  "resumen": "Diversos sectores como el cine, la moda, la música, la comunicación y la política despidieron a varias personalidades destacadas a lo largo de 2026. Entre las figuras desaparecidas que marcaron época se encuentran Valentino Garavani, Willy Colón, Ted Turner y Chuck Norris. El recuento conmemora el legado que estos personajes construyeron ante distintas generaciones.",
+  "categoria": "Cultura",
+  "fecha": "2027-01-01T01:09:26.067104+00:00"
+ },
+ {
+  "id": "927870e4b9b8",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/watch/crz66dz1d4g9o?at_medium=RSS&at_campaign=rss",
+  "titulo": "Corresponsal describe la situación en Cuba tras ofensiva estadounidense",
+  "resumen": "El periodista José Carlos Cueto se trasladó a Cuba poco después del ataque perpetrado por Estados Unidos. Desde el terreno, el corresponsal relata sus impresiones sobre el ambiente reinante y recopila las respuestas de los ciudadanos locales. Dicho panorama configuró una transición hacia el nuevo año marcada por la excepcionalidad.",
+  "categoria": "Conflictos",
+  "fecha": "2027-01-01T01:09:26.067104+00:00"
+ },
+ {
+  "id": "93cbe5a2267d",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0c2tRWGpFNFdxb3daOGRHdU15eXFjUjZCNWtOZlAzZ2NTMGJKSFM5eWFlMnd5LWk1VU9ENk9tYThRalRBZUJFa2JTenRVNHJ2aWZFWXFqQ0tfODhyaVJjblF1bWdIMUgydWUxeTFfeFlKb0t2UHN1d0ptWW5XYkk?oc=5",
+  "titulo": "Resultados y partidas de los playoffs del Mundial de Blitz de la FIDE 2026",
+  "resumen": "La plataforma World Chess recopiló los marcadores y las partidas correspondientes a la ronda de eliminatorias del Campeonato Mundial de Ajedrez Relámpago de la FIDE 2026. La información sintetiza el desarrollo de esta fase de la competición.",
+  "categoria": "Deportes",
+  "fecha": "2027-01-01T01:09:26.067104+00:00"
+ },
+ {
+  "id": "94d796cb4916",
+  "fuente": "BBC Mundo",
+  "enlace": "https://www.bbc.com/mundo/articles/c6wyyql0yl4ro?at_medium=RSS&at_campaign=rss",
+  "titulo": "Estados Unidos veta el ingreso de automóviles chinos hasta 2042",
+  "resumen": "Una flamante legislación en Estados Unidos bloqueó el acceso al mercado local para las compañías automotrices chinas hasta el año 2042 tras una decisión de Donald Trump. Esta restricción surge en un contexto donde el crecimiento internacional de estas empresas genera inquietud en sus rivales occidentales.",
+  "categoria": "Economía",
+  "fecha": "2027-01-01T01:09:26.067104+00:00"
+ },
+ {
+  "id": "997f8f5eea11",
+  "fuente": "El País - Internacional",
+  "enlace": "https://elpais.com/internacional/2026-12-31/macron-invoca-la-resistencia-ante-el-auge-ultra-en-las-proximas-elecciones-de-francia.html",
+  "titulo": "Macron apela a la unidad y a la resistencia ante el avance ultra en Francia",
+  "resumen": "En su último mensaje de fin de año, el mandatario francés llamó a la resistencia frente al crecimiento de las fuerzas ultraconservadoras en los próximos comicios. Además de apelar a la unidad y reiterar su apoyo a Ucrania, el jefe de Estado afirmó que será la historia la encargada de juzgar sus mandatos.",
+  "categoria": "Política",
+  "fecha": "2027-01-01T01:09:26.067104+00:00"
+ },
+ {
+  "id": "9d30e880e972",
+  "fuente": "Reuters World (vía Google News)",
+  "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VSzlkZHkxQ0FxS284QnFHRTlyaXQ5T3R5UGJ0RnJ2NG5XTmcyUUhaUW5NcFBMVV9zZThhTk5yR2F4a2w2OTVLcUl6MkJFbjlpRWRaRTJhaWNCbTNyRnp3OVhsN2t6dVk?oc=5",
+  "titulo": "Difunden gráfico de rendimiento estacional de World Liberty Financial",
+  "resumen": "Un nuevo informe gráfico expone las variaciones en las rentabilidades estacionales del activo World Liberty Financial (WLFI-USD). El registro financiero fue presentado a través de Yahoo.",
+  "categoria": "Economía",
+  "fecha": "2027-01-01T01:09:26.067104+00:00"
+ },
+ {
   "id": "0e995836a2ba",
   "fuente": "BBC Mundo",
   "enlace": "https://www.bbc.com/mundo/articles/cm3wgzxj38wdo?at_medium=RSS&at_campaign=rss",
@@ -1240,113 +1348,5 @@
   "resumen": "Donald Trump sostuvo que Washington cuenta con la oportunidad de liberar a Cuba mientras se realizan maniobras militares estadounidenses cerca de la isla. Ante este escenario, el mandatario Díaz-Canel reiteró que los cubanos se defenderán y no le temen a la guerra.",
   "categoria": "Conflictos",
   "fecha": "2026-12-27T23:29:48.658859+00:00"
- },
- {
-  "id": "5ecc4e1b01f6",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/video/20261227-informe-desde-tokio-jap%C3%B3n-aprueba-presupuesto-r%C3%A9cord-para-defensa",
-  "titulo": "Japón aprueba inversión récord en defensa para el próximo año fiscal",
-  "resumen": "La primera ministra Sanae Takaichi asignó un presupuesto histórico de 82.200 millones de dólares en materia de defensa. Los recursos se enfocarán en la producción de armas, tecnología de inteligencia artificial militar y drones de bajo costo. La medida responde a las crecientes tensiones regionales con Corea del Norte y China.",
-  "categoria": "Economía",
-  "fecha": "2026-12-27T23:29:48.658859+00:00"
- },
- {
-  "id": "619e07702a32",
-  "fuente": "El País - Internacional",
-  "enlace": "https://elpais.com/internacional/2026-12-27/hezbola-entierra-en-medio-de-una-demostracion-de-fuerza-a-su-jefe-militar-asesinado-por-israel.html",
-  "titulo": "Hezbolá despide con una demostración de fuerza a su líder militar asesinado",
-  "resumen": "El grupo chií Hezbolá realizó el entierro de Bilal Abu Issa, su jefe militar abatido en un ataque ejecutado por Israel. La víctima representa la baja de mayor rango que ha sufrido la organización en el último año. La acción militar ocurrió pocos días después de la llegada al poder de Gadi Eisenkot.",
-  "categoria": "Conflictos",
-  "fecha": "2026-12-27T23:29:48.658859+00:00"
- },
- {
-  "id": "75d2e6b21f54",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/irán-las-víctimas-de-las-protestas-siguen-sin-justicia/a-80299264?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "Familias de víctimas en Irán exigen respuestas tras un año de protestas",
-  "resumen": "A un año de las manifestaciones en Irán, los allegados de las víctimas continúan sin recibir explicaciones claras por parte de las autoridades. Grupos defensores de los derechos humanos advierten sobre la ejecución de juicios parciales, torturas y la ausencia de investigaciones de carácter independiente.",
-  "categoria": "Conflictos",
-  "fecha": "2026-12-27T23:29:48.658859+00:00"
- },
- {
-  "id": "8c1190ca60b8",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOE5LMUdoTzV5T2hiOUE3YWZ1WndTbE1sM2ttMEpzY3gyb1dmYlRmZFBzNmdRMGljSXUxb0JjeDBxU1lfY1cxMnpKLVpub3lrM3VXTllBVnB6QVhjeDRPZDVOekFPbTNQdjl3UlF6d2tfdTlDalZwazZnc3FYd3UyMnlwb3JPUG1PVHNxRWM4Ukc0NnFKeHUxcEFQdDZESGNTMW5FNkJQaDhnQQ?oc=5",
-  "titulo": "El FC Barcelona busca renovar a tres de sus promesas de la selección Sub-17",
-  "resumen": "El conjunto azulgrana trabaja en la elaboración de contratos mejorados para los futbolistas Jordi Pesquer, Sergi Mayans e Ïu Martínez. Los tres jóvenes deportistas han destacado recientemente por su participación con España en la Copa Mundial Sub-17.",
-  "categoria": "Deportes",
-  "fecha": "2026-12-27T23:29:48.658859+00:00"
- },
- {
-  "id": "8c9d8d018b4b",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/cw8dv1yqq029o?at_medium=RSS&at_campaign=rss",
-  "titulo": "Polémica en redes sociales por la costumbre de aplaudir al aterrizar un avión",
-  "resumen": "Reconocer el gusto por aplaudir tras el aterrizaje de un vuelo desencadenó un acalorado debate y rechazo en plataformas digitales. Especialistas en psicología analizan por qué este breve gesto suele generar reacciones desproporcionadas e intensas en el público.",
-  "categoria": "Sociedad",
-  "fecha": "2026-12-27T23:29:48.658859+00:00"
- },
- {
-  "id": "b8daaa400e53",
-  "fuente": "France 24",
-  "enlace": "https://www.france24.com/es/video/20261227-tercer-s%C3%A1bado-de-violentas-manifestaciones-en-israel-contra-el-gobierno-de-eisenkot",
-  "titulo": "Protestas contra el Gobierno en Israel terminan con enfrentamientos y decenas de detenciones",
-  "resumen": "Los disturbios ocurridos el 26 de diciembre en Tel Aviv se saldaron con al menos 37 policías heridos y más de cien manifestantes arrestados. El primer ministro Gadi Eisenkot reprobó los actos violentos registrados en la movilización, mientras que el opositor Benjamin Netanyahu animó a la ciudadanía a proseguir con las protestas.",
-  "categoria": "Política",
-  "fecha": "2026-12-27T23:29:48.658859+00:00"
- },
- {
-  "id": "0e9562b95e97",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/ucrania-confirma-uso-de-misil-fp-7-en-ataque-a-fábrica-rusa/a-80301086?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "Ucrania efectúa su primer ataque en suelo ruso con un misil balístico propio",
-  "resumen": "El gobierno ucraniano confirmó el lanzamiento del proyectil FP-7 contra una instalación industrial en territorio ruso. El presidente Volodímir Zelenski señaló que esta acción bélica representa el cumplimiento de una meta operativa que el país se había fijado para 2026.",
-  "categoria": "Conflictos",
-  "fecha": "2026-12-27T17:51:13.657976+00:00"
- },
- {
-  "id": "15fff45f92a7",
-  "fuente": "El País - Internacional",
-  "enlace": "https://elpais.com/internacional/2026-12-27/varios-muertos-la-mayoria-mujeresen-varias-estampidas-durante-el-reparto-de-arroz-en-nigeria-por-navidad.html",
-  "titulo": "Decenas de fallecidos en África tras aglomeraciones masivas en Nigeria y Camerún",
-  "resumen": "Al menos cuarenta personas, en su mayoría mujeres, murieron en Nigeria debido a estampidas registradas durante un reparto navideño de arroz. De manera paralela, una veintena de jóvenes perdió la vida en Camerún al ser aplastados cuando procuraban acceder a un evento musical.",
-  "categoria": "Sociedad",
-  "fecha": "2026-12-27T17:51:13.657976+00:00"
- },
- {
-  "id": "28ad869950a1",
-  "fuente": "Reuters World (vía Google News)",
-  "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMGlEc0R0eDJDZHlsMFdDMGNjY2pPNFNkWDlBMXVwSzUtbU9NMk50c04zRGM2XzUwQ3hEOVJZR01WR2tSOEpLLW9FZmVBTEp5Nk9sNWFlWGlVZ2RPT3cwQmVxQThfLUFXNHRLb2dZaXJqM0NwcnJjV3lUcmMxaUxIZklhUFV6a0czLUlMQmxPaFpFUl9vUHhwUTBIY2pZS1ZhMWpJcXQ3a3d2SGo1dkxFMlItSUZfNEhrVkg2dHhR?oc=5",
-  "titulo": "World Athletics y Justin Gatlin rinden homenaje a Clarence Munyai",
-  "resumen": "El atleta Clarence Munyai fue objeto de reconocimientos por parte del organismo rector del atletismo internacional, World Athletics. A estos homenajes dedicados al deportista se sumó también el velocista Justin Gatlin.",
-  "categoria": "Deportes",
-  "fecha": "2026-12-27T17:51:13.657976+00:00"
- },
- {
-  "id": "3f36a785b674",
-  "fuente": "El País - Internacional",
-  "enlace": "https://elpais.com/internacional/2026-12-27/2026-el-ano-en-el-que-rusia-estiro-las-lineas-rojas-de-europa.html",
-  "titulo": "Aumenta la inquietud en Europa ante la intensificación de los ataques híbridos rusos",
-  "resumen": "Existe una creciente preocupación en el continente europeo de que las maniobras tácticas de Vladímir Putin contra los aliados de Kiev provoquen un conflicto mayor. El temor principal es que estas hostilidades escalen y se extiendan más allá de las fronteras ucranianas.",
-  "categoria": "Conflictos",
-  "fecha": "2026-12-27T17:51:13.657976+00:00"
- },
- {
-  "id": "54aefa4ec47d",
-  "fuente": "DW Español",
-  "enlace": "https://www.dw.com/es/presidente-libanés-denuncia-escalada-peligrosa-tras-ataque-israelí/a-80300740?maca=spa-rss-sp-all-1122-rdf",
-  "titulo": "El mandatario de Líbano acusa a Israel de violar los acuerdos tras mortales bombardeos",
-  "resumen": "El presidente libanés afirmó que los ataques israelíes en la zona de Bekaa y la incursión donde murió el jefe del Estado Mayor de Hezbolá atentan gravemente contra la soberanía de su país. Asimismo, sostuvo que estas acciones contravienen el acuerdo marco de paz establecido. Finalmente, advirtió que dichos actos representan un incremento muy peligroso de las tensiones.",
-  "categoria": "Conflictos",
-  "fecha": "2026-12-27T17:51:13.657976+00:00"
- },
- {
-  "id": "6ce7d0df1d8a",
-  "fuente": "BBC Mundo",
-  "enlace": "https://www.bbc.com/mundo/articles/cq3dd58lex2go?at_medium=RSS&at_campaign=rss",
-  "titulo": "Efectos mortales de El Niño provocan fallecimientos por calor y lluvias en Bolivia",
-  "resumen": "Varios países de Sudamérica enfrentan los impactos letales de fenómenos meteorológicos vinculados a El Niño. En territorio boliviano, una extrema ola de calor ocasionó la muerte de 13 personas repartidas en dos regiones. Por otro lado, intensas precipitaciones en La Paz provocaron el fallecimiento de otras nueve personas.",
-  "categoria": "Medio Ambiente",
-  "fecha": "2026-12-27T17:51:13.657976+00:00"
  }
 ]
